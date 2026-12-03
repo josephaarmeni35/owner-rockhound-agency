@@ -1,0 +1,324 @@
+[
+  {
+    "date": "2026-12-03",
+    "title": "Favicon added",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "All Agency pages now show the white dog on steel blue as the browser tab icon (and the home-screen icon on phones)."
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "What are we scoring? explainer popup",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - C - \"What are we scoring?\" is underlined and opens a pop-up in the same style as the scorecard form, with the diamond-cut explainer and the four foundations: Clarity, Story, Credibility, Presentation. It closes with the ×, the Escape key or a click outside.",
+      "Under the statement, the button reads \"Score my brand\" (previously \"Get your scorecard\") and sits on the left, with \"What are we scoring?\" to its right. The button still opens the scorecard form.",
+      "The button and text sit on one row and wrap onto two rows on narrow screens."
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Statement text a touch bolder, \"you\" bold",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - C - Stmt text weight raised slightly (regular to medium), the word \"you\" is now bold, and a period was added after \"choice\"."
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Why us card 3 rewritten",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - E - Card 3: subhead changed from \"Proof before promises\" to \"Servant Minded\"; text changed to \"We care more about you winning, than winning your business.\""
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Statement text replaced and fades in with the hero",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - C - Stmt now reads: \"Every industry has countless options. We help make you the easy choice\".",
+      "Removed the scroll-to-reveal word effect; the text now fades in quickly with the hero on page load, so nothing has to be scrolled past to be read."
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Home nav reorganized",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - A - Nav: all links now on the left in this order: Who We Are, Work, Services, Kind Words, Contact. Get your scorecard stays on the right.",
+      "Who We Are jumps to the Us block on Home; Kind Words opens the Receipts page. The nav announcement strip hides on narrower screens to make room.",
+      "The Menu button only appears on phone-sized screens (about 820px wide and under); everywhere wider, including the web preview, the links stay on the left and Get your scorecard on the right."
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Definition block made skinnier",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Definition now sits to the right of \"rock·hound\" instead of beneath it, so the block is shorter.",
+      "\"rock·hound\" scaled down; the pronunciation and \"noun\" are larger and darker (navy). Stacks on mobile."
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Rockhound dictionary definition added",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "New block between Us and Recent work: dictionary-style entry for rock·hound with pronunciation, noun, and the definition about cutting open ordinary rocks to reveal crystals and gems.",
+      "Blueprint order: A Nav, B Header, C Stmt, D Proof, E Us, F Definition, G Recent work, H Steps, I Footer."
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Process steps stay side by side on mobile",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "On mobile the three steps keep the left-to-right staircase instead of stacking vertically; the block scales down (smaller text and padding) to fit."
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Process steps recolored",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Step 1 (The scorecard) is now steel blue with white text; steps 2 and 3 are grey.",
+      "Navy bar on top of the steps and the navy dividers between them removed. A thin white gap now separates the steps."
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Steps block now Our Process",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - G - Steps: \"How it works\" label removed; heading changed from \"Three steps. Start with the score.\" to \"Our Process\" in the same large heading font.",
+      "Added intro paragraph under the heading about generosity and serving clients: succeed without us rather than pay for something you don't need.",
+      "\"Our Process\" heading set to a medium-bold weight (between regular and bold)."
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Services and Receipts archived from Home",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - G - Services and Home - H - Receipts removed from the Agency Home page and saved to archive/home-services-receipts.html so they can be restored.",
+      "Blueprint now reads: A Nav, B Header, C Stmt, D Proof, E Us, F Recent work, G Steps, H Footer.",
+      "The Services and Receipts inner pages and their nav links are unchanged."
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Us block rebuilt: prominent Who we are + Why us?",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - E - Us restructured into two big sections in the navy band.",
+      "Who we are: large heading, tagline and paragraph beneath, Get your scorecard button, photo to the side (stacks on mobile).",
+      "Why us?: large heading beneath, with three big points: One team, no handoffs / Owners, not order-takers / Proof before promises (placeholder copy)."
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Us and Recent work swapped",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Us now sits directly under Proof (Home - E), and Recent work moves below it (Home - F)."
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "White background instead of cream",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Page background and nav fade are now white on Home and all inner pages; cream cards and tiles (bento, receipts, placeholders) switched to a light neutral gray so they still stand out."
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Proof and Recent work split into two blocks",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - D is now Proof (bento) and Home - E is Recent work; Us, Services, Receipts, Steps and Footer shift down one letter."
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Us block moved up under Proof/Work",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Our purpose block (Us) now sits directly under the Proof and Work block, above Services; Blueprint now shows Home - D - Proof, Home - E - Us, Home - F - Services."
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Sleeping dog on the footer logo (Home - I)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Small sleeping-dog graphic (vector, steel blue) rests on the top edge of the R in the big footer logo; scales with the logo."
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Home statement button now opens the scorecard",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - C button changed from \"Meet us\" to \"Get your scorecard\" and opens the scorecard form."
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Bento tiles change color on hover",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Tiles turn steel blue, navy or green on hover (white text on blue and navy, navy text on green); the logo tile goes steel blue to navy."
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Bento proof block above Recent work",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "New Proof section on Home between the statement and Recent work: 6 bento tiles (2 stats, 3 testimonials, 1 logo tile) with placeholder copy.",
+      "Recent work and everything below moves down one block; Blueprint letters shift automatically."
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Home link on inner pages",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Dog-house icon (navy, vector) at the left of the nav on Work, Services, Receipts, Us and Video; links back to Home.",
+      "Nav is no longer sticky; it scrolls away with the page on Home and all inner pages."
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "SEO headline under the hero video",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "H1 is now BRANDING, WEBSITES, PHOTO, VIDEO, STRATEGY, spaced edge to edge to match the logo width, no dots.",
+      "Words slide up on load (all words stay in the page text so Google still reads them).",
+      "H1 sits directly under the hero video; hero and statement spacing tightened; Home page title updated."
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Rockhound look: palette, logo, font, buttons",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Steel blue and navy lead, green is accent only.",
+      "New sharper vector logo (nav, header, footer).",
+      "Instrument Sans everywhere.",
+      "All buttons steel blue, turning navy on hover.",
+      "Agency moved to tab 1 and the other tabs renumbered."
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "title": "B.O.B branding in top bar",
+    "tab": "Site tooling",
+    "version": "see latest",
+    "notes": [
+      "Tool renamed B.O.B the Builder; Rockhound logo and the B.O.B mascot added above the title.",
+      "All controls (Design, view, Web/Mobile) moved to the right to give the mascot room."
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Design picker is now a dropdown",
+    "tab": "Site tooling",
+    "version": "see latest",
+    "notes": [
+      "The row of design buttons is replaced by a DESIGN dropdown in the top bar."
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Tool renamed BOB the Builder; Blueprint margin black",
+    "tab": "Site tooling",
+    "version": "see latest",
+    "notes": [
+      "The builder/viewer is now BOB the Builder (BOB = Business Owner Builds).",
+      "Blueprint margin changed from grey to black to match the tool bar."
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Blueprint margin around the site",
+    "tab": "Site tooling",
+    "version": "1796017514-a42c+",
+    "notes": [
+      "Blueprint view frames the site and panel with a margin; the Hide/Show panel button now sits in the margin above the site, off the page."
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Blueprint panel can be hidden",
+    "tab": "Site tooling",
+    "version": "(see latest)",
+    "notes": [
+      "Hide panel / Show panel button in Blueprint view; clicking any block still copies its label and shows it in a toast."
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Blueprint view + changelog added",
+    "tab": "Site tooling",
+    "version": "1796017210-a8ca",
+    "notes": [
+      "Blueprint view labels every block as Page - Letter - Block (e.g. Home - D - CTA button); click copies the label.",
+      "Changelog is now separate per design."
+    ]
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Scorecard popup themed",
+    "tab": "5 Agency",
+    "version": "1795920542-8830",
+    "notes": [
+      "White rounded editorial popup, serif heading, black pill button."
+    ]
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Homepage headline updated",
+    "tab": "5 Agency",
+    "version": "1795920295-f6f2",
+    "notes": [
+      "Statement block uses: We care more about you winning, than winning your business."
+    ]
+  },
+  {
+    "date": "2026-11-27",
+    "title": "Subpages added",
+    "tab": "5 Agency",
+    "version": "1795912479-ca8d",
+    "notes": [
+      "Work / Services / Receipts / Us / Video pages."
+    ]
+  }
+]
