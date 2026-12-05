@@ -1,6 +1,17 @@
 [
   {
     "date": "2026-12-05",
+    "title": "Inner pages use the home header",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Work, Services, Kind Words (Receipts), Who We Are and Video pages now use the same header as the home page: Who We Are, Work, Services, Kind Words, Contact on the left and Get your scorecard on the right.",
+      "Each inner page shows the doghouse icon as its home link; the home page does not.",
+      "The Menu button on phones and the scorecard button work the same as on the home page."
+    ]
+  },
+  {
+    "date": "2026-12-05",
     "title": "Who We Are nav link opens its page",
     "tab": "Agency",
     "version": "see latest",
