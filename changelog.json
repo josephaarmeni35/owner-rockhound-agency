@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-05",
+    "title": "Who We Are nav link opens its page",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - A - Nav: \"Who We Are\" now opens the Who We Are page (us.html) instead of jumping to the section on the Home page."
+    ]
+  },
+  {
     "date": "2026-12-03",
     "title": "Favicon added",
     "tab": "Agency",
