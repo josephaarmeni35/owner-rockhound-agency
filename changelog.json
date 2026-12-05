@@ -1,6 +1,16 @@
 [
   {
     "date": "2026-12-05",
+    "title": "Who We Are page copy replaced",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Who We Are page: the \"Make your business look as good as it is\" block removed. Page copy replaced with the new Who We Are copy: hero, Our Story, The Cofounders, Why Brands Choose Rockhound Creative, FAQ and a Start a Project button.",
+      "Page title and description updated to match the new copy."
+    ]
+  },
+  {
+    "date": "2026-12-05",
     "title": "Inner pages use the home header",
     "tab": "Agency",
     "version": "see latest",
