@@ -14,7 +14,7 @@ a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
 .pad{padding-left:clamp(14px,2vw,28px);padding-right:clamp(14px,2vw,28px)}
 /* intro */
 #intro{position:fixed;inset:0;z-index:200;background:#ffffff;display:grid;place-items:center;transition:opacity .6s .15s,visibility 0s .8s}
-#intro img{height:44px;animation:ib 1.1s ease-in-out infinite alternate}
+#intro img{height:auto;width:min(260px,60vw);animation:none}
 @keyframes ib{from{opacity:.25}to{opacity:1}}
 body.ready #intro{opacity:0;visibility:hidden}
 /* nav */
@@ -132,7 +132,7 @@ body.sub .nav{background:linear-gradient(#ffffff 70%,rgba(255,255,255,0))}.wm h1
 .wp img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;margin:28px 0 8px;display:block}
 .wp .cta{display:inline-block;margin-top:14px}
 </style><link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="favicon.png"></head><body class="sub">
-<div id="intro"><img src="logo-dark.svg" alt="Rockhound"></div>
+<div id="intro"><img src="intro-dog.webp" alt="Rockhound"></div>
 
 <nav class="nav pad" id="nav"><button type="button" class="pl mbtn" id="mbtn" aria-expanded="false" aria-controls="nav">Menu</button><div class="l"><a class="hm" href="index.html" aria-label="Rockhound home"><img src="home-navy.svg" alt="Home"></a><a class="pl" href="us.html">Who We Are</a><a class="pl" href="work.html">Work</a><a class="pl" href="services.html">Services</a><a class="pl" href="receipts.html">Kind Words</a><a class="pl" href="index.html#contact">Contact</a></div><div class="news"><b>New:</b> The Rockhound scorecard is live &mdash; <a href="#" style="text-decoration:underline">get yours</a></div><div class="r"><a class="pl y" href="#">Get your scorecard</a></div></nav>
 
@@ -179,7 +179,7 @@ body.sub .nav{background:linear-gradient(#ffffff 70%,rgba(255,255,255,0))}.wm h1
 <a class="pl y cta" href="#contact">Start a Project →</a>
 </div></main>
 <footer class="ct pad" id="contact" style="margin-left:clamp(14px,2vw,28px);margin-right:clamp(14px,2vw,28px)"><div class="t"><h2>Ready to see how your business scores?</h2><a class="pl" href="#">Get your scorecard</a></div>
-<div class="cols"><div><b>Follow along</b><a href="#">@weare.rockhound</a></div><div><b>Work</b><a href="work.html">Recent work</a><a href="receipts.html">Receipts</a></div><div><b>Us</b><a href="us.html">Joe &amp; Aaron</a></div></div>
+<div class="cols"><div><b>Follow along</b><a href="#">@weare.rockhound</a></div><div><b>Work</b><a href="work.html">Recent work</a><a href="receipts.html">Receipts</a></div><div><b>Us</b><a href="us.html">Joe &amp; Aaron</a></div><div><b>Play</b><a href="dig-for-gems.html">Dig for gems</a></div></div>
 <div class="big" aria-hidden="true"><img src="logo-blue.svg" alt=""></div></footer>
 
 <script>
