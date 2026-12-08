@@ -139,14 +139,15 @@ body.ready .kw span{transform:none}
 .bx .go{margin-top:auto;font-weight:600;font-size:.95rem;color:var(--ink);text-decoration:none;display:inline-flex;gap:6px;align-items:center;padding-top:12px}
 .bx .go:hover{color:var(--y)}
 .bx[data-k="stat"]{grid-row:span 2}.bx[data-k="quote"]{grid-row:span 3}
-.bx[data-k="logo"]{grid-row:span 2;background:var(--y);align-items:center;justify-content:center}.bx[data-k="logo"] img{width:68%;max-width:300px;height:auto}
+.bx[data-k="logo"]{grid-row:span 2;background:var(--y);align-items:center;justify-content:center}.bx[data-k="logo"] img{width:68%;max-width:300px;height:auto}.bx[data-k="logo"]{position:relative}.bx[data-k="logo"] img.pimg{width:100%;height:100%;max-width:none;object-fit:cover;object-position:center;border-radius:var(--r)}.bx[data-k="logo"]:hover,.bx[data-k="logo"]:focus-within{background:var(--y);color:#fff}.lg-cap{position:absolute;left:0;right:0;bottom:clamp(14px,2.2vw,26px);text-align:center;color:#fff;font-weight:600;font-size:clamp(1rem,1.8vw,1.35rem);letter-spacing:-.01em;line-height:1}
 .bx:nth-child(1),.bx:nth-child(4){grid-column:1}.bx:nth-child(2),.bx:nth-child(5){grid-column:2}.bx:nth-child(3),.bx:nth-child(6){grid-column:3}
 .bx:nth-child(2){grid-row:1/span 3}.bx:nth-child(5){grid-row:4/span 2}.bx:nth-child(1),.bx:nth-child(3){grid-row:1/span 2}.bx:nth-child(4),.bx:nth-child(6){grid-row:3/span 3}
 @media (max-width:800px){.bento{grid-template-columns:1fr;grid-auto-rows:auto}.bx,.bx:nth-child(n){grid-column:1;grid-row:auto}.bx[data-k="logo"]{min-height:180px}.bx .go{margin-top:22px}}
 .bx{transition:background .25s,color .25s}.bx .q,.bx .go{transition:color .25s}
 .bx:hover,.bx:focus-within{color:#fff}.bx:hover .q,.bx:hover .go,.bx:focus-within .q,.bx:focus-within .go{color:inherit}
 .bx:nth-child(1):hover,.bx:nth-child(6):hover,.bx:nth-child(1):focus-within,.bx:nth-child(6):focus-within{background:#4682b4}
-.bx:nth-child(2):hover,.bx:nth-child(4):hover,.bx:nth-child(5):hover,.bx:nth-child(2):focus-within,.bx:nth-child(4):focus-within{background:#1b2a4a}
+.bx:nth-child(2):hover,.bx:nth-child(2):focus-within{background:#1b2a4a}
+.bx:nth-child(4){background:#1b2a4a;color:#fff}.bx:nth-child(4) .q,.bx:nth-child(4) .go{color:#fff}.bx:nth-child(4) .q{margin-bottom:0}.bx:nth-child(4) .st4{color:#f5c518;font-size:clamp(1.3rem,1.9vw,1.9rem);letter-spacing:.12em;line-height:1;margin-bottom:clamp(10px,1.4vw,16px)}.bx:nth-child(4) p{margin-top:0}.bx:nth-child(6){background:#46b458;color:#1b2a4a}.bx[data-k="quote"]:nth-child(6):hover,.bx[data-k="quote"]:nth-child(6):focus-within{background:#1b2a4a;color:#fff}.bx:nth-child(6) p{margin-top:0}.bx:nth-child(6) .go{color:#1b2a4a}.bx[data-k="stat"]:nth-child(1){background:#4682b4;color:#fff}.bx[data-k="stat"]:nth-child(1) .go{color:inherit}.bx[data-k="stat"]:nth-child(1):hover,.bx[data-k="stat"]:nth-child(1):focus-within{background:#f4f3f0;color:#1b2a4a}.bx:nth-child(6) .st4{color:#f5c518;font-size:clamp(1.3rem,1.9vw,1.9rem);letter-spacing:.12em;line-height:1;margin-bottom:clamp(10px,1.4vw,16px)}.bx:nth-child(4):hover,.bx:nth-child(4):focus-within{background:#4682b4;color:#fff}
 .bx:nth-child(3):hover,.bx:nth-child(3):focus-within{background:#46b458;color:#1b2a4a}
 .ct .big{position:relative;container-type:inline-size}.ct .big .dog{position:absolute;left:1.05cqw;top:-1.1cqw;width:6.9cqw;height:auto;pointer-events:none}
 #work{margin-top:clamp(50px,6vw,90px)}
@@ -168,7 +169,7 @@ main[data-bp="Us"] .pur{margin-top:clamp(14px,2vw,28px)}
 .def li{counter-increment:d;position:relative;padding-left:2em;font-size:clamp(1.15rem,2.1vw,1.9rem);line-height:1.25;letter-spacing:-.015em}.def li::before{content:counter(d)".";position:absolute;left:0;color:var(--y);font-weight:600}
 @media(max-width:700px){.def{grid-template-columns:1fr;grid-template-areas:"w" "p" "d";row-gap:0}.def ol{margin-top:20px}.def h2{font-size:clamp(2.6rem,13vw,4.4rem)}}
 </style><link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="favicon.png"></head><body>
-<div id="intro"><img src="intro-dog.webp" alt="Rockhound"></div>
+<div id="intro"><img src="intro-loader.webp" alt="Rockhound"></div>
 
 <nav class="nav pad" id="nav"><button type="button" class="pl mbtn" id="mbtn" aria-expanded="false" aria-controls="nav">Menu</button><div class="l"><a class="pl" href="us.html">Who We Are</a><a class="pl" href="work.html">Work</a><a class="pl" href="services.html">Services</a><a class="pl" href="receipts.html">Kind Words</a><a class="pl" href="#contact">Contact</a></div>
 <div class="news"><b>New:</b> The Rockhound scorecard is live &mdash; <a href="#" style="text-decoration:underline">get yours</a></div>
@@ -182,12 +183,12 @@ main[data-bp="Us"] .pur{margin-top:clamp(14px,2vw,28px)}
 <main class="pad" data-bp="Proof">
 <section id="proof"><div class="sh"><span class="lab">Proof</span></div>
 <div class="bento">
-<article class="bx rv" data-k="stat"><div class="n">#1</div><p>Placeholder stat about a client win</p><a class="go" href="work.html">See work <span aria-hidden="true">&rarr;</span></a></article>
+<article class="bx rv" data-k="stat"><div class="n" style="white-space:nowrap;font-size:clamp(2.1rem,3.6vw,3.6rem)">#1 in America</div><p>Our video campaign that gained national recognition and awards for a local running company.</p><a class="go" href="work.html">See work <span aria-hidden="true">&rarr;</span></a></article>
 <article class="bx rv" data-k="quote"><div class="q" aria-hidden="true">&ldquo;</div><p>Nice things said about us would look nice here. They would trust us because of these words on the page.</p><a class="go" href="work.html">See work <span aria-hidden="true">&rarr;</span></a></article>
 <article class="bx rv" data-k="stat"><div class="n">50%</div><p>Placeholder stat about a result</p><a class="go" href="work.html">See work <span aria-hidden="true">&rarr;</span></a></article>
-<article class="bx rv" data-k="quote"><div class="q" aria-hidden="true">&ldquo;</div><p>Nice things said about us would look nice here. They would trust us because of these words on the page.</p><a class="go" href="work.html">See work <span aria-hidden="true">&rarr;</span></a></article>
-<article class="bx rv" data-k="logo"><img src="logo-white.svg" alt="Rockhound"></article>
-<article class="bx rv" data-k="quote"><div class="q" aria-hidden="true">&ldquo;</div><p>Nice things said about us would look nice here. They would trust us because of these words on the page.</p><a class="go" href="work.html">See work <span aria-hidden="true">&rarr;</span></a></article>
+<article class="bx rv" data-k="quote"><div class="st4" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;Working with Joe has been one of the best decisions we&rsquo;ve made as a company. Simply put, he is the best of the best, and we cannot recommend him highly enough.&rdquo;<br><span style="display:inline-block;margin-top:14px;font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase">Brooke Davis, CEO - Global Access Meetings</span></p><a class="go" href="receipts.html">See more kind words <span aria-hidden="true">&rarr;</span></a></article>
+<article class="bx rv" data-k="logo"><img class="pimg" src="logo-card.webp" alt="Rockhound"><span class="lg-cap">Logo Design</span></article>
+<article class="bx rv" data-k="quote"><div class="st4" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;Aaron doesn&rsquo;t just design &mdash; he partners with you to build something that lasts. I wholeheartedly recommend him to anyone seeking top-tier design and branding expertise.&rdquo;<br><span style="display:inline-block;margin-top:14px;font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase">Michael Triana</span></p><a class="go" href="receipts.html">See more kind words <span aria-hidden="true">&rarr;</span></a></article>
 </div></section></main>
 <main class="pad" data-bp="Us"><section class="pur" id="us">
 <div class="who"><div><h2 class="rv">Who we are</h2><p class="lead">Make your business look <em class="serif">as good as it is.</em></p><p>Built by business owners who are creatives, for business owners who aren&rsquo;t. Joe and Aaron, one team, no handoffs.</p><a class="pl y" href="#">Get your scorecard</a></div><img src="duo.jpg" alt="Joe and Aaron"></div>
@@ -208,7 +209,7 @@ main[data-bp="Us"] .pur{margin-top:clamp(14px,2vw,28px)}
 </div><div class="more"><a class="pl" href="#">See more work</a></div></section>
 </main>
 
-<div class="ros" aria-hidden="true"><div><span>Story</span><i>&amp;</i><span>Credibility</span><i>&amp;</i><span>Unique claims</span><i>&amp;</i><span>Visual presence</span><i>&amp;</i><span>Story</span><i>&amp;</i><span>Credibility</span><i>&amp;</i><span>Unique claims</span><i>&amp;</i><span>Visual presence</span><i>&amp;</i></div></div>
+
 
 <main class="pad" data-bp="Steps">
 <section class="stp" id="steps"><h2 class="rv">Our Process</h2><p class="stpi rv">Our whole framework is built on generosity and our desire to serve our clients more above all else. We would rather you succeed without us than to ever charge you for something we know you don&rsquo;t need.</p>
@@ -236,4 +237,4 @@ document.querySelectorAll('#fl button').forEach(function(bt){bt.addEventListener
 </script>
 <link rel="stylesheet" href="scorecard.css"><script src="scorecard.js" defer></script>
 <script>(function(){var n=document.getElementById('nav'),b=document.getElementById('mbtn');if(!n||!b)return;b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'Close':'Menu'});[].forEach.call(n.querySelectorAll('.l a'),function(a){a.addEventListener('click',function(){n.classList.remove('open');b.setAttribute('aria-expanded','false');b.textContent='Menu'})})})();</script>
-</body></html>
+<script src="header-home.js"></script><script src="footer.js"></script></body></html>
