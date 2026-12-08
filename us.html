@@ -123,7 +123,9 @@ body.sub .nav{background:linear-gradient(#ffffff 70%,rgba(255,255,255,0))}.wm h1
 .nav .hm img{height:36px!important;width:auto}.nav .hm{margin-right:12px}@media (max-width:700px){.nav .hm img{height:32px!important}}
 .wp{max-width:880px;margin:0 auto;padding:clamp(40px,6vw,90px) 0 clamp(20px,3vw,40px);color:#16181b}
 .wp .lab{display:block;margin:0 0 16px;color:#4682b4}
-.wp h1{font-weight:500;font-size:clamp(2rem,4.4vw,3.4rem);line-height:1.1;letter-spacing:-.02em;margin:0 0 22px;color:#1b2a4a}
+/* TYPE STYLES: Headline = 700, clamp(2.6rem,6.2vw,5.6rem), line-height .98, tracking -.035em, navy. Subheading = 600, clamp(1.6rem,3vw,2.3rem), line-height 1.15, tracking -.02em, navy. */
+.wp h1,.headline{font-weight:700;font-size:clamp(2.6rem,6.2vw,5.6rem);line-height:.98;letter-spacing:-.035em;margin:0 0 22px;color:#1b2a4a}
+.wp h2.subheading,.subheading{font-weight:600;font-size:clamp(1.6rem,3vw,2.3rem);line-height:1.15;letter-spacing:-.02em;color:#1b2a4a}
 .wp .sub{font-size:clamp(1.05rem,1.6vw,1.25rem);line-height:1.6;color:#444;margin:0 0 16px}
 .wp h2{font-weight:500;font-size:clamp(1.6rem,3vw,2.3rem);line-height:1.15;letter-spacing:-.02em;margin:56px 0 18px;color:#1b2a4a}
 .wp h3{font-weight:600;font-size:clamp(1.15rem,2vw,1.4rem);line-height:1.3;margin:28px 0 4px;color:#1b2a4a}
@@ -131,29 +133,69 @@ body.sub .nav{background:linear-gradient(#ffffff 70%,rgba(255,255,255,0))}.wm h1
 .wp p{font-size:1.05rem;line-height:1.7;color:#333;margin:0 0 16px}
 .wp img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;margin:28px 0 8px;display:block}
 .wp .cta{display:inline-block;margin-top:14px}
+.wp .team{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);align-items:start}
+.wp .team h3{margin-top:0}
+.wp .bio-btn{font:inherit;font-size:1.05rem;font-weight:600;color:#1b2a4a;background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.wp .bio-btn:hover{color:#4682b4}
+.wp .bio-btn .c{display:none}
+.wp .bio-btn[aria-expanded=true] .o{display:none}
+.wp .bio-btn[aria-expanded=true] .c{display:inline}
+.wp .bio-panel{margin-top:32px;padding-top:24px;border-top:1px solid #e3e3e3}
+.wp .bio-panel[hidden]{display:none}
+.wp .bio-panel h3{margin-top:0}
+.wp .ph{aspect-ratio:4/5;width:100%;background:#ebeae6;border-radius:16px;margin:0 0 18px;display:flex;align-items:center;justify-content:center;color:#9a9a96;font-size:.75rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+@media(max-width:860px){.wp .team{grid-template-columns:1fr}}
+.wp p a:not(.cta){color:inherit;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.wp p a:not(.cta):hover{color:#4682b4}
+
 </style><link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="favicon.png"></head><body class="sub">
 <div id="intro"><img src="intro-loader.webp" alt="Rockhound"></div>
 
 <nav class="nav pad" id="nav"><button type="button" class="pl mbtn" id="mbtn" aria-expanded="false" aria-controls="nav">Menu</button><div class="l"><a class="hm" href="index.html" aria-label="Rockhound home"><img src="home-navy.svg" alt="Home"></a><a class="pl" href="us.html">Who We Are</a><a class="pl" href="work.html">Work</a><a class="pl" href="services.html">Services</a><a class="pl" href="receipts.html">Kind Words</a><a class="pl" href="index.html#contact">Contact</a></div><div class="news"><b>New:</b> The Rockhound scorecard is live &mdash; <a href="#" style="text-decoration:underline">get yours</a></div><div class="r"><a class="pl y" href="#">Get your scorecard</a></div></nav>
 
 <main class="pad"><div class="wp">
-<h1>A Creative Agency Built on a Decade of Trust</h1>
-<p class="sub">Rockhound Creative unites <b>Aaron’s Brand</b> and <b>Thirtyfive Productions</b> under one roof—combining sharp brand positioning, visual identity design, and cinema-grade video production for businesses across Savannah, the Lowcountry, and nationwide.</p>
+<h1>Rockhound: A Creative Agency<br>Built on a Decade of Trust</h1>
+<p class="sub">Rockhound Creative unites <b><a href="https://www.aaronsbrand.com" target="_blank" rel="noopener">AJ Brand</a></b> and <b><a href="https://www.thirtyfiveproductions.io" target="_blank" rel="noopener">ThirtyFive Productions</a></b> under one roof—combining sharp brand positioning, visual identity design, and cinema-grade video production for businesses across Savannah, the Lowcountry, and nationwide.</p>
 
-<h2>Meet Us: The Story Behind Rockhound Creative</h2>
-<p>Aaron and Joe met in 2013. Aaron’s fiancée was Joe’s wife’s best friend, making them friends by marriage—<em>friends-in-law</em>, if you will. What started as a casual friendship fueled by clever humor grew into a deeper bond as the years went on.</p>
-<p>At the time, Joe was working in corporate finance and HR while Aaron was leading design and brand strategy at a creative agency. Nearly a decade later, both took the leap to build their own companies from the ground up—Aaron launching <b>Aaron’s Brand</b> to focus on brand strategy and identity design, and Joe founding <b>Thirtyfive Productions</b> to lead commercial video production and filmmaking.</p>
-<p>For years, their journeys ran in parallel, connected by countless hours on the phone bouncing ideas back and forth, troubleshooting business hurdles, and pushing each other’s creative work. In <b>2026</b>, those lanes finally merged.</p>
-<p><b>Rockhound Creative</b> is the culmination of years of business experience, sharpened creative craft, and—most importantly—deep friendship and trust. Based in <b>Savannah, Georgia</b>, and serving clients from <b>Hilton Head Island</b> and the <b>Lowcountry</b> to brands across the country, we bring strategy, design, and production to the exact same table. When you work with Aaron and Joe, you get the collective passion, clarity, and grit that has defined their careers and the results they produce.</p>
-<img src="duo.jpg" alt="Joe and Aaron" style="width:240px;max-width:100%;margin:20px 0">
+<h2 class="subheading">The Story Behind Rockhound Creative</h2>
+<p><b>We never planned to start an agency.</b></p>
+<p>But I guess that’s what you get when two friends’ wives become best friends. A couple of average Joes and Aarons became fast friends-in-law. The rest is, as they say, history.</p>
+<p>For over a decade, our creative journeys ran in parallel. Joe spent his first professional years in corporate finance and HR pursuing video production on the side while Aaron led strategy and design at a brand agency. Their friendship grew through bad jokes, brainstorming business setbacks, and constantly pushing each other’s best creative work until they finally took the leap to build their own businesses, <a href="https://www.aaronsbrand.com" target="_blank" rel="noopener">AJ Brand</a> (Pittsburgh, PA market) and <a href="https://www.thirtyfiveproductions.io" target="_blank" rel="noopener">ThirtyFive Productions</a> (Savannah/Hilton Head).</p>
+<p>In 2026, they decided it was time to stop wishing they could work together and just do it already. Equal parts business expertise and creative craft, Rockhound was born from the idea that every business has something special that the world needs, which was the inspiration for our name: a ‘rockhound’ is someone who searches for ordinary looking rocks and breaks them open to uncover the unique crystals inside.</p>
+<p>We love that word picture, taking ordinary looking businesses and breaking them open to show the world how amazing they are. Now, Rockhound brings strategy, branding, web design, and photo/video to brands across the country.</p>
 
-<h2>The Cofounders</h2>
-<h3>Aaron — Cofounder &amp; Brand Strategist</h3>
-<p class="role">Founder of Aaron’s Brand</p>
-<p>With an agency background leading design and brand strategy before launching Aaron’s Brand, Aaron architects the strategic and visual foundations that make companies unmistakable. He specializes in brand positioning, visual identity systems, messaging architecture, and brand strategy that cuts through crowded markets.</p>
-<h3>Joe — Cofounder &amp; Creative Director</h3>
-<p class="role">Founder of Thirtyfive Productions</p>
-<p>Bringing a rare combination of corporate finance and HR acumen alongside over a decade of directing and filmmaking at Thirtyfive Productions, Joe leads creative direction and commercial video production. He bridges big-picture business objectives with story-driven video content designed to move audiences and drive measurable growth.</p>
+<h2 class="subheading">Meet the Team</h2>
+<div class="team">
+<div class="tm">
+<div class="ph" role="img" aria-label="Photo of Joe Armeni (placeholder)">Photo</div>
+<h3>Joe Armeni</h3>
+<p class="role">Creative Director, DP<br>Cofounder, Rockhound Creative<br>Founder, ThirtyFive Productions</p>
+<button type="button" class="bio-btn" data-bio="joe" aria-expanded="false" aria-controls="bio-joe"><span class="o">Read bio</span><span class="c">Collapse</span></button>
+</div>
+<div class="tm">
+<div class="ph" role="img" aria-label="Photo of Aaron Johnson (placeholder)">Photo</div>
+<h3>Aaron Johnson</h3>
+<p class="role">Brand Strategist &amp; Design Lead<br>Cofounder, Rockhound Creative | Founder, AJ Brand</p>
+<button type="button" class="bio-btn" data-bio="aaron" aria-expanded="false" aria-controls="bio-aaron"><span class="o">Read bio</span><span class="c">Collapse</span></button>
+</div>
+<div class="tm">
+<div class="ph" role="img" aria-label="Photo of Jaclyn Armeni (placeholder)">Photo</div>
+<h3>Jaclyn Armeni</h3>
+<p class="role">Photographer &amp; Designer</p>
+</div>
+</div>
+<div class="bio-panel" id="bio-joe" hidden>
+<h3>Joe Armeni</h3>
+<p>Bringing a rare combination of corporate finance and HR acumen alongside over a decade of directing and filmmaking at ThirtyFive Productions, Joe leads creative direction and commercial video production. He bridges big-picture business objectives with story-driven video content designed to move audiences and drive measurable growth.</p>
+</div>
+<div class="bio-panel" id="bio-aaron" hidden>
+<h3>Aaron Johnson</h3>
+<p>I believe generosity is the best business strategy. I help founders get clear on what they believe and find new ways to give more, stand out, and sell more with a brand they’re proud to lead. I just want to leave the world better than I found it.</p>
+<p>From $0 startups to $1B+ brands, I’ve led hundreds of founders like you through brand transformations, winning hearts, wallets, and 140 awards worldwide, including names like Savannah Bananas, REAL, the American Heart Association, even Army rappers. I once presented a logo in a Sheetz parking lot.</p>
+<p>After 13+ years as a creative director, my closet is full of hats from purpose and company culture to brand identity and campaigns. Today, I help leaders make better business decisions about their brand positioning and marketing, how to turn their unique perspective into action, and stand out in a crowded market. Most people just call me their “brand guy.”</p>
+<p>I’m a white and nerdy husband of one and daddy of two beautiful girls and a sweet little boy. I work from conference rooms, coffee shops, and couches in (occasionally) sunny Morgantown, West Virginia. In my “spare time,” I’m a slowish runner, movie lover, above average board gamer, and tolerable guitarist with an unhinged sweet tooth.</p>
+<p>You can find me just about everywhere <a href="https://www.linkedin.com/in/aaronsbrand" target="_blank" rel="noopener">@aaronsbrand</a>.</p>
+</div>
 
 <h2>Why Brands Choose Rockhound Creative</h2>
 <h3>Integrated Brand Strategy &amp; Video Production</h3>
@@ -165,17 +207,14 @@ body.sub .nav{background:linear-gradient(#ffffff 70%,rgba(255,255,255,0))}.wm h1
 
 <h2>Frequently Asked Questions</h2>
 <h3>What is Rockhound Creative?</h3>
-<p>Rockhound Creative is a full-service brand strategy, design, and commercial video production agency cofounded in 2026 by Brand Strategist Aaron (formerly of Aaron’s Brand) and Creative Director Joe (formerly of Thirtyfive Productions).</p>
+<p>Rockhound Creative is a full-service creative agency offering branding, brand strategy, web design, and commercial video production and photography cofounded in 2026 by Brand Strategist Aaron (<a href="https://www.aaronsbrand.com" target="_blank" rel="noopener">AJ Brand</a>) and Creative Director Joe (<a href="https://www.thirtyfiveproductions.io" target="_blank" rel="noopener">ThirtyFive Productions</a>).</p>
 <h3>Where is Rockhound Creative located?</h3>
 <p>Rockhound Creative is based in Savannah, Georgia, serving clients throughout the Lowcountry (including Bluffton, Hilton Head Island, and Charleston) as well as nationwide across the United States.</p>
 <h3>What services does Rockhound Creative offer?</h3>
 <p>We offer end-to-end brand strategy, visual identity and logo design, brand messaging, creative direction, and commercial video production—allowing businesses to develop their brand identity and flagship video campaigns with one unified team.</p>
 <h3>How did Rockhound Creative start?</h3>
-<p>Cofounders Aaron and Joe became friends in 2013 and spent over a decade running separate companies—Aaron’s Brand (brand strategy and design) and Thirtyfive Productions (video production)—before merging their firms in 2026 to form Rockhound Creative.</p>
+<p>Cofounders Aaron and Joe became friends in 2013 and spent over a decade running separate companies—<a href="https://www.aaronsbrand.com" target="_blank" rel="noopener">AJ Brand</a> (brand strategy and design) and <a href="https://www.thirtyfiveproductions.io" target="_blank" rel="noopener">ThirtyFive Productions</a> (video production)—before forming parent company Rockhound Creative in 2026.</p>
 
-<h2>Ready to align your brand strategy and video production?</h2>
-<p>Based in Savannah, GA, and working with ambitious brands everywhere. Tell us what you’re building.</p>
-<a class="pl y cta" href="#contact">Start a Project →</a>
 </div></main>
 <footer class="ct pad" id="contact" style="margin-left:clamp(14px,2vw,28px);margin-right:clamp(14px,2vw,28px)"><div class="t"><h2>Ready to see how your business scores?</h2><a class="pl" href="#">Get your scorecard</a></div>
 <div class="cols"><div><b>Follow along</b><a href="#">@weare.rockhound</a></div><div><b>Work</b><a href="work.html">Recent work</a><a href="receipts.html">Receipts</a></div><div><b>Us</b><a href="us.html">Joe &amp; Aaron</a></div><div><b>Play</b><a href="dig-for-gems.html">Dig for gems</a></div></div>
@@ -198,4 +237,4 @@ document.querySelectorAll('#fl button').forEach(function(bt){bt.addEventListener
 })();
 </script>
 <link rel="stylesheet" href="scorecard.css"><script src="scorecard.js" defer></script>
-<script>(function(){var n=document.getElementById('nav'),b=document.getElementById('mbtn');if(!n||!b)return;b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'Close':'Menu'});[].forEach.call(n.querySelectorAll('.l a'),function(a){a.addEventListener('click',function(){n.classList.remove('open');b.setAttribute('aria-expanded','false');b.textContent='Menu'})})})();</script><script src="header.js"></script><script src="footer.js"></script></body></html>
+<script>(function(){var n=document.getElementById('nav'),b=document.getElementById('mbtn');if(!n||!b)return;b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'Close':'Menu'});[].forEach.call(n.querySelectorAll('.l a'),function(a){a.addEventListener('click',function(){n.classList.remove('open');b.setAttribute('aria-expanded','false');b.textContent='Menu'})})})();</script><script>(function(){var btns=[].slice.call(document.querySelectorAll('.bio-btn'));function panel(b){return document.getElementById('bio-'+b.getAttribute('data-bio'))}function closeAll(){btns.forEach(function(b){b.setAttribute('aria-expanded','false');panel(b).hidden=true})}btns.forEach(function(b){b.addEventListener('click',function(){var was=b.getAttribute('aria-expanded')==='true';closeAll();if(!was){b.setAttribute('aria-expanded','true');panel(b).hidden=false}})})})();</script><script src="header.js"></script><script src="footer.js"></script></body></html>

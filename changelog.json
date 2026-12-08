@@ -1,5 +1,92 @@
 [
   {
+    "date": "2026-12-08",
+    "title": "Definition block made shorter",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - F - Definition: smaller word, pronunciation and definition, much less space above and below.",
+      "The definition holds to three lines."
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Recent work archived from Home",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - G - Recent work removed from the Agency Home page and saved to archive/home-recent-work.html so it can be restored.",
+      "Home now reads: A Nav, B Header, C Stmt, D Proof, E Us, F Definition, G Steps, H Footer."
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "title": "About page rebuilt: new story and Meet the Team",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Headline now reads \"Rockhound: A Creative Agency / Built on a Decade of Trust\".",
+      "Saved two type styles: Headline and Subheading. Subheading is used on \"The Story Behind Rockhound Creative\" and \"Meet the Team\".",
+      "New story copy. The photo of Joe and Aaron and the closing \"Ready to align\" block with its Start a Project button were removed.",
+      "The Cofounders replaced by Meet the Team: Joe, Aaron and Jaclyn with placeholder photos. Joe and Aaron have Read bio panels, one open at a time.",
+      "Two FAQ answers rewritten. Aaron's Brand renamed AJ Brand, with company links."
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "title": "About page top tightened (published)",
+    "tab": "Agency",
+    "version": "commit 19f8081",
+    "notes": [
+      "Removed the \"Who we are\" label and top spacer, shortened the headline to \"A Creative Agency Built on a Decade of Trust\" and made the photo much smaller."
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Shared header and footer on the site (published)",
+    "tab": "Agency",
+    "version": "commit 362c248",
+    "notes": [
+      "Navigation is now About, Portfolio, Services, Testimonials, Contact in black sentence-case text, with Get your scorecard in steel blue. Inner pages also have a Home link.",
+      "One shared footer on the main pages; its social handle reads @rockhoundcreative.",
+      "Doghouse icon file changed from navy to black."
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Home proof tiles and loader updated (published)",
+    "tab": "Agency",
+    "version": "commit 362c248",
+    "notes": [
+      "First stat now reads \"#1 in America\" with the running company video campaign.",
+      "Two placeholder quotes replaced with five-star reviews for Joe and Aaron.",
+      "Logo tile replaced with an animated Logo Design card.",
+      "Scrolling strip (Story, Credibility, Unique claims, Visual presence) removed.",
+      "Loading animation file replaced."
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Services and Testimonials pages redesigned (published)",
+    "tab": "Agency",
+    "version": "commit 362c248",
+    "notes": [
+      "Services: new headline and intro, and an expandable list of ten services (Branding, Web Design, Photo, Video, Motion Graphics, 3D Animation, Advertising, Brand Strategy, Naming, Packaging).",
+      "Testimonials: new headline, staggered review columns and Read more on each review."
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "title": "Dog loading animation and Dig for Gems page (published)",
+    "tab": "Agency",
+    "version": "commit fe7d706",
+    "notes": [
+      "The pulsing wordmark on the loading screen replaced with the animated dog.",
+      "New Dig for Gems page with the Can You Dig It game.",
+      "Added a Play link to Dig for gems in the footer."
+    ]
+  },
+  {
     "date": "2026-12-05",
     "title": "Who We Are page copy replaced",
     "tab": "Agency",

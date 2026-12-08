@@ -151,7 +151,7 @@ body.ready .kw span{transform:none}
 .bx:nth-child(3):hover,.bx:nth-child(3):focus-within{background:#46b458;color:#1b2a4a}
 .ct .big{position:relative;container-type:inline-size}.ct .big .dog{position:absolute;left:1.05cqw;top:-1.1cqw;width:6.9cqw;height:auto;pointer-events:none}
 #work{margin-top:clamp(50px,6vw,90px)}
-main[data-bp="Us"] .pur{margin-top:clamp(14px,2vw,28px)}
+main[data-bp="Us"] .pur{margin-top:clamp(14px,2vw,28px)} main[data-bp="Definition"]+main .stp{padding-top:clamp(28px,3.2vw,48px)}
 .pur h2{margin:0 0 clamp(22px,3vw,40px);font-size:clamp(3rem,8vw,7.5rem);line-height:.95;letter-spacing:-.03em;font-weight:400;max-width:none}
 .pur .who{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(28px,5vw,80px);align-items:center}
 .pur .who img{margin:0;aspect-ratio:4/3}
@@ -162,11 +162,11 @@ main[data-bp="Us"] .pur{margin-top:clamp(14px,2vw,28px)}
 .pur .wy h3{text-wrap:balance;margin:0 0 14px;font-weight:400;font-size:clamp(1.7rem,3vw,2.7rem);line-height:1.05;letter-spacing:-.02em;color:#fff}
 .pur .wy p{margin:0;font-size:clamp(1.05rem,1.35vw,1.3rem);line-height:1.5}
 @media(max-width:860px){.pur .wy{grid-template-columns:1fr}.pur .who{grid-template-columns:1fr}.pur .who img{order:2}}
-.def{padding:clamp(44px,6vw,90px) 0 clamp(10px,2vw,30px);display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-areas:"w d" "p d";column-gap:clamp(36px,6vw,110px);align-items:center}
-.def h2{grid-area:w;align-self:end;margin:0;font-weight:600;font-size:clamp(2.6rem,7.4vw,6.6rem);line-height:.95;letter-spacing:-.04em;max-width:none;white-space:nowrap}.def h2 i{font-style:normal;color:var(--y);margin:0 .02em}
-.def .ph{grid-area:p;align-self:start;margin:clamp(10px,1.4vw,18px) 0 0;display:flex;gap:14px;align-items:baseline;color:var(--ink);font-size:clamp(1.25rem,2.3vw,2.1rem);font-weight:500}.def .ph em{font-style:italic;font-weight:500;color:var(--ink)}
-.def ol{grid-area:d;margin:0;padding:0;list-style:none;counter-reset:d;max-width:26em}
-.def li{counter-increment:d;position:relative;padding-left:2em;font-size:clamp(1.15rem,2.1vw,1.9rem);line-height:1.25;letter-spacing:-.015em}.def li::before{content:counter(d)".";position:absolute;left:0;color:var(--y);font-weight:600}
+.def{padding:clamp(24px,2.6vw,40px) 0 0;display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-areas:"w d" "p d";column-gap:clamp(36px,6vw,110px);align-items:center}
+.def h2{grid-area:w;align-self:end;margin:0;font-weight:600;font-size:clamp(2.4rem,5.6vw,5rem);line-height:.95;letter-spacing:-.04em;max-width:none;white-space:nowrap}.def h2 i{font-style:normal;color:var(--y);margin:0 .02em}
+.def .ph{grid-area:p;align-self:start;margin:6px 0 0;display:flex;gap:14px;align-items:baseline;color:var(--ink);font-size:clamp(1.05rem,1.7vw,1.5rem);font-weight:500}.def .ph em{font-style:italic;font-weight:500;color:var(--ink)}
+.def ol{grid-area:d;margin:0;padding:0;list-style:none;counter-reset:d}
+.def li{counter-increment:d;position:relative;padding-left:2em;font-size:clamp(1.05rem,1.8vw,1.6rem);line-height:1.25;letter-spacing:-.015em;max-width:24em;text-wrap:balance}.def li::before{content:counter(d)".";position:absolute;left:0;color:var(--y);font-weight:600}
 @media(max-width:700px){.def{grid-template-columns:1fr;grid-template-areas:"w" "p" "d";row-gap:0}.def ol{margin-top:20px}.def h2{font-size:clamp(2.6rem,13vw,4.4rem)}}
 </style><link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="favicon.png"></head><body>
 <div id="intro"><img src="intro-loader.webp" alt="Rockhound"></div>
@@ -199,18 +199,6 @@ main[data-bp="Us"] .pur{margin-top:clamp(14px,2vw,28px)}
 </div></div></section></main>
 
 <main class="pad" data-bp="Definition"><section class="def" id="def" aria-label="Definition of rockhound"><h2 class="rv"><span>rock</span><i>&middot;</i><span>hound</span></h2><p class="ph rv"><span>/&#712;r&auml;k&#716;hound/</span> <em>noun</em></p><ol class="rv"><li>One who searches for ordinary looking rocks in the wild and cuts them open to reveal the crystals and gems concealed within.</li></ol></section></main>
-<main class="pad" data-bp="Recent work">
-<section id="work"><div class="sh"><span class="lab">Recent work</span><div class="fl" id="fl"><button class="on" data-f="all">All</button><button data-f="brand">Brand</button><button data-f="video">Video</button><button data-f="photo">Photo</button><button data-f="web">Web</button></div></div>
-<div class="wg">
-<a class="wc rv" data-c="brand" href="#"><div class="m c1"><em>Brand</em><span>Client<br>Name</span></div><h3>Rebrand placeholder</h3><small># Brand</small></a>
-<a class="wc rv" data-c="video" href="#"><div class="m c2"><em>Video</em><span>Brand<br>Film</span></div><h3>Brand film placeholder</h3><small># Video</small></a>
-<a class="wc rv" data-c="photo" href="#"><div class="m c3"><em>Photo</em><span>Team<br>Portraits</span></div><h3>Photo placeholder</h3><small># Photo</small></a>
-<a class="wc rv" data-c="web" href="#"><div class="m c4"><em>Web</em><span>New<br>Site</span></div><h3>Website placeholder</h3><small># Web</small></a>
-</div><div class="more"><a class="pl" href="#">See more work</a></div></section>
-</main>
-
-
-
 <main class="pad" data-bp="Steps">
 <section class="stp" id="steps"><h2 class="rv">Our Process</h2><p class="stpi rv">Our whole framework is built on generosity and our desire to serve our clients more above all else. We would rather you succeed without us than to ever charge you for something we know you don&rsquo;t need.</p>
 <div class="stairs rv">
