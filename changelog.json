@@ -1,6 +1,16 @@
 [
   {
     "date": "2026-12-08",
+    "title": "Our Process narrowed; centered scorecard button (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - G: on web, the Our Process section is narrower and centered.",
+      "The button under the cards is centered and now reads \"Start with your complimentary scorecard\". It still opens the scorecard form."
+    ]
+  },
+  {
+    "date": "2026-12-08",
     "title": "Home: definition, Proof and Our Process updates; bold footer title (published)",
     "tab": "Agency",
     "version": "see latest",

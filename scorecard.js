@@ -41,6 +41,6 @@ function close(){o.classList.remove('on');document.documentElement.style.overflo
 document.addEventListener('click',function(e){
  var a=e.target.closest&&e.target.closest('a');
  if(!a||a.closest('.sc-o'))return;
- if(/^\s*(get your scorecard|score my brand)\s*$/i.test(a.textContent)){e.preventDefault();open()}
+ if(/^\s*(get your scorecard|score my brand|start with your complimentary scorecard)\s*$/i.test(a.textContent)){e.preventDefault();open()}
 });
 })();
