@@ -11,7 +11,7 @@ const INTRO = process.env.INTRO_SRC || 'intro-loader.webp';
 const SITE = 'https://rockhoundcreative.com';
 const NAME = 'Rockhound';
 const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
-const tints = { Branding:['#4682b4','#fff'], Video:['#1b2a4a','#fff'], Strategy:['#46b458','#16181b'], Web:['#f4f3f0','#1b2a4a'], default:['#ebeae6','#1b2a4a'] };
+const tints = { Branding:['#4682b4','#fff'], Video:['#1b2a4a','#fff'], Strategy:['#cddcec','#1b2a4a'], Web:['#f4f3f0','#1b2a4a'], default:['#ebeae6','#1b2a4a'] };
 
 /* ---------- tiny markdown ---------- */
 function inline(t) {

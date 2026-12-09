@@ -11,7 +11,7 @@
     /* ==========================================================================
        EMBEDDABLE ROCKHOUND 8-BIT ARCADE CABINET STYLING
        Brand Palette: Cream #F5F0E4, Light Cream #FBF8F0, Steel Blue #4682B4,
-       Navy #1B2A4A, Green #46B458, Deep Green #2E7A3C, Green Tint #DDEFD9,
+       Navy #1B2A4A, Green #4682B4, Deep Green #1B2A4A, Green Tint #E4ECF5,
        Near-Black #161818, White #FFFFFF
        ========================================================================== */
     :root {
@@ -19,9 +19,9 @@
       --rh-light-cream: #FBF8F0;
       --rh-steel-blue: #4682B4;
       --rh-navy: #1B2A4A;
-      --rh-green: #46B458;
-      --rh-deep-green: #2E7A3C;
-      --rh-green-tint: #DDEFD9;
+      --rh-green: #4682B4;
+      --rh-deep-green: #1B2A4A;
+      --rh-green-tint: #E4ECF5;
       --rh-near-black: #161818;
       --rh-white: #FFFFFF;
     }
@@ -372,7 +372,7 @@
       };
 
       const GEM_VALUES = {
-        [TILE.EMERALD]: { pts: 50, color: '#46B458', name: 'EMERALD' },
+        [TILE.EMERALD]: { pts: 50, color: '#4682B4', name: 'EMERALD' },
         [TILE.SAPPHIRE]: { pts: 100, color: '#4682B4', name: 'SAPPHIRE' },
         [TILE.RUBY]: { pts: 200, color: '#e11d48', name: 'RUBY' },
         [TILE.DIAMOND]: { pts: 400, color: '#FFFFFF', name: 'DIAMOND' }
@@ -522,7 +522,7 @@
       // Palette Key tuned to Rockhound Brand Guide (V5):
       // Y: Helmet Cream/Gold Accent, W: White #FFFFFF, S: Warm Cream #F5F0E4,
       // B: Steel Blue #4682B4, D: Near-Black #161818, P: Light Cream #FBF8F0,
-      // H: Navy #1B2A4A, R: Crimson Accent, G: Brand Green #46B458,
+      // H: Navy #1B2A4A, R: Crimson Accent, G: Brand Green #4682B4,
       // C: Steel Blue #4682B4, O: Deep Green/Amber Accent, M: Navy #1B2A4A,
       // K: Navy #1B2A4A, L: Cream #F5F0E4
       const PAL = {
@@ -534,9 +534,9 @@
         P: '#FBF8F0',
         H: '#1B2A4A',
         R: '#e11d48',
-        G: '#46B458',
+        G: '#4682B4',
         C: '#4682B4',
-        O: '#2E7A3C',
+        O: '#1B2A4A',
         M: '#1B2A4A',
         K: '#1B2A4A',
         L: '#F5F0E4'
@@ -1188,10 +1188,10 @@
           if (targetTile === TILE.TOPSOIL || targetTile === TILE.CLAY ||
               targetTile === TILE.STONE || targetTile === TILE.MAGMA_ROCK) {
             const hardnessMap = {
-              [TILE.TOPSOIL]: { delay: 0.12, pts: 5, color: '#DDEFD9', hard: 1.0 },
+              [TILE.TOPSOIL]: { delay: 0.12, pts: 5, color: '#E4ECF5', hard: 1.0 },
               [TILE.CLAY]: { delay: 0.14, pts: 10, color: '#F5F0E4', hard: 1.2 },
               [TILE.STONE]: { delay: 0.18, pts: 15, color: '#4682B4', hard: 1.5 },
-              [TILE.MAGMA_ROCK]: { delay: 0.21, pts: 25, color: '#2E7A3C', hard: 1.7 }
+              [TILE.MAGMA_ROCK]: { delay: 0.21, pts: 25, color: '#1B2A4A', hard: 1.7 }
             };
             const info = hardnessMap[targetTile];
             this.grid[nr][nc] = TILE.EMPTY;
@@ -1244,8 +1244,8 @@
             this.oxygen = Math.min(this.maxOxygen, this.oxygen + 20);
             this.score += 75;
             this.saveHighScore();
-            this.spawnBurst(nc * TILE_SIZE + 8, HUD_H + nr * TILE_SIZE + 8, '#46B458', 12);
-            this.spawnPopup(nc * TILE_SIZE + 8, HUD_H + nr * TILE_SIZE, 'TURBO LIGHT!', '#DDEFD9');
+            this.spawnBurst(nc * TILE_SIZE + 8, HUD_H + nr * TILE_SIZE + 8, '#4682B4', 12);
+            this.spawnPopup(nc * TILE_SIZE + 8, HUD_H + nr * TILE_SIZE, 'TURBO LIGHT!', '#E4ECF5');
             this.audio.playPowerup();
             this.movePlayerTo(nc, nr, 0.11 * speedMult);
             return;
@@ -1278,8 +1278,8 @@
             for (let c = 0; c < COLS; c++) {
               if (this.grid[r][c] === TILE.EXIT_LOCKED) {
                 this.grid[r][c] = TILE.EXIT_OPEN;
-                this.spawnBurst(c * TILE_SIZE + 8, HUD_H + r * TILE_SIZE + 8, '#34d399', 18);
-                this.spawnPopup(c * TILE_SIZE + 8, HUD_H + r * TILE_SIZE - 4, 'SHAFT OPEN!', '#34d399');
+                this.spawnBurst(c * TILE_SIZE + 8, HUD_H + r * TILE_SIZE + 8, '#6fb1e8', 18);
+                this.spawnPopup(c * TILE_SIZE + 8, HUD_H + r * TILE_SIZE - 4, 'SHAFT OPEN!', '#6fb1e8');
               }
             }
           }
@@ -1390,7 +1390,7 @@
               this.enemies.splice(i, 1);
               this.score += 250;
               this.saveHighScore();
-              this.spawnBurst(col * TILE_SIZE + 8, HUD_H + row * TILE_SIZE + 8, '#46B458', 16);
+              this.spawnBurst(col * TILE_SIZE + 8, HUD_H + row * TILE_SIZE + 8, '#4682B4', 16);
               this.spawnPopup(col * TILE_SIZE + 8, HUD_H + row * TILE_SIZE, 'SMASH +250!', '#FBF8F0');
               this.audio.playSquash();
             }
@@ -1458,7 +1458,7 @@
                   this.enemies.splice(k, 1);
                   this.score += 150;
                   this.saveHighScore();
-                  this.spawnPopup(c * TILE_SIZE + 8, HUD_H + r * TILE_SIZE, '+150', '#DDEFD9');
+                  this.spawnPopup(c * TILE_SIZE + 8, HUD_H + r * TILE_SIZE, '+150', '#E4ECF5');
                 }
               }
 
@@ -1662,11 +1662,11 @@
             speck2 = '#161818';
           } else if (tile === TILE.STONE) {
             base = '#1B2A4A';
-            speck1 = '#2E7A3C';
+            speck1 = '#1B2A4A';
             speck2 = '#161818';
           } else if (tile === TILE.MAGMA_ROCK) {
             base = '#161818';
-            speck1 = '#2E7A3C';
+            speck1 = '#1B2A4A';
             speck2 = '#4682B4';
           }
 
@@ -1683,12 +1683,12 @@
 
           // Brand Green & Green Tint turf rim along top topsoil row
           if (tile === TILE.TOPSOIL && r === 1) {
-            ctx.fillStyle = '#2E7A3C';
+            ctx.fillStyle = '#1B2A4A';
             ctx.fillRect(x, y, 16, 3);
-            ctx.fillStyle = '#46B458';
+            ctx.fillStyle = '#4682B4';
             ctx.fillRect(x + 2, y, 4, 2);
             ctx.fillRect(x + 10, y, 4, 2);
-            ctx.fillStyle = '#DDEFD9';
+            ctx.fillStyle = '#E4ECF5';
             ctx.fillRect(x + 6, y, 2, 1);
           }
         }
@@ -1697,13 +1697,13 @@
           const ctx = this.ctx;
           ctx.fillStyle = '#1B2A4A';
           ctx.fillRect(x + 1, y + 1, 14, 15);
-          ctx.strokeStyle = unlocked ? '#46B458' : '#4682B4';
+          ctx.strokeStyle = unlocked ? '#4682B4' : '#4682B4';
           ctx.lineWidth = 1;
           ctx.strokeRect(x + 1.5, y + 1.5, 13, 14);
 
           if (unlocked) {
             // Glowing elevator ladder rungs in Brand Green & Green Tint
-            const pulse = Math.floor(this.globalTime * 6) % 2 === 0 ? '#DDEFD9' : '#46B458';
+            const pulse = Math.floor(this.globalTime * 6) % 2 === 0 ? '#E4ECF5' : '#4682B4';
             ctx.fillStyle = pulse;
             ctx.fillRect(x + 4, y + 2, 1, 13);
             ctx.fillRect(x + 11, y + 2, 1, 13);
@@ -1755,7 +1755,7 @@
                 const wobX = meta && !meta.falling ? (Math.floor(this.globalTime * 36) % 2 === 0 ? -1 : 1) : 0;
                 this.drawBitmap(SPRITES.boulder, x + wobX, y);
               } else if (t === TILE.EMERALD) {
-                this.drawBitmap(SPRITES.gem, x, y, false, { G: '#46B458', W: '#DDEFD9' });
+                this.drawBitmap(SPRITES.gem, x, y, false, { G: '#4682B4', W: '#E4ECF5' });
               } else if (t === TILE.SAPPHIRE) {
                 this.drawBitmap(SPRITES.gem, x, y, false, { G: '#4682B4', W: '#FFFFFF' });
               } else if (t === TILE.RUBY) {
@@ -1763,9 +1763,9 @@
               } else if (t === TILE.DIAMOND) {
                 this.drawBitmap(SPRITES.diamond, x, y, false, { C: '#4682B4', W: '#FFFFFF' });
               } else if (t === TILE.TNT_PICKUP) {
-                this.drawBitmap(SPRITES.tnt, x, y, false, { R: '#4682B4', Y: '#46B458' });
+                this.drawBitmap(SPRITES.tnt, x, y, false, { R: '#4682B4', Y: '#4682B4' });
               } else if (t === TILE.LANTERN) {
-                this.drawBitmap(SPRITES.lantern, x, y, false, { Y: '#46B458', W: '#DDEFD9' });
+                this.drawBitmap(SPRITES.lantern, x, y, false, { Y: '#4682B4', W: '#E4ECF5' });
               } else if (t === TILE.EXIT_LOCKED || t === TILE.EXIT_OPEN) {
                 this.drawExitShaft(x, y, t === TILE.EXIT_OPEN);
               } else {
@@ -1784,7 +1784,7 @@
               bx,
               by,
               false,
-              flash ? { R: '#FFFFFF', W: '#4682B4' } : { R: '#4682B4', Y: '#46B458' }
+              flash ? { R: '#FFFFFF', W: '#4682B4' } : { R: '#4682B4', Y: '#4682B4' }
             );
           }
 
@@ -1805,7 +1805,7 @@
                 e.px,
                 e.py,
                 false,
-                { O: '#2E7A3C', W: '#DDEFD9' }
+                { O: '#1B2A4A', W: '#E4ECF5' }
               );
             }
           }
@@ -1867,7 +1867,7 @@
             this.renderModal(
               `DEPTH ${this.stage} CLEARED!`,
               `AIR BONUS +${Math.floor(this.oxygen) * 10} PTS`,
-              '#46B458'
+              '#4682B4'
             );
           } else if (this.state === 'GAMEOVER') {
             this.renderGameOver();
@@ -1896,7 +1896,7 @@
           // Gem Quota Progress & Depth
           const quotaMet = this.gemsCollected >= this.gemsNeeded;
           ctx.textAlign = 'center';
-          ctx.fillStyle = quotaMet ? '#2E7A3C' : '#4682B4';
+          ctx.fillStyle = quotaMet ? '#1B2A4A' : '#4682B4';
           ctx.fillText(`GEMS ${this.gemsCollected}/${this.gemsNeeded}`, 114, 3);
           ctx.fillStyle = '#1B2A4A';
           ctx.fillText(`DEPTH ${this.stage}`, 114, 13);
@@ -1904,7 +1904,7 @@
           // TNT Count & High Score
           ctx.fillStyle = '#1B2A4A';
           ctx.fillText(`TNT:${this.player ? this.player.tnt : 0}`, 196, 3);
-          ctx.fillStyle = '#2E7A3C';
+          ctx.fillStyle = '#1B2A4A';
           ctx.fillText(`HI:${String(this.highScore).padStart(5, '0')}`, 196, 13);
 
           // Remaining Lives (Brand Helmets)
@@ -1915,7 +1915,7 @@
             const lx = LOGIC_W - 14 - i * 11;
             ctx.fillStyle = '#1B2A4A';
             ctx.fillRect(lx, 13, 8, 5);
-            ctx.fillStyle = '#46B458';
+            ctx.fillStyle = '#4682B4';
             ctx.fillRect(lx + 6, 14, 2, 2);
           }
 
@@ -1928,9 +1928,9 @@
 
           const pct = Math.max(0, Math.min(1, this.oxygen / this.maxOxygen));
           const barW = Math.round((LOGIC_W - 46) * pct);
-          ctx.fillStyle = '#DDEFD9';
+          ctx.fillStyle = '#E4ECF5';
           ctx.fillRect(42, barY + 2, LOGIC_W - 46, 4);
-          ctx.fillStyle = pct < 0.25 ? '#e11d48' : pct < 0.5 ? '#4682B4' : '#46B458';
+          ctx.fillStyle = pct < 0.25 ? '#e11d48' : pct < 0.5 ? '#4682B4' : '#4682B4';
           ctx.fillRect(42, barY + 2, barW, 4);
 
           ctx.font = '6px "Press Start 2P", "Courier New", monospace';
@@ -1970,12 +1970,12 @@
           // Gem & Item Legend
           const frame = Math.floor(this.globalTime * 4) % 2;
           const items = [
-            { fn: () => this.drawBitmap(SPRITES.gem, 44, 64, false, { G: '#46B458', W: '#DDEFD9' }), label: 'EMERALD  50' },
+            { fn: () => this.drawBitmap(SPRITES.gem, 44, 64, false, { G: '#4682B4', W: '#E4ECF5' }), label: 'EMERALD  50' },
             { fn: () => this.drawBitmap(SPRITES.gem, 44, 82, false, { G: '#4682B4', W: '#FFFFFF' }), label: 'SAPPHIRE 100' },
             { fn: () => this.drawBitmap(SPRITES.gem, 44, 100, false, { G: '#e11d48', W: '#FBF8F0' }), label: 'RUBY     200' },
             { fn: () => this.drawBitmap(SPRITES.diamond, 44, 118, false, { C: '#4682B4', W: '#FFFFFF' }), label: 'DIAMOND  400' },
-            { fn: () => this.drawBitmap(SPRITES.tnt, 174, 64, false, { R: '#4682B4', Y: '#46B458' }), label: 'TNT BLAST' },
-            { fn: () => this.drawBitmap(SPRITES.lantern, 174, 82, false, { Y: '#46B458', W: '#DDEFD9' }), label: 'AIR + SPEED' },
+            { fn: () => this.drawBitmap(SPRITES.tnt, 174, 64, false, { R: '#4682B4', Y: '#4682B4' }), label: 'TNT BLAST' },
+            { fn: () => this.drawBitmap(SPRITES.lantern, 174, 82, false, { Y: '#4682B4', W: '#E4ECF5' }), label: 'AIR + SPEED' },
             { fn: () => this.drawBitmap(frame === 0 ? SPRITES.batA : SPRITES.batB, 174, 100, false, { M: '#4682B4', W: '#FFFFFF' }), label: 'CRITTER' },
             { fn: () => this.drawBitmap(SPRITES.boulder, 174, 118), label: 'BOULDER' }
           ];
@@ -1997,7 +1997,7 @@
           if (Math.floor(this.globalTime * 2.5) % 2 === 0) {
             ctx.textAlign = 'center';
             ctx.font = '8px "Press Start 2P", "Courier New", monospace';
-            ctx.fillStyle = '#2E7A3C';
+            ctx.fillStyle = '#1B2A4A';
             ctx.fillText('PRESS SPACE OR TAP TO DIG!', LOGIC_W / 2, 172);
           }
 
@@ -2044,7 +2044,7 @@
           ctx.fillStyle = '#161818';
           ctx.fillText(`FINAL SCORE: ${this.score}`, LOGIC_W / 2, 111);
 
-          ctx.fillStyle = '#2E7A3C';
+          ctx.fillStyle = '#1B2A4A';
           ctx.fillText(`HIGH SCORE:  ${this.highScore}`, LOGIC_W / 2, 126);
 
           if (Math.floor(this.globalTime * 2.6) % 2 === 0) {

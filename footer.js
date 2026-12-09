@@ -12,13 +12,14 @@
     '<div><b>Play</b><a href="dig-for-gems.html">Dig for gems</a></div>',
     '</div>',
     '<div class="big" aria-hidden="true"><img class="dog" src="dog-blue.svg" alt=""><img src="logo-blue.svg" alt=""></div>',
+    '<div class="legal"><span>&copy; 2026 Rockhound Creative</span><a href="mailto:hello@rockhoundcreative.com">hello@rockhoundcreative.com</a></div>',
     '</footer>'
   ].join('');
   if (!document.getElementById('site-footer-style')) {
     var st = document.createElement('style');
     st.id = 'site-footer-style';
-    st.textContent = '.ct .big{position:relative;container-type:inline-size}.ct .big .dog{position:absolute;left:1.05cqw;top:-1.1cqw;width:6.9cqw;height:auto;pointer-events:none}footer.ct h2{font-weight:700}'
-      + '@media(min-width:901px){footer.ct{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:clamp(24px,4vw,64px);align-items:start}footer.ct .t{grid-column:1;grid-row:1;display:block;max-width:820px}footer.ct .t h2{display:inline}footer.ct .t .pl{display:inline-block;overflow:hidden;vertical-align:baseline;margin-left:clamp(14px,1.6vw,24px)}footer.ct .cols{grid-column:2;grid-row:1;margin-top:clamp(10px,1.4vw,22px);gap:clamp(24px,3.4vw,52px)}footer.ct .big{grid-column:1/-1;grid-row:2}}';
+    st.textContent = '.ct .big{position:relative;container-type:inline-size}.ct .big .dog{position:absolute;left:1.05cqw;top:-1.1cqw;width:6.9cqw;height:auto;pointer-events:none}footer.ct h2{font-weight:700}footer.ct .legal{padding-bottom:clamp(16px,2vw,28px);display:flex;justify-content:space-between;align-items:baseline;gap:12px 24px;flex-wrap:wrap;margin-top:clamp(14px,1.8vw,26px);font-size:.85rem;font-weight:500;color:inherit}footer.ct .legal a{color:inherit;text-decoration:none}footer.ct .legal a:hover{text-decoration:underline}'
+      + '@media(min-width:901px){footer.ct{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:clamp(24px,4vw,64px);align-items:start}footer.ct .t{grid-column:1;grid-row:1;display:block;max-width:820px}footer.ct .t h2{display:inline}footer.ct .t .pl{display:inline-block;overflow:hidden;vertical-align:baseline;margin-left:clamp(14px,1.6vw,24px)}footer.ct .cols{grid-column:2;grid-row:1;margin-top:clamp(10px,1.4vw,22px);gap:clamp(24px,3.4vw,52px)}footer.ct .big{grid-column:1/-1;grid-row:2}footer.ct .legal{grid-column:1/-1;grid-row:3}}';
     document.head.appendChild(st);
   }
   var t = document.createElement('template');

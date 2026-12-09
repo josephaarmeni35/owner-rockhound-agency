@@ -1,6 +1,30 @@
 [
   {
     "date": "2026-12-09",
+    "title": "Universal header: big wordmark fades into a sticky menu bar (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Every page, including Home, now opens with the big Rockhound wordmark (the old Home - B - Image) at the very top. It is part of the shared header, so it is no longer inside Home - B - Header.",
+      "As soon as you start to scroll, the menu bar appears right away (no fade) and the big wordmark shrinks and glides up into the small logo at the top left, stretching slightly on the way like a genie effect. The bar stays stuck to the top with the small logo, the scorecard note, and About, Portfolio, Services, Testimonials and Contact pushed to the right, next to Get your scorecard. The move finishes within about 110px of scrolling.",
+      "At the very top of the page only the wordmark shows. On phones the Menu button stays visible at the top the whole time and the wordmark fades out instead of travelling.",
+      "The text Home link is gone; the small logo in the sticky bar and the big wordmark both go home. The doghouse icon is no longer used in the header. The scorecard note hides on screens narrower than 1180px so the links have room. Header.js now runs the header on every page; header-home.js is no longer used.",
+      "Both the big wordmark and the small logo in the sticky bar are navy blue (new file logo-navy.svg)."
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Green removed everywhere; footer bottom line added (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Every green on the site is gone. The review tile in Home - D (bottom right) is now light blue, the stat tile hover is steel blue, and the Strategy blog tile is light blue. Any button, accent word or icon that was green is now steel blue.",
+      "Dig for Gems: the game's green labels, buttons and highlights are now steel blue and navy, and the light green panels are light blue.",
+      "Footer, on every page: \"© 2026 Rockhound Creative\" sits at the very bottom left and hello@rockhoundcreative.com (a mailto link) at the very bottom right. On phones they wrap onto two lines."
+    ]
+  },
+  {
+    "date": "2026-12-09",
     "title": "Home - D cards 1 and 3 restyled; Home - C text updated (published)",
     "tab": "Agency",
     "version": "see latest",
