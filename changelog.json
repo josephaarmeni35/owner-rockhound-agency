@@ -1,6 +1,38 @@
 [
   {
     "date": "2026-12-09",
+    "title": "Home - D cards 1 and 3 restyled; Home - C text updated (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Card 3 now shows a large \"50\" with \"New Contracts\" stacked beside it, the two lines matching the height of the 50, and the line \"Within 6 months of this contractor's rebrand and web re-design.\"",
+      "Card 1 uses the same layout: a large \"#1\" with \"in America\" stacked beside it, the same size as the 50 on card 3.",
+      "The See work link became Visit site and goes to rebuildersrestoration.com, opening in a new tab.",
+      "The number and stacked words scale down together on phones so they stay inside the small tile.",
+      "Home - C now reads \"Customers have endless options. We help make you the easy choice.\""
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Home proof tile 2 now shows Mission, Vision and Values (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - D - Card 2: the placeholder quote is replaced by Mission (Transforming overlooked businesses into unforgettable brands.), Vision (A world where every business shines without shouting.) and Values (Live generously, think differently, be remarkable, have some fun.).",
+      "The three titles are in sentence case, bold, and the same size as the large text in Home - E (Text 1), in steel blue. The See work link is removed from this tile."
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Footer button moved beside the title (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - H: on web, the Get your scorecard button now sits right next to the question mark in the footer title instead of under it, with its bottom edge flush with the bottom of the question mark. The footer is about 180px shorter than before the reorganization. Phone layout unchanged."
+    ]
+  },
+  {
+    "date": "2026-12-09",
     "title": "Footer reorganized on every page (published)",
     "tab": "Agency",
     "version": "see latest",
