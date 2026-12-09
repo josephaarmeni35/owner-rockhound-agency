@@ -1,7 +1,7 @@
 /* Universal header: big Rockhound wordmark at the top of every page that fades out on scroll
    while the compact menu bar fades in and sticks to the top. Edit here once for every page. */
 (function(){
-var css='.nav .hm{margin-right:0;display:inline-flex;align-items:center;flex:none;align-self:center;line-height:0}.nav .hm img{height:15px!important;width:auto;display:block;opacity:0}'
+var css='.nav .hm{margin-right:0;display:inline-flex;align-items:center;flex:none;align-self:center;line-height:0}.nav .hm img{height:20px!important;width:auto;display:block;opacity:0}'
 +'.nav .l{display:flex;align-items:center;gap:0;flex-wrap:nowrap}.nav .r{display:flex;align-items:center;justify-content:flex-end;gap:10px;flex-wrap:nowrap}@media(max-width:1180px){.nav .news{display:none}}'
 +'.nav .l .pl,.nav .l .pl:hover{background:none!important;color:#161818!important;text-transform:none;letter-spacing:0;font-size:1rem;font-weight:600;padding:8px 9px}'
 +'.nav .l .pl{position:relative;overflow:hidden}.nav .l .pl::after{content:"";position:absolute;left:9px;right:9px;bottom:4px;height:2px;background:#161818;transform:scaleX(0);transform-origin:left center;transition:transform .45s cubic-bezier(.2,.8,.2,1)}.nav .l .pl:hover::after,.nav .l .pl:focus-visible::after{transform:scaleX(1)}'
@@ -12,7 +12,7 @@ var css='.nav .hm{margin-right:0;display:inline-flex;align-items:center;flex:non
 /* sticky bar: hidden at the top of the page, fades in as you scroll */
 +'.nav{position:fixed!important;top:0;left:0;right:0;z-index:60;background:#fff!important;border-bottom:1px solid rgba(227,227,227,var(--hp,0));opacity:var(--hp,0);visibility:hidden;transition:visibility 0s .2s}'
 +'.nav.on,.nav:focus-within,.nav.open{visibility:visible;transition:none}.nav:focus-within,.nav.open{opacity:1}'
-+'html{scroll-padding-top:64px}'
++'html{scroll-padding-top:74px}@media(min-width:821px){.nav{padding-top:17px!important;padding-bottom:17px!important}}'
 /* big wordmark */
 +'.hgl{position:fixed;left:0;top:0;z-index:70;display:none;line-height:0;transform-origin:50% 50%;will-change:transform,left,top,width}.hgl img{width:100%;height:auto;display:block}.hgl.on{display:block}.hwm.g a{visibility:hidden}'
 +'.hwm{padding-top:clamp(22px,3vw,44px);will-change:opacity}.hwm a{display:block;line-height:0}.hwm img{width:100%;height:auto;display:block}'

@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-09",
+    "title": "Sticky menu bar taller, small wordmark bigger (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "The sticky menu bar is a little taller on web, and the small Rockhound wordmark in it went from 15px to 20px tall. The big wordmark shrinks into the new size. Phones are unchanged."
+    ]
+  },
+  {
+    "date": "2026-12-09",
     "title": "Header announcement line removed (published)",
     "tab": "Agency",
     "version": "see latest",
