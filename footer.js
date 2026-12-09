@@ -18,7 +18,7 @@
   if (!document.getElementById('site-footer-style')) {
     var st = document.createElement('style');
     st.id = 'site-footer-style';
-    st.textContent = '.ct .big{position:relative;container-type:inline-size}.ct .big .dog{position:absolute;left:1.05cqw;top:-1.1cqw;width:6.9cqw;height:auto;pointer-events:none}';
+    st.textContent = '.ct .big{position:relative;container-type:inline-size}.ct .big .dog{position:absolute;left:1.05cqw;top:-1.1cqw;width:6.9cqw;height:auto;pointer-events:none}footer.ct h2{font-weight:700}';
     document.head.appendChild(st);
   }
   var t = document.createElement('template');

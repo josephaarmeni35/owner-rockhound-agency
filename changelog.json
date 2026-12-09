@@ -1,6 +1,42 @@
 [
   {
     "date": "2026-12-08",
+    "title": "Home: definition, Proof and Our Process updates; bold footer title (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - D - Proof: the word \"Proof\" removed; the grey line stays.",
+      "Home - F - Definition: content centered, still three lines, with a thin grey divider underneath.",
+      "Home - G: Our Process title uses the Headline style; intro text corrected (\"above all else\", \"rather see you succeed\").",
+      "Home - G: on web, the title and paragraph sit above cards 1 and 2.",
+      "Home - G: cards renamed Scorecard, Strategy Session, Partnership; the small labels on cards 2 and 3 removed.",
+      "Home - G - Card 3: navy blue with new partnership text.",
+      "Footer title is bold on every page that uses the shared footer."
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Portfolio, Services and Testimonials narrowed to match About (published, 0b1003a)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Portfolio, Services and Testimonials now sit in the same centered column as About on web.",
+      "Testimonials: the large 100% and stars are slightly smaller so they fit the column.",
+      "Phone layout is unchanged."
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Dig for Gems side margins match Home (draft only, not published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Dig for Gems page and its footer now use the same side margins as Home.",
+      "About was widened to match, then put back to its centered column because it is easier to read."
+    ]
+  },
+  {
+    "date": "2026-12-08",
     "title": "Definition block made shorter",
     "tab": "Agency",
     "version": "see latest",
