@@ -20,7 +20,6 @@ var css='.nav .hm{margin-right:0;display:inline-flex;align-items:center;flex:non
 +'@media(max-width:820px){.nav{display:flex!important;flex-direction:column;align-items:center;gap:8px;opacity:1;visibility:visible;border-bottom-color:#e3e3e3}.nav .news{display:none}.nav .r{display:none}.nav.open .r{display:flex;flex-direction:column;align-items:center;width:100%;gap:8px}.nav.open .l{flex-direction:column;align-items:center;width:100%}.nav .mbtn{display:inline-block}.nav .hm{display:none}.hwm{padding-top:64px}html{scroll-padding-top:60px}}';
 var tpl='<nav class="nav pad" id="nav">'
 +'<a class="hm" href="index.html" aria-label="Rockhound home"><img src="logo-navy.svg" alt="Rockhound"></a>'
-+'<div class="news"><b>New:</b> The Rockhound scorecard is live &mdash; <a href="#" style="text-decoration:underline">get yours</a></div>'
 +'<div class="r"><div class="l">'
 +'<a class="pl" href="us.html">About</a><a class="pl" href="work.html">Portfolio</a><a class="pl" href="services.html">Services</a><a class="pl" href="receipts.html">Testimonials</a><a class="pl" href="index.html#contact">Contact</a></div>'
 +'<a class="pl y" href="#">Get your scorecard</a></div>'

@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-09",
+    "title": "Header announcement line removed (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Removed \"New: The Rockhound scorecard is live — get yours\" from the sticky menu bar on every page. The Get your scorecard button stays."
+    ]
+  },
+  {
+    "date": "2026-12-09",
     "title": "Universal header: big wordmark fades into a sticky menu bar (published)",
     "tab": "Agency",
     "version": "see latest",
