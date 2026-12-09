@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-09",
+    "title": "Footer reorganized on every page (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Footer now has three columns: Follow along (Instagram, LinkedIn), See more (About, Portfolio, Services, Testimonials, Blog) and Play (Dig for gems). The Work and Us columns and the @rockhoundcreative line are gone.",
+      "On web, the link columns now sit to the right of the footer title and the Get your scorecard button sits under the title, so the footer is about 110px shorter. Phone layout is unchanged.",
+      "Dig for Gems now uses the same footer links as every other page.",
+      "Instagram and LinkedIn links are placeholders until the real addresses are added."
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Blog added (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "New Blog page (blog.html): featured post, category filters, card grid in the same 880px column and palette as the other pages",
+      "Each post is its own page (blog-your-post-title.html) with title, share image, description and Google article markup, plus a scorecard call-to-action and two 'Keep reading' cards",
+      "Four sample posts included as placeholders (Branding, Web, Strategy, Video); replace or delete them",
+      "Posts are plain text files in blog-src/posts. Run node blog-src/build.js to regenerate the pages, posts.json, sitemap.xml and rss.xml",
+      "Blog link added to the footer (not in the top menu)"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Scorecard buttons in sentence case (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Every scorecard button, on all pages, now uses sentence case like the one in the top menu."
+    ]
+  },
+  {
     "date": "2026-12-08",
     "title": "Proof tiles keep the web layout on phones (published)",
     "tab": "Agency",

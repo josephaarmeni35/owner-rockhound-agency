@@ -44,3 +44,5 @@ document.addEventListener('click',function(e){
  if(/^\s*(get your scorecard|score my brand|start with your complimentary scorecard)\s*$/i.test(a.textContent)){e.preventDefault();open()}
 });
 })();
+/* scorecard buttons: sentence case everywhere */
+[].forEach.call(document.querySelectorAll('a.pl,button'),function(b){if(/scorecard|score my brand/i.test(b.textContent)){b.style.textTransform='none';b.style.letterSpacing='0'}});
