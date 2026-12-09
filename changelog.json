@@ -1,6 +1,25 @@
 [
   {
     "date": "2026-12-08",
+    "title": "Proof tiles keep the web layout on phones (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - D - Proof: on phones, the six tiles keep the same three-column arrangement as web, scaled down."
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Process cards swipe sideways on phones (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - G: on phones, the cards keep the staircase look and swipe sideways, one step at a time, with larger text.",
+      "The button under them fits on one line on phones. Web layout unchanged."
+    ]
+  },
+  {
+    "date": "2026-12-08",
     "title": "Our Process narrowed; centered scorecard button (published)",
     "tab": "Agency",
     "version": "see latest",
