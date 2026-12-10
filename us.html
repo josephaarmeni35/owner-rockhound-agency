@@ -148,56 +148,136 @@ body.sub .nav{background:linear-gradient(#ffffff 70%,rgba(255,255,255,0))}.wm h1
 .wp p a:not(.cta){color:inherit;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
 .wp p a:not(.cta):hover{color:#4682b4}
 
+/* about: inserted design blocks. --u = one mockup pixel (1346 wide) */
+.um{container-type:inline-size;margin:0 calc(-1*clamp(14px,2vw,28px));--u:min(.07429cqw,1.07px);background:#fffffd;color:#161818}
+.um *{margin:0;padding:0}
+.um-in{width:calc(var(--u)*1160);margin:0 auto;position:relative}
+.um br{display:inline}
+.um-intro .um-in{padding:calc(var(--u)*34) 0 calc(var(--u)*51)}
+.um-intro p{position:relative;left:calc(var(--u)*-4);font-size:calc(var(--u)*31.35);line-height:calc(var(--u)*40.7);color:#333;white-space:nowrap}
+.um-dog{position:absolute;right:calc(var(--u)*-5);top:calc(var(--u)*32);width:calc(var(--u)*369);height:auto}
+.um-acts{display:flex;align-items:center;gap:calc(var(--u)*15);position:relative;left:calc(var(--u)*-4);margin-top:calc(var(--u)*32)!important}
+.um-acts a{font-size:calc(var(--u)*19.5);font-weight:600;line-height:calc(var(--u)*43)}
+.um-acts a.um-pill{background:#172236;color:#fff;border-radius:999px;width:calc(var(--u)*142);text-align:center}
+.um-acts a.um-pill:hover{background:#4578a3}
+.um-acts a:not(.um-pill):hover{color:#4578a3}
+.um-mis{background:#172236;color:#fff;text-align:center}
+.um-mis .um-in{height:calc(var(--u)*418)}
+.um-sl{position:absolute;left:0;right:0;top:calc(var(--u)*86);opacity:0;visibility:hidden;transition:opacity .4s,visibility .4s}
+.um-sl.on{opacity:1;visibility:visible}
+.um-sl b{display:block;font-size:calc(var(--u)*19.5);line-height:calc(var(--u)*26);font-weight:600}
+.um-sl p{font-size:calc(var(--u)*56);line-height:calc(var(--u)*69.5);margin:calc(var(--u)*13) auto 0;max-width:calc(var(--u)*900)}
+.um-arr{position:absolute;top:calc(var(--u)*189);width:calc(var(--u)*40);height:calc(var(--u)*40);background:none;border:0;cursor:pointer;color:#4578a3}
+.um-arr svg{width:calc(var(--u)*14);height:calc(var(--u)*24);display:block;margin:auto}
+.um-arr:hover{color:#fff}
+.um-prev{left:calc(var(--u)*60)}.um-next{right:calc(var(--u)*72)}
+.um-dots{position:absolute;left:0;right:0;top:calc(var(--u)*297);display:flex;justify-content:center;gap:calc(var(--u)*8.5)}
+.um-dots button{width:calc(var(--u)*21);height:calc(var(--u)*21);border-radius:50%;border:1px solid #fff;background:none;cursor:pointer}
+.um-dots button[aria-current=true]{background:#fff}
+.um h2{font-weight:400;font-size:calc(var(--u)*57);line-height:calc(var(--u)*68);letter-spacing:-.01em;color:#161818}
+.um-team .um-in{padding:calc(var(--u)*80) 0 calc(var(--u)*88)}
+.um-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:calc(var(--u)*40)}
+.um-team .um-grid{margin-top:calc(var(--u)*22)!important}
+.um-ph{position:relative;border-radius:calc(var(--u)*6);overflow:hidden;aspect-ratio:360/450;background:#4578a3}
+.um-ph img{width:100%;height:100%;object-fit:cover}
+.um-li{position:absolute;right:0;bottom:0;width:calc(var(--u)*47);height:calc(var(--u)*47);background:#172236;color:#fff;border-radius:calc(var(--u)*6);display:grid;place-items:center}
+.um-li svg{width:calc(var(--u)*34);height:calc(var(--u)*34);display:block}
+.um-team h3{font-size:calc(var(--u)*23);line-height:calc(var(--u)*30);font-weight:600;color:#222;margin-top:calc(var(--u)*18)}
+.um-team .um-role{font-size:calc(var(--u)*14);line-height:calc(var(--u)*22);color:#222}
+.um-bio{font:inherit;font-size:calc(var(--u)*15);font-weight:600;color:#222;background:none;border:0;cursor:pointer;margin-top:calc(var(--u)*24)!important;line-height:calc(var(--u)*20)}
+.um-bio span{text-decoration:underline;text-underline-offset:calc(var(--u)*4)}
+.um-bio:hover{color:#4578a3}
+.um-panel{margin-top:calc(var(--u)*34)!important;padding-top:calc(var(--u)*26)!important;border-top:1px solid #e3e3e3;max-width:calc(var(--u)*760)}
+.um-panel[hidden]{display:none}
+.um-panel p{font-size:max(15px,calc(var(--u)*17));line-height:1.65;color:#333;margin-top:12px}
+.um-panel h3{margin-top:0}
+.um-kind{background:#faf9f7}
+.um-kind .um-in{padding:calc(var(--u)*41) 0 calc(var(--u)*62)}
+.um-kind .um-grid{margin-top:calc(var(--u)*18)!important;align-items:start}
+.um-col{display:flex;flex-direction:column;gap:calc(var(--u)*33)}
+.um-col:nth-child(2){gap:calc(var(--u)*28)}
+.um-q{background:#fffffd;border-radius:calc(var(--u)*6);display:flex;flex-direction:column;padding:calc(var(--u)*35) calc(var(--u)*4) calc(var(--u)*23) calc(var(--u)*26)!important;min-height:calc(var(--u)*324);transition:background .25s,color .25s;color:#333}
+.um-q.tall{min-height:calc(var(--u)*470)}
+.um-q svg{width:calc(var(--u)*76);height:calc(var(--u)*66);margin-left:calc(var(--u)*5);fill:#4578a3;flex:none;transition:fill .25s}
+.um-q blockquote{font-size:calc(var(--u)*23);line-height:calc(var(--u)*31);margin-top:calc(var(--u)*37)!important}
+.um-q a{margin-top:auto;padding-left:calc(var(--u)*2)!important;font-size:calc(var(--u)*19.5);line-height:calc(var(--u)*26);font-weight:600;color:#161818}
+.um-kind .um-grid:not(:hover) .um-q.first,.um-q:hover{background:#172236;color:#fff}
+.um-kind .um-grid:not(:hover) .um-q.first svg,.um-q:hover svg{fill:#fff}
+.um-kind .um-grid:not(:hover) .um-q.first a,.um-q:hover a{color:#fff}
+#why,#faq{scroll-margin-top:90px}
+.wp.wp-top{padding-bottom:clamp(20px,3vw,40px)}
+.wp.wp-rest{padding-top:clamp(10px,2vw,30px)}
+@media(max-width:760px){
+.um{--u:1px}
+.um-in{width:auto;padding-left:22px!important;padding-right:22px!important}
+.um br{display:none}
+.um-intro .um-in{padding-top:30px;padding-bottom:40px;display:flex;flex-direction:column}
+.um-intro p{left:0;white-space:normal;font-size:1.35rem;line-height:1.4}
+.um-dog{position:static;order:-1;width:min(240px,70%);margin:0 0 22px auto!important}
+.um-acts{left:0;margin-top:24px!important}
+.um-mis .um-in{height:360px}
+.um-sl{left:44px;right:44px;top:62px}
+.um-sl p{font-size:1.9rem;line-height:1.2}
+.um-arr{top:150px}.um-prev{left:4px}.um-next{right:4px}
+.um-dots{top:300px}
+.um h2{font-size:2.2rem;line-height:1.15}
+.um-team .um-in,.um-kind .um-in{padding-top:48px;padding-bottom:48px}
+.um-grid{grid-template-columns:1fr;row-gap:36px}
+.um-kind .um-grid{row-gap:16px}
+.um-col,.um-col:nth-child(2){gap:16px}
+.um-q,.um-q.tall{min-height:0;padding:28px 24px!important}
+.um-q svg{width:50px;height:44px}
+.um-q blockquote{font-size:1.1rem;line-height:1.45;margin-top:20px!important}
+.um-q a{margin-top:20px;font-size:1rem}
+.um-team h3{font-size:1.35rem;line-height:1.3}
+.um-team .um-role{font-size:.9rem}
+.um-bio{font-size:.95rem;margin-top:14px!important}
+.um-li{width:46px;height:46px}.um-li svg{width:33px;height:33px}
+}
+
 </style><link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="favicon.png"></head><body class="sub">
 <div id="intro"><img src="intro-loader.webp" alt="Rockhound"></div>
 
 <nav class="nav pad" id="nav"><button type="button" class="pl mbtn" id="mbtn" aria-expanded="false" aria-controls="nav">Menu</button><div class="l"><a class="hm" href="index.html" aria-label="Rockhound home"><img src="home-navy.svg" alt="Home"></a><a class="pl" href="us.html">Who We Are</a><a class="pl" href="work.html">Work</a><a class="pl" href="services.html">Services</a><a class="pl" href="receipts.html">Kind Words</a><a class="pl" href="index.html#contact">Contact</a></div><div class="r"><a class="pl y" href="#">Get your scorecard</a></div></nav>
 
-<main class="pad"><div class="wp">
+<main class="pad"><div class="wp wp-top" data-bp="Hero">
 <h1>Rockhound: A Creative Agency<br>Built on a Decade of Trust</h1>
-<p class="sub">Rockhound Creative unites <b><a href="https://www.aaronsbrand.com" target="_blank" rel="noopener">AJ Brand</a></b> and <b><a href="https://www.thirtyfiveproductions.io" target="_blank" rel="noopener">ThirtyFive Productions</a></b> under one roof—combining sharp brand positioning, visual identity design, and cinema-grade video production for businesses across Savannah, the Lowcountry, and nationwide.</p>
-
-<h2 class="subheading">The Story Behind Rockhound Creative</h2>
-<p><b>We never planned to start an agency.</b></p>
-<p>But I guess that’s what you get when two friends’ wives become best friends. A couple of average Joes and Aarons became fast friends-in-law. The rest is, as they say, history.</p>
-<p>For over a decade, our creative journeys ran in parallel. Joe spent his first professional years in corporate finance and HR pursuing video production on the side while Aaron led strategy and design at a brand agency. Their friendship grew through bad jokes, brainstorming business setbacks, and constantly pushing each other’s best creative work until they finally took the leap to build their own businesses, <a href="https://www.aaronsbrand.com" target="_blank" rel="noopener">AJ Brand</a> (Pittsburgh, PA market) and <a href="https://www.thirtyfiveproductions.io" target="_blank" rel="noopener">ThirtyFive Productions</a> (Savannah/Hilton Head).</p>
-<p>In 2026, they decided it was time to stop wishing they could work together and just do it already. Equal parts business expertise and creative craft, Rockhound was born from the idea that every business has something special that the world needs, which was the inspiration for our name: a ‘rockhound’ is someone who searches for ordinary looking rocks and breaks them open to uncover the unique crystals inside.</p>
-<p>We love that word picture, taking ordinary looking businesses and breaking them open to show the world how amazing they are. Now, Rockhound brings strategy, branding, web design, and photo/video to brands across the country.</p>
-
-<h2 class="subheading">Meet the Team</h2>
-<div class="team">
-<div class="tm">
-<div class="ph" role="img" aria-label="Photo of Joe Armeni (placeholder)">Photo</div>
-<h3>Joe Armeni</h3>
-<p class="role">Creative Director, DP<br>Cofounder, Rockhound Creative<br>Founder, ThirtyFive Productions</p>
-<button type="button" class="bio-btn" data-bio="joe" aria-expanded="false" aria-controls="bio-joe"><span class="o">Read bio</span><span class="c">Collapse</span></button>
 </div>
-<div class="tm">
-<div class="ph" role="img" aria-label="Photo of Aaron Johnson (placeholder)">Photo</div>
-<h3>Aaron Johnson</h3>
-<p class="role">Brand Strategist &amp; Design Lead<br>Cofounder, Rockhound Creative | Founder, AJ Brand</p>
-<button type="button" class="bio-btn" data-bio="aaron" aria-expanded="false" aria-controls="bio-aaron"><span class="o">Read bio</span><span class="c">Collapse</span></button>
+<section class="um um-intro" data-bp="Rockhound"><div class="um-in">
+<p>Rockhound is more than our name, it’s a symbol of <br>who we are. A ‘rockhound’ is someone who searches <br>for ordinary looking rocks and breaks them open to <br>uncover the unique crystals inside.</p>
+<img class="um-dog" src="dog-sniff.webp" alt="" width="1145" height="503">
+<div class="um-acts"><a class="um-pill" href="#why">Our story</a><a href="#faq">See FAQ &#8594;</a></div>
+</div></section>
+<section class="um um-mis" data-bp="Mission" aria-roledescription="carousel" aria-label="Mission, vision and values"><div class="um-in">
+<div class="um-sl on"><b>Mission</b><p>Transforming hidden businesses <br>into remarkable brands</p></div>
+<div class="um-sl"><b>Vision</b><p>A world where every business <br>shines without shouting</p></div>
+<div class="um-sl"><b>Values</b><p>Live generously, think differently, <br>be remarkable, have some fun</p></div>
+<button type="button" class="um-arr um-prev" aria-label="Previous"><svg viewBox="0 0 14 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 1 2 12l10 11"/></svg></button><button type="button" class="um-arr um-next" aria-label="Next"><svg viewBox="0 0 14 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m2 1 10 11L2 23"/></svg></button>
+<div class="um-dots"><button type="button" aria-label="Mission" aria-current="true"></button><button type="button" aria-label="Vision"></button><button type="button" aria-label="Values"></button></div>
+</div></section>
+<section class="um um-team" data-bp="Team"><div class="um-in"><h2>Get to know us</h2>
+<div class="um-grid">
+<div><div class="um-ph"><img src="team-joe.webp" alt="Joe Armeni" width="800" height="1000"><a class="um-li" href="#" aria-label="Joe Armeni on LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.2 8.8h3.9V21H3.2zM5.15 2.8a2.27 2.27 0 1 1 0 4.54 2.27 2.27 0 0 1 0-4.54zM9.6 8.8h3.73v1.67h.05c.52-.98 1.79-2.02 3.68-2.02 3.94 0 4.67 2.59 4.67 5.96V21h-3.89v-5.84c0-1.39-.03-3.18-1.94-3.18-1.94 0-2.24 1.52-2.24 3.08V21H9.6z"/></svg></a></div><h3>Joe Armeni</h3><p class="um-role">Co-founder, Director of Photography</p><button type="button" class="um-bio" aria-expanded="false" aria-controls="um-bio-joe" data-um="joe"><span>Read bio</span> &#8599;</button></div>
+<div><div class="um-ph"><img src="team-aaron.webp" alt="Aaron Johnson" width="800" height="1000"><a class="um-li" href="https://www.linkedin.com/in/aaronsbrand" target="_blank" rel="noopener" aria-label="Aaron Johnson on LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.2 8.8h3.9V21H3.2zM5.15 2.8a2.27 2.27 0 1 1 0 4.54 2.27 2.27 0 0 1 0-4.54zM9.6 8.8h3.73v1.67h.05c.52-.98 1.79-2.02 3.68-2.02 3.94 0 4.67 2.59 4.67 5.96V21h-3.89v-5.84c0-1.39-.03-3.18-1.94-3.18-1.94 0-2.24 1.52-2.24 3.08V21H9.6z"/></svg></a></div><h3>Aaron Johnson</h3><p class="um-role">Co-founder, Creative Director</p><button type="button" class="um-bio" aria-expanded="false" aria-controls="um-bio-aaron" data-um="aaron"><span>Read bio</span> &#8599;</button></div>
+<div><div class="um-ph"><img src="team-jaclyn.webp" alt="Jaclyn Armeni" width="800" height="1000"><a class="um-li" href="#" aria-label="Jaclyn Armeni on LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.2 8.8h3.9V21H3.2zM5.15 2.8a2.27 2.27 0 1 1 0 4.54 2.27 2.27 0 0 1 0-4.54zM9.6 8.8h3.73v1.67h.05c.52-.98 1.79-2.02 3.68-2.02 3.94 0 4.67 2.59 4.67 5.96V21h-3.89v-5.84c0-1.39-.03-3.18-1.94-3.18-1.94 0-2.24 1.52-2.24 3.08V21H9.6z"/></svg></a></div><h3>Jaclyn Armeni</h3><p class="um-role">Photographer, Digital Designer</p><button type="button" class="um-bio"><span>Read bio</span> &#8599;</button></div>
 </div>
-<div class="tm">
-<div class="ph" role="img" aria-label="Photo of Jaclyn Armeni (placeholder)">Photo</div>
-<h3>Jaclyn Armeni</h3>
-<p class="role">Photographer &amp; Designer</p>
-</div>
-</div>
-<div class="bio-panel" id="bio-joe" hidden>
-<h3>Joe Armeni</h3>
-<p>Bringing a rare combination of corporate finance and HR acumen alongside over a decade of directing and filmmaking at ThirtyFive Productions, Joe leads creative direction and commercial video production. He bridges big-picture business objectives with story-driven video content designed to move audiences and drive measurable growth.</p>
-</div>
-<div class="bio-panel" id="bio-aaron" hidden>
-<h3>Aaron Johnson</h3>
+<div class="um-panel" id="um-bio-joe" hidden><h3>Joe Armeni</h3>
+<p>Bringing a rare combination of corporate finance and HR acumen alongside over a decade of directing and filmmaking at ThirtyFive Productions, Joe leads creative direction and commercial video production. He bridges big-picture business objectives with story-driven video content designed to move audiences and drive measurable growth.</p></div>
+<div class="um-panel" id="um-bio-aaron" hidden><h3>Aaron Johnson</h3>
 <p>I believe generosity is the best business strategy. I help founders get clear on what they believe and find new ways to give more, stand out, and sell more with a brand they’re proud to lead. I just want to leave the world better than I found it.</p>
 <p>From $0 startups to $1B+ brands, I’ve led hundreds of founders like you through brand transformations, winning hearts, wallets, and 140 awards worldwide, including names like Savannah Bananas, REAL, the American Heart Association, even Army rappers. I once presented a logo in a Sheetz parking lot.</p>
 <p>After 13+ years as a creative director, my closet is full of hats from purpose and company culture to brand identity and campaigns. Today, I help leaders make better business decisions about their brand positioning and marketing, how to turn their unique perspective into action, and stand out in a crowded market. Most people just call me their “brand guy.”</p>
 <p>I’m a white and nerdy husband of one and daddy of two beautiful girls and a sweet little boy. I work from conference rooms, coffee shops, and couches in (occasionally) sunny Morgantown, West Virginia. In my “spare time,” I’m a slowish runner, movie lover, above average board gamer, and tolerable guitarist with an unhinged sweet tooth.</p>
-<p>You can find me just about everywhere <a href="https://www.linkedin.com/in/aaronsbrand" target="_blank" rel="noopener">@aaronsbrand</a>.</p>
-</div>
-
-<h2>Why Brands Choose Rockhound Creative</h2>
+<p>You can find me just about everywhere <a href="https://www.linkedin.com/in/aaronsbrand" target="_blank" rel="noopener">@aaronsbrand</a>.</p></div>
+</div></section>
+<section class="um um-kind" data-bp="Kind words"><div class="um-in"><h2>Kind words from cool clients</h2>
+<div class="um-grid">
+<div class="um-col"><figure class="um-q first"><svg viewBox="0 0 76 66" aria-hidden="true"><path d="M0 66V36C0 14 12 2 33 0v12C22 15 17 24 17 36h16v30zM43 66V36C43 14 55 2 76 0v12C65 15 60 24 60 36h16v30z"/></svg><blockquote>Working with Joe has been <br>one of the best decisions <br>we’ve made as a company.</blockquote><a href="receipts.html">Brooke Davis &#8594;</a></figure><figure class="um-q tall"><svg viewBox="0 0 76 66" aria-hidden="true"><path d="M0 66V36C0 14 12 2 33 0v12C22 15 17 24 17 36h16v30zM43 66V36C43 14 55 2 76 0v12C65 15 60 24 60 36h16v30z"/></svg><blockquote>Joe and his team have been <br>my first call for photography <br>and videography throughout <br>my entire marketing career. <br>Joe always ensures your <br>organization is represented <br>at its very best and consistently <br>delivers exceptional work.</blockquote><a href="receipts.html">Erica Martin &#8594;</a></figure></div>
+<div class="um-col"><figure class="um-q tall"><svg viewBox="0 0 76 66" aria-hidden="true"><path d="M0 66V36C0 14 12 2 33 0v12C22 15 17 24 17 36h16v30zM43 66V36C43 14 55 2 76 0v12C65 15 60 24 60 36h16v30z"/></svg><blockquote>Aaron doesn’t just design — <br>he partners with you to build <br>something that lasts. <br>I wholeheartedly recommend <br>Aaron to anyone seeking <br>top-tier design and <br>branding expertise.</blockquote><a href="receipts.html">Michael Triana &#8594;</a></figure><figure class="um-q"><svg viewBox="0 0 76 66" aria-hidden="true"><path d="M0 66V36C0 14 12 2 33 0v12C22 15 17 24 17 36h16v30zM43 66V36C43 14 55 2 76 0v12C65 15 60 24 60 36h16v30z"/></svg><blockquote>Aaron opened my eyes to <br>what truly building a brand <br>image means.</blockquote><a href="receipts.html">Chad Frasher &#8594;</a></figure></div>
+<div class="um-col"><figure class="um-q"><svg viewBox="0 0 76 66" aria-hidden="true"><path d="M0 66V36C0 14 12 2 33 0v12C22 15 17 24 17 36h16v30zM43 66V36C43 14 55 2 76 0v12C65 15 60 24 60 36h16v30z"/></svg><blockquote>Jaclyn is so pleasant to work <br>with and always makes our <br>team feel comfortable.</blockquote><a href="receipts.html">Jane Doe &#8594;</a></figure><figure class="um-q tall"><svg viewBox="0 0 76 66" aria-hidden="true"><path d="M0 66V36C0 14 12 2 33 0v12C22 15 17 24 17 36h16v30zM43 66V36C43 14 55 2 76 0v12C65 15 60 24 60 36h16v30z"/></svg><blockquote>Nice things someone has <br>said about Jaclyn would <br>go here a little longer. <br>They would go on and on <br>and rave about how <br>wonderful she is to work <br>wtih on their brand.</blockquote><a href="receipts.html">Jane Dough &#8594;</a></figure></div>
+</div></div></section>
+<div class="wp wp-rest" data-bp="Why us">
+<h2 id="why">Why Brands Choose Rockhound Creative</h2>
 <h3>Integrated Brand Strategy &amp; Video Production</h3>
 <p>Most companies have to hire a branding agency for strategy and a separate production house for video. At Rockhound Creative, brand strategists and directors collaborate from day one so every frame aligns with your core positioning.</p>
 <h3>Business-First Creative Execution</h3>
@@ -205,7 +285,7 @@ body.sub .nav{background:linear-gradient(#ffffff 70%,rgba(255,255,255,0))}.wm h1
 <h3>Savannah Roots, National Reach</h3>
 <p>Headquartered in Savannah, Georgia, we partner closely with businesses across the Lowcountry—including Bluffton, Hilton Head Island, and Charleston—as well as national brands looking for an agile, senior-level creative partner.</p>
 
-<h2>Frequently Asked Questions</h2>
+<h2 id="faq">Frequently Asked Questions</h2>
 <h3>What is Rockhound Creative?</h3>
 <p>Rockhound Creative is a full-service creative agency offering branding, brand strategy, web design, and commercial video production and photography cofounded in 2026 by Brand Strategist Aaron (<a href="https://www.aaronsbrand.com" target="_blank" rel="noopener">AJ Brand</a>) and Creative Director Joe (<a href="https://www.thirtyfiveproductions.io" target="_blank" rel="noopener">ThirtyFive Productions</a>).</p>
 <h3>Where is Rockhound Creative located?</h3>
@@ -237,4 +317,5 @@ document.querySelectorAll('#fl button').forEach(function(bt){bt.addEventListener
 })();
 </script>
 <link rel="stylesheet" href="scorecard.css"><script src="scorecard.js" defer></script>
-<script>(function(){var n=document.getElementById('nav'),b=document.getElementById('mbtn');if(!n||!b)return;b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'Close':'Menu'});[].forEach.call(n.querySelectorAll('.l a'),function(a){a.addEventListener('click',function(){n.classList.remove('open');b.setAttribute('aria-expanded','false');b.textContent='Menu'})})})();</script><script>(function(){var btns=[].slice.call(document.querySelectorAll('.bio-btn'));function panel(b){return document.getElementById('bio-'+b.getAttribute('data-bio'))}function closeAll(){btns.forEach(function(b){b.setAttribute('aria-expanded','false');panel(b).hidden=true})}btns.forEach(function(b){b.addEventListener('click',function(){var was=b.getAttribute('aria-expanded')==='true';closeAll();if(!was){b.setAttribute('aria-expanded','true');panel(b).hidden=false}})})})();</script><script src="header.js"></script><script src="footer.js"></script></body></html>
+<script>(function(){var n=document.getElementById('nav'),b=document.getElementById('mbtn');if(!n||!b)return;b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'Close':'Menu'});[].forEach.call(n.querySelectorAll('.l a'),function(a){a.addEventListener('click',function(){n.classList.remove('open');b.setAttribute('aria-expanded','false');b.textContent='Menu'})})})();</script><script>(function(){var btns=[].slice.call(document.querySelectorAll('.bio-btn'));function panel(b){return document.getElementById('bio-'+b.getAttribute('data-bio'))}function closeAll(){btns.forEach(function(b){b.setAttribute('aria-expanded','false');panel(b).hidden=true})}btns.forEach(function(b){b.addEventListener('click',function(){var was=b.getAttribute('aria-expanded')==='true';closeAll();if(!was){b.setAttribute('aria-expanded','true');panel(b).hidden=false}})})})();</script><script>(function(){var m=document.querySelector('.um-mis');if(m){var sl=m.querySelectorAll('.um-sl'),dt=m.querySelectorAll('.um-dots button'),i=0,go=function(n){i=(n+sl.length)%sl.length;[].forEach.call(sl,function(e,k){e.classList.toggle('on',k===i)});[].forEach.call(dt,function(e,k){e.setAttribute('aria-current',k===i)})};m.querySelector('.um-prev').onclick=function(){go(i-1)};m.querySelector('.um-next').onclick=function(){go(i+1)};[].forEach.call(dt,function(e,k){e.onclick=function(){go(k)}})}
+var bs=[].slice.call(document.querySelectorAll('.um-bio[data-um]'));bs.forEach(function(b){b.addEventListener('click',function(){var was=b.getAttribute('aria-expanded')==='true';bs.forEach(function(x){x.setAttribute('aria-expanded','false');document.getElementById('um-bio-'+x.getAttribute('data-um')).hidden=true});if(!was){b.setAttribute('aria-expanded','true');document.getElementById('um-bio-'+b.getAttribute('data-um')).hidden=false}})})})();</script><script src="header.js"></script><script src="footer.js"></script></body></html>
