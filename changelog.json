@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-10",
+    "title": "Header wordmark animation made quick and crisp (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "The big wordmark no longer follows the scroll distance. Any scroll, even a tiny one, plays one quick move (about a quarter second) into the small logo, and returning to the top plays it back. The vertical stretch is removed. Phones are unchanged."
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Home Definition block archived (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "The rock·hound dictionary Definition block is removed from the Agency Home page and saved to archive/home-definition.html so it can be restored."
+    ]
+  },
+  {
     "date": "2026-12-09",
     "title": "Sticky menu bar taller, small wordmark bigger (published)",
     "tab": "Agency",
