@@ -1,5 +1,6 @@
 [
  {"date": "2026-12-10", "title": "Our Story: photo aligned with the headline, caption added (published)", "tab": "Agency", "version": "see latest", "notes": ["The photo now starts level with the headline, with the caption \"Believe it or not, this is a drone selfie.\" underneath."]},
+ {"date": "2026-12-10", "title": "New Our Story page (published)", "tab": "Agency", "version": "see latest", "notes": ["New page our-story.html from Joe's mockup: the story, a photo of Joe and Aaron, a Select work grid of six tiles and an All projects button.", "The Our story button on About now opens it. It is linked in the footer under See more, not in the top menu.", "The six tiles open Portfolio until each project has its own video or page."]},
  {"date": "2026-12-10", "title": "About page: headline held to two lines (published)", "tab": "Agency", "version": "see latest", "notes": ["The headline stays on two lines at every screen width and scales to fit, aligned with the sections below. It was breaking into four lines in Safari."]},
  {
   "date": "2026-12-10",
