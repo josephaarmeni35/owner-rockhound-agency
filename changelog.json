@@ -1,4 +1,5 @@
 [
+ {"date": "2026-12-10", "title": "About page: headline held to two lines (published)", "tab": "Agency", "version": "see latest", "notes": ["The headline stays on two lines at every screen width and scales to fit, aligned with the sections below. It was breaking into four lines in Safari."]},
  {
   "date": "2026-12-10",
   "title": "About page: old story and Meet the Team removed (published)",
