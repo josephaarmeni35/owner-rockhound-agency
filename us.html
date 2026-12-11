@@ -201,6 +201,14 @@ body.sub .nav{background:linear-gradient(#ffffff 70%,rgba(255,255,255,0))}.wm h1
 .um-kind .um-grid:not(:hover) .um-q.first svg,.um-q:hover svg{fill:#fff}
 .um-kind .um-grid:not(:hover) .um-q.first a,.um-q:hover a{color:#fff}
 #why,#faq{scroll-margin-top:90px}
+.wp .faq details{border-bottom:1px solid #e3e3e3}
+.wp .faq details:first-child{border-top:1px solid #e3e3e3}
+.wp .faq summary{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 0;cursor:pointer;list-style:none}
+.wp .faq summary::-webkit-details-marker{display:none}
+.wp .faq summary h3{margin:0}
+.wp .faq summary::after{content:"+";flex:none;font-size:1.7rem;font-weight:400;line-height:1;color:#4682b4}
+.wp .faq details[open] summary::after{content:"\2212"}
+.wp .faq details p{margin:0 0 22px}
 .wp.wp-top{padding-bottom:clamp(20px,3vw,40px)}
 .wp.wp-rest{padding-top:clamp(10px,2vw,30px)}
 @media(max-width:760px){
@@ -236,6 +244,29 @@ body.sub .nav{background:linear-gradient(#ffffff 70%,rgba(255,255,255,0))}.wm h1
 .wp h1.um-h1{font-size:min(5.6rem,6.2vw);font-size:min(5.6rem,7cqw);line-height:1.02}
 .um-h1 span{display:block;white-space:nowrap}
 @media(max-width:760px){.wp.wp-top{width:auto;margin:0 8px}}
+
+/* team bio pages */
+.um-person .um-in{display:grid;grid-template-columns:minmax(0,1fr) calc(var(--u)*360);grid-template-rows:auto 1fr;grid-template-areas:"head photo" "text photo";column-gap:calc(var(--u)*110);padding:calc(var(--u)*24) 0 calc(var(--u)*80)}
+.um-person .ph-head{grid-area:head}.um-person .ph-photo{grid-area:photo;align-self:start}.um-person .ph-text{grid-area:text}
+.um-person .ph-back{display:inline-block;font-weight:600;font-size:max(13px,calc(var(--u)*15));color:#161818;text-decoration:none}
+.um-person .ph-back:hover{color:#4578a3}
+.um-person h1{margin-top:calc(var(--u)*26);font-size:calc(var(--u)*57);line-height:calc(var(--u)*68);font-weight:400;letter-spacing:-.01em;color:#161818;text-transform:none}
+.um-person .ph-role{font-size:max(13px,calc(var(--u)*14));line-height:1.55}
+.um-person .ph-text a,.um-person .ph-role a{color:inherit;text-decoration:underline;text-underline-offset:4px}
+.um-person .ph-text a:hover,.um-person .ph-role a:hover{color:#4578a3}
+.um-person .ph-lead{margin-top:calc(var(--u)*50);font-size:max(18px,calc(var(--u)*23.5));line-height:1.34}
+.um-person .ph-text p+p{margin-top:calc(var(--u)*30);font-size:max(15px,calc(var(--u)*15));line-height:1.48}
+.um a.um-bio{display:inline-block;text-decoration:none}
+.um-q cite{margin-top:auto;font-style:normal;font-size:calc(var(--u)*19.5);line-height:calc(var(--u)*26);font-weight:600}
+@media(max-width:760px){.um-q cite{margin-top:20px;font-size:1rem}}
+@media(min-width:761px){.um-pk .um-q{padding-right:calc(var(--u)*22)!important}.um-pk .um-q blockquote{margin-bottom:calc(var(--u)*28)!important}}
+@media(max-width:760px){
+.um-person .um-in{display:flex;flex-direction:column;padding-top:20px;padding-bottom:44px}
+.um-person h1{margin-top:20px;font-size:2.6rem;line-height:1.1}
+.um-person .ph-photo{width:100%;max-width:360px;margin-top:22px}
+.um-person .ph-lead{margin-top:26px}
+.um-person .ph-text p+p{margin-top:18px}
+}
 </style><link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="favicon.png"></head><body class="sub">
 <div id="intro"><img src="intro-loader.webp" alt="Rockhound"></div>
 
@@ -257,18 +288,10 @@ body.sub .nav{background:linear-gradient(#ffffff 70%,rgba(255,255,255,0))}.wm h1
 </div></section>
 <section class="um um-team" data-bp="Team"><div class="um-in"><h2>Get to know us</h2>
 <div class="um-grid">
-<div><div class="um-ph"><img src="team-joe.webp" alt="Joe Armeni" width="800" height="1000"><a class="um-li" href="https://www.linkedin.com/in/joe-armeni-126399a6/" target="_blank" rel="noopener" aria-label="Joe Armeni on LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.2 8.8h3.9V21H3.2zM5.15 2.8a2.27 2.27 0 1 1 0 4.54 2.27 2.27 0 0 1 0-4.54zM9.6 8.8h3.73v1.67h.05c.52-.98 1.79-2.02 3.68-2.02 3.94 0 4.67 2.59 4.67 5.96V21h-3.89v-5.84c0-1.39-.03-3.18-1.94-3.18-1.94 0-2.24 1.52-2.24 3.08V21H9.6z"/></svg></a></div><h3>Joe Armeni</h3><p class="um-role">Co-founder, Creative Director</p><button type="button" class="um-bio" aria-expanded="false" aria-controls="um-bio-joe" data-um="joe"><span>Read bio</span> &#8599;</button></div>
-<div><div class="um-ph"><img src="team-aaron.webp" alt="Aaron Johnson" width="800" height="1000"><a class="um-li" href="https://www.linkedin.com/in/aaronsbrand/" target="_blank" rel="noopener" aria-label="Aaron Johnson on LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.2 8.8h3.9V21H3.2zM5.15 2.8a2.27 2.27 0 1 1 0 4.54 2.27 2.27 0 0 1 0-4.54zM9.6 8.8h3.73v1.67h.05c.52-.98 1.79-2.02 3.68-2.02 3.94 0 4.67 2.59 4.67 5.96V21h-3.89v-5.84c0-1.39-.03-3.18-1.94-3.18-1.94 0-2.24 1.52-2.24 3.08V21H9.6z"/></svg></a></div><h3>Aaron Johnson</h3><p class="um-role">Co-founder, Director of Brand Strategy</p><button type="button" class="um-bio" aria-expanded="false" aria-controls="um-bio-aaron" data-um="aaron"><span>Read bio</span> &#8599;</button></div>
-<div><div class="um-ph"><img src="team-jaclyn.webp" alt="Jaclyn Armeni" width="800" height="1000"><a class="um-li" href="#" aria-label="Jaclyn Armeni on LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.2 8.8h3.9V21H3.2zM5.15 2.8a2.27 2.27 0 1 1 0 4.54 2.27 2.27 0 0 1 0-4.54zM9.6 8.8h3.73v1.67h.05c.52-.98 1.79-2.02 3.68-2.02 3.94 0 4.67 2.59 4.67 5.96V21h-3.89v-5.84c0-1.39-.03-3.18-1.94-3.18-1.94 0-2.24 1.52-2.24 3.08V21H9.6z"/></svg></a></div><h3>Jaclyn Armeni</h3><p class="um-role">Photographer, Digital Designer</p><button type="button" class="um-bio"><span>Read bio</span> &#8599;</button></div>
+<div><div class="um-ph"><img src="team-joe.webp" alt="Joe Armeni" width="800" height="1000"><a class="um-li" href="https://www.linkedin.com/in/joe-armeni-126399a6/" target="_blank" rel="noopener" aria-label="Joe Armeni on LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.2 8.8h3.9V21H3.2zM5.15 2.8a2.27 2.27 0 1 1 0 4.54 2.27 2.27 0 0 1 0-4.54zM9.6 8.8h3.73v1.67h.05c.52-.98 1.79-2.02 3.68-2.02 3.94 0 4.67 2.59 4.67 5.96V21h-3.89v-5.84c0-1.39-.03-3.18-1.94-3.18-1.94 0-2.24 1.52-2.24 3.08V21H9.6z"/></svg></a></div><h3>Joe Armeni</h3><p class="um-role">Co-founder, Creative Director</p><a class="um-bio" href="joe-armeni.html"><span>Read bio</span> &#8599;</a></div>
+<div><div class="um-ph"><img src="team-aaron.webp" alt="Aaron Johnson" width="800" height="1000"><a class="um-li" href="https://www.linkedin.com/in/aaronsbrand/" target="_blank" rel="noopener" aria-label="Aaron Johnson on LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.2 8.8h3.9V21H3.2zM5.15 2.8a2.27 2.27 0 1 1 0 4.54 2.27 2.27 0 0 1 0-4.54zM9.6 8.8h3.73v1.67h.05c.52-.98 1.79-2.02 3.68-2.02 3.94 0 4.67 2.59 4.67 5.96V21h-3.89v-5.84c0-1.39-.03-3.18-1.94-3.18-1.94 0-2.24 1.52-2.24 3.08V21H9.6z"/></svg></a></div><h3>Aaron Johnson</h3><p class="um-role">Co-founder, Director of Brand Strategy</p><a class="um-bio" href="aaron-johnson.html"><span>Read bio</span> &#8599;</a></div>
+<div><div class="um-ph"><img src="team-jaclyn.webp" alt="Jaclyn Armeni" width="800" height="1000"><a class="um-li" href="#" aria-label="Jaclyn Armeni on LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.2 8.8h3.9V21H3.2zM5.15 2.8a2.27 2.27 0 1 1 0 4.54 2.27 2.27 0 0 1 0-4.54zM9.6 8.8h3.73v1.67h.05c.52-.98 1.79-2.02 3.68-2.02 3.94 0 4.67 2.59 4.67 5.96V21h-3.89v-5.84c0-1.39-.03-3.18-1.94-3.18-1.94 0-2.24 1.52-2.24 3.08V21H9.6z"/></svg></a></div><h3>Jaclyn Armeni</h3><p class="um-role">Photographer, Digital Designer</p><a class="um-bio" href="jaclyn-armeni.html"><span>Read bio</span> &#8599;</a></div>
 </div>
-<div class="um-panel" id="um-bio-joe" hidden><h3>Joe Armeni</h3>
-<p>Bringing a rare combination of corporate finance and HR acumen alongside over a decade of directing and filmmaking at ThirtyFive Productions, Joe leads creative direction and commercial video production. He bridges big-picture business objectives with story-driven video content designed to move audiences and drive measurable growth.</p></div>
-<div class="um-panel" id="um-bio-aaron" hidden><h3>Aaron Johnson</h3>
-<p>I believe generosity is the best business strategy. I help founders get clear on what they believe and find new ways to give more, stand out, and sell more with a brand they’re proud to lead. I just want to leave the world better than I found it.</p>
-<p>From $0 startups to $1B+ brands, I’ve led hundreds of founders like you through brand transformations, winning hearts, wallets, and 140 awards worldwide, including names like Savannah Bananas, REAL, the American Heart Association, even Army rappers. I once presented a logo in a Sheetz parking lot.</p>
-<p>After 13+ years as a creative director, my closet is full of hats from purpose and company culture to brand identity and campaigns. Today, I help leaders make better business decisions about their brand positioning and marketing, how to turn their unique perspective into action, and stand out in a crowded market. Most people just call me their “brand guy.”</p>
-<p>I’m a white and nerdy husband of one and daddy of two beautiful girls and a sweet little boy. I work from conference rooms, coffee shops, and couches in (occasionally) sunny Morgantown, West Virginia. In my “spare time,” I’m a slowish runner, movie lover, above average board gamer, and tolerable guitarist with an unhinged sweet tooth.</p>
-<p>You can find me just about everywhere <a href="https://www.linkedin.com/in/aaronsbrand" target="_blank" rel="noopener">@aaronsbrand</a>.</p></div>
 </div></section>
 <section class="um um-kind" data-bp="Kind words"><div class="um-in"><h2>Kind words from cool clients</h2>
 <div class="um-grid">
@@ -286,14 +309,21 @@ body.sub .nav{background:linear-gradient(#ffffff 70%,rgba(255,255,255,0))}.wm h1
 <p>Headquartered in Savannah, Georgia, we partner closely with businesses across the Lowcountry—including Bluffton, Hilton Head Island, and Charleston—as well as national brands looking for an agile, senior-level creative partner.</p>
 
 <h2 id="faq">Frequently Asked Questions</h2>
-<h3>What is Rockhound Creative?</h3>
-<p>Rockhound Creative is a full-service creative agency offering branding, brand strategy, web design, and commercial video production and photography cofounded in 2026 by Brand Strategist Aaron (<a href="https://www.aaronsbrand.com" target="_blank" rel="noopener">AJ Brand</a>) and Creative Director Joe (<a href="https://www.thirtyfiveproductions.io" target="_blank" rel="noopener">ThirtyFive Productions</a>).</p>
-<h3>Where is Rockhound Creative located?</h3>
-<p>Rockhound Creative is based in Savannah, Georgia, serving clients throughout the Lowcountry (including Bluffton, Hilton Head Island, and Charleston) as well as nationwide across the United States.</p>
-<h3>What services does Rockhound Creative offer?</h3>
-<p>We offer end-to-end brand strategy, visual identity and logo design, brand messaging, creative direction, and commercial video production—allowing businesses to develop their brand identity and flagship video campaigns with one unified team.</p>
-<h3>How did Rockhound Creative start?</h3>
-<p>Cofounders Aaron and Joe became friends in 2013 and spent over a decade running separate companies—<a href="https://www.aaronsbrand.com" target="_blank" rel="noopener">AJ Brand</a> (brand strategy and design) and <a href="https://www.thirtyfiveproductions.io" target="_blank" rel="noopener">ThirtyFive Productions</a> (video production)—before forming parent company Rockhound Creative in 2026.</p>
+<div class="faq">
+<details><summary><h3>What is the difference between branding and marketing?</h3></summary><p>Branding is who you are: your story, your proof and how you look and feel. Marketing is how you get that in front of people. Consider that your brand is a vehicle and marketing is the gas. Marketing built on a weak brand costs more and works less, which is why we are passionate about building remarkable brands.</p></details>
+<details><summary><h3>Which businesses do you work with?</h3></summary><p>Owner-led businesses with a good reputation and a brand that does not show it, regardless of industry. If you are the owner and you have built an incredible business but haven't had time for your brand, we are ready to pull you out of the rubble and put you on display.</p></details>
+<details><summary><h3>Do I need a brand strategy before I build a website?</h3></summary><p>Ideally yes, because a site built without one has to guess what to say and customers have to look really hard. Strategy and story come first at Rockhound: who you are, what sets you apart, and why people should believe you. Identity, website, and creative follow from that, so you don't have to overhaul things again unless you overhaul the business.</p></details>
+<details><summary><h3>How do I know whether my brand is hurting my business?</h3></summary><p>The usual signs are a website, social media, emails, and other materials that don't match, attracting too few of your ideal client and too many of the wrong client, and finding yourself competing on price. First impressions form fast: a <a href="https://clutch.co/resources/win-more-sales-improved-website-credibility" target="_blank" rel="noopener">Clutch survey</a> reports that most visitors judge a website's credibility in under 20 seconds. We specialize in building great brands that match the caliber of the business.</p></details>
+<details><summary><h3>What should I ask before hiring a creative agency?</h3></summary><p>Ask who will actually do the work, what you will have at the end, whether they start with strategy or only with visuals, and if they give you ownership for everything. At Rockhound the people you meet are the people who build it, with no account manager or handoff in between. We strive for the quality of a large firm with the customer experience of a small business.</p></details>
+<details><summary><h3>How are you different from other agencies?</h3></summary><p>Most agencies start by proposing services. We start by looking at your business. Every engagement begins with a complimentary scorecard, so you see what is working and what is not before anything is sold to you. After that, the same people who scored your brand plan it and build it, so you get the strategy, brand, website, photography and video of a large agency with the communication of a small team, and you are never handed off to an account manager. Each step stands on its own and you keep the work at every stage, so you are free to take the plan anywhere.</p></details>
+<details><summary><h3>What is the Rockhound scorecard, and what does it cost?</h3></summary><p>It is a personalized assessment of how your brand shows up to a stranger, scored on Heart, Proof, and Look. It is complimentary, and you are not obligated to do anything with it, but we hope that it is eye opening and helpful.</p></details>
+<details><summary><h3>What is the difference between your scorecard and other brand audits?</h3></summary><p>We're in an era of omnipresent AI and automation. A lot of audits and questionnaires are giving you a pre-populated answer, or a computer generated score. Our scoring process includes human eyes, minds, and hearts so that the feedback you receive is genuine and helpful.</p></details>
+<details><summary><h3>What happens after the scorecard?</h3></summary><p>We hope you find it insightful to see your brand from the outside, and the information is yours to work with. If you want to go deeper, we offer a ninety-minute Strategy Session, followed by an action plan detailing the next steps we would implement if we were in charge. After that, we offer a partnership to carry it out, but the plan is yours to guide you whether or not you work with us.</p></details>
+<details><summary><h3>Do I have to hire Rockhound after the Strategy Session?</h3></summary><p>No. Each step stands on its own, and we only recommend the next one if it makes sense for your business. You are more than welcome to use the information to try a DIY option or work with us if you like what you've seen.</p></details>
+<details><summary><h3>Is professional photo and video worth the investment?</h3></summary><p>For most owner-led businesses, yes, because stock images cannot show your real people, place or work, and visitors can tell. We shoot and edit in-house, so the photography and video match the brand we build rather than being briefed in from outside.</p></details>
+<details><summary><h3>How much does branding cost for a small business?</h3></summary><p>It depends on what you need, and most published ranges are wide. Marketplace identity projects average about <a href="https://www.manypixels.co/blog/brand-design/brand-identity-design-cost" target="_blank" rel="noopener">$2,010</a>, while most agency branding projects reviewed on <a href="https://www.clutch.co/agencies/branding/pricing" target="_blank" rel="noopener">Clutch</a> fall between $10,000 and $49,999. Rockhound starts with a complimentary scorecard so you know what actually needs work before you spend anything, then proposes the work in three options sized to your business.</p></details>
+<details><summary><h3>How does a partnership work, and how is it priced?</h3></summary><p>A partnership is where we carry out the plan together based on your scorecard results. Each proposal comes with tiered options, with a written scope. Pricing can vary greatly but the floor is going to be in the $3,000&ndash;$5,000 range.</p></details>
+</div>
 
 </div></main>
 <footer class="ct pad" id="contact" style="margin-left:clamp(14px,2vw,28px);margin-right:clamp(14px,2vw,28px)"><div class="t"><h2>Ready to see how your business scores?</h2><a class="pl" href="#">Get your scorecard</a></div>

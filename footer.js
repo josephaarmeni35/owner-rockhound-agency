@@ -8,7 +8,7 @@
     '<div class="t"><h2>Ready to see how your business scores?</h2><a class="pl" href="#">Get your scorecard</a></div>',
     '<div class="cols">',
     '<div><b>Follow along</b><a href="#">Instagram</a><a href="https://www.linkedin.com/company/rockhound-creative" target="_blank" rel="noopener">LinkedIn</a></div>',
-    '<div><b>See more</b><a href="us.html">About</a><a href="our-story.html">Our story</a><a href="work.html">Portfolio</a><a href="services.html">Services</a><a href="receipts.html">Testimonials</a><a href="blog.html">Blog</a></div>',
+    '<div><b>See more</b><a href="us.html">About</a><a href="our-story.html">Our story</a><a href="process.html">Process</a><a href="work.html">Portfolio</a><a href="services.html">Services</a><a href="receipts.html">Testimonials</a><a href="blog.html">Blog</a></div>',
     '<div><b>Play</b><a href="dig-for-gems.html">Dig for gems</a></div>',
     '</div>',
     '<div class="big" aria-hidden="true"><img class="dog" src="dog-blue.svg" alt=""><img src="logo-blue.svg" alt=""></div>',
