@@ -21,7 +21,7 @@ var css='.nav .hm{margin-right:0;display:inline-flex;align-items:center;flex:non
 var tpl='<nav class="nav pad" id="nav">'
 +'<a class="hm" href="index.html" aria-label="Rockhound home"><img src="logo-navy.svg" alt="Rockhound"></a>'
 +'<div class="r"><div class="l">'
-+'<a class="pl" href="us.html">About</a><a class="pl" href="work.html">Portfolio</a><a class="pl" href="services.html">Services</a><a class="pl" href="receipts.html">Testimonials</a><a class="pl" href="index.html#contact">Contact</a></div>'
++'<a class="pl" href="us.html">About</a><a class="pl" href="work.html">Portfolio</a><a class="pl" href="services.html">Services</a><a class="pl" href="index.html#contact">Contact</a></div>'
 +'<a class="pl y" href="#">Get your scorecard</a></div>'
 +'<button type="button" class="pl mbtn" id="mbtn" aria-expanded="false" aria-controls="nav">Menu</button></nav>'
 +'<div class="hwm pad" id="hwm"><a href="index.html" tabindex="-1" aria-hidden="true"><img src="logo-navy.svg" alt=""></a></div>';

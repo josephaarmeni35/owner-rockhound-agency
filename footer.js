@@ -7,7 +7,7 @@
     '<footer class="ct pad" id="contact" style="margin-left:clamp(14px,2vw,28px);margin-right:clamp(14px,2vw,28px)">',
     '<div class="t"><h2>Ready to see how your business scores?</h2><a class="pl" href="#">Get your scorecard</a></div>',
     '<div class="cols">',
-    '<div><b>Follow along</b><a href="#">Instagram</a><a href="#">LinkedIn</a></div>',
+    '<div><b>Follow along</b><a href="#">Instagram</a><a href="https://www.linkedin.com/company/rockhound-creative" target="_blank" rel="noopener">LinkedIn</a></div>',
     '<div><b>See more</b><a href="us.html">About</a><a href="our-story.html">Our story</a><a href="work.html">Portfolio</a><a href="services.html">Services</a><a href="receipts.html">Testimonials</a><a href="blog.html">Blog</a></div>',
     '<div><b>Play</b><a href="dig-for-gems.html">Dig for gems</a></div>',
     '</div>',

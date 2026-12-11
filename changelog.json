@@ -1,7 +1,96 @@
 [
- {"date": "2026-12-10", "title": "Our Story: photo aligned with the headline, caption added (published)", "tab": "Agency", "version": "see latest", "notes": ["The photo now starts level with the headline, with the caption \"Believe it or not, this is a drone selfie.\" underneath."]},
- {"date": "2026-12-10", "title": "New Our Story page (published)", "tab": "Agency", "version": "see latest", "notes": ["New page our-story.html from Joe's mockup: the story, a photo of Joe and Aaron, a Select work grid of six tiles and an All projects button.", "The Our story button on About now opens it. It is linked in the footer under See more, not in the top menu.", "The six tiles open Portfolio until each project has its own video or page."]},
- {"date": "2026-12-10", "title": "About page: headline held to two lines (published)", "tab": "Agency", "version": "see latest", "notes": ["The headline stays on two lines at every screen width and scales to fit, aligned with the sections below. It was breaking into four lines in Safari."]},
+ {
+  "date": "2026-12-10",
+  "title": "Footer LinkedIn link added (published)",
+  "tab": "Agency",
+  "version": "see latest",
+  "notes": [
+   "Footer LinkedIn now opens linkedin.com/company/rockhound-creative on every page."
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "title": "LinkedIn links on About team (published)",
+  "tab": "Agency",
+  "version": "see latest",
+  "notes": [
+   "Joe's LinkedIn icon now opens his profile; Aaron's link updated."
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "title": "Mission, Vision, Values now rotate on their own (published)",
+  "tab": "Agency",
+  "version": "see latest",
+  "notes": [
+   "Advances every 7 seconds; arrows removed, circle buttons kept. Clicking a circle restarts the 7 seconds."
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "title": "Mission wording updated on About (published)",
+  "tab": "Agency",
+  "version": "see latest",
+  "notes": [
+   "Mission now reads: Transforming overlooked businesses into unforgettable brands."
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "title": "Testimonials removed from the top menu (published)",
+  "tab": "Agency",
+  "version": "see latest",
+  "notes": [
+   "Testimonials no longer shows in the header menu on any page; the footer link stays."
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "title": "Jaclyn's reviews added to About (published)",
+  "tab": "Agency",
+  "version": "see latest",
+  "notes": [
+   "About: the two placeholder quotes are replaced by Courtney Young (first sentence) and Tyler Grizzle (shortened wording from Joe)."
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "title": "About: Joe and Aaron titles updated (published)",
+  "tab": "Agency",
+  "version": "see latest",
+  "notes": [
+   "Joe now reads Co-founder, Creative Director and Aaron reads Co-founder, Director of Brand Strategy."
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "title": "Our Story: photo aligned with the headline, caption added (published)",
+  "tab": "Agency",
+  "version": "see latest",
+  "notes": [
+   "The photo now starts level with the headline, with the caption \"Believe it or not, this is a drone selfie.\" underneath."
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "title": "New Our Story page (published)",
+  "tab": "Agency",
+  "version": "see latest",
+  "notes": [
+   "New page our-story.html from Joe's mockup: the story, a photo of Joe and Aaron, a Select work grid of six tiles and an All projects button.",
+   "The Our story button on About now opens it. It is linked in the footer under See more, not in the top menu.",
+   "The six tiles open Portfolio until each project has its own video or page."
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "title": "About page: headline held to two lines (published)",
+  "tab": "Agency",
+  "version": "see latest",
+  "notes": [
+   "The headline stays on two lines at every screen width and scales to fit, aligned with the sections below. It was breaking into four lines in Safari."
+  ]
+ },
  {
   "date": "2026-12-10",
   "title": "About page: old story and Meet the Team removed (published)",
