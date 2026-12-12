@@ -1,6 +1,37 @@
 [
  {
   "date": "2026-12-11",
+  "title": "Menu Contact link now opens the new Contact page (published)",
+  "tab": "Agency",
+  "version": "see latest",
+  "notes": [
+   "The Contact link in the menu bar (header.js, so every page) and the Home page menu now go to contact.html instead of the Home page footer.",
+   "Home dig section: the dig panel moves up on wide screens and the hound sits a little further right so he no longer crowds the paragraph."
+  ]
+ },
+ {
+  "date": "2026-12-11",
+  "title": "Home dig section: label line removed, new subhead (published)",
+  "tab": "Agency",
+  "version": "see latest",
+  "notes": [
+   "The small Our process label above the dig headline is removed.",
+   "The subhead now reads: Send in the hound. We dig into your business to find what most customers want to see but can't if it's buried."
+  ]
+ },
+ {
+  "date": "2026-12-11",
+  "title": "New Contact page (published)",
+  "tab": "Agency",
+  "version": "see latest",
+  "notes": [
+   "New contact.html, laid out like Red Antler's contact page in our own colors and type: a big centered headline, a short step-by-step form on the left, and a details card on the right.",
+   "The form asks if you were referred (Yes reveals a Who referred you? name), business stage, what you are looking for, and your first and last name, email, company and location. Submit shows a thank-you message. Like the scorecard, nothing is sent yet until a form endpoint is added.",
+   "The card shows the Lowcountry service area, hello@rockhoundcreative.com and LinkedIn. The menu Contact links still point to the Home page contact section."
+  ]
+ },
+ {
+  "date": "2026-12-11",
   "title": "Our Process moved to the Process page; Home gets a dig-down teaser where the Rockhound hound digs, then barks (published)",
   "tab": "Agency",
   "version": "see latest",
