@@ -1,6 +1,17 @@
 [
  {
   "date": "2026-12-11",
+  "title": "Contact page: business stages on one line (Established Business, Just Started, Pre-Launch Startup); \"No\" to referred opens a How did you hear about us box; details card removed (published)",
+  "tab": "Agency",
+  "version": "see latest",
+  "notes": [
+   "The three business-stage buttons sit side by side, and the form column is exactly as wide as that row.",
+   "Choosing No on Were you referred by anyone? reveals a How did you hear about us? field. Choosing Yes still asks who referred you.",
+   "The details card (Contact and Follow along) is removed, so the form is centered on its own."
+  ]
+ },
+ {
+  "date": "2026-12-11",
   "title": "Menu Contact link now opens the new Contact page (published)",
   "tab": "Agency",
   "version": "see latest",
