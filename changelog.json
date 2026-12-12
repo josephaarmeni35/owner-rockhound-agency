@@ -1,6 +1,18 @@
 [
  {
   "date": "2026-12-11",
+  "title": "Our Process moved to the Process page; Home gets a dig-down teaser where the Rockhound hound digs, then barks (published)",
+  "tab": "Agency",
+  "version": "see latest",
+  "notes": [
+   "The Our Process section (intro and three staircase cards) now sits at the bottom of the Process page.",
+   "Home gets an interactive dig-down teaser: click the hound or Dig deeper to go from Scorecard to Strategy Session to Partnership. The final button, Learn more about our process, opens the Process page. Dig again resets it.",
+   "The hound digs for a couple of seconds on the first two steps. On Partnership the full clip plays: he digs, then barks at what he found while the crystal rises. It is a short compressed video (dog-dig.mp4) that blends into the page, with a still first frame (dog-dig-poster.webp).",
+   "The pickaxe version of the dig was removed."
+  ]
+ },
+ {
+  "date": "2026-12-11",
   "title": "About: new FAQs, collapsed (published)",
   "tab": "Agency",
   "version": "",
