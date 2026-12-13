@@ -1,5 +1,65 @@
 [
  {
+  "date": "2026-12-12",
+  "title": "Buttons are sentence case everywhere instead of ALL CAPS (published)",
+  "tab": "Agency",
+  "version": "see latest",
+  "notes": [
+   "The pill buttons across the site, including Dig deeper, Learn more about our process and Read more about us, now use sentence case to match the rest of the copy."
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "title": "Mobile Home dig: Partnership crystals another 30% smaller (published)",
+  "tab": "Agency",
+  "version": "see latest",
+  "notes": [
+   "On phones the crystals shrink by 30% more so they no longer crowd the card text. Same spot under the hound."
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "title": "Home dig section: new headline and subhead, headline always two lines (published)",
+  "tab": "Agency",
+  "version": "see latest",
+  "notes": [
+   "Headline: Your customers aren't great at digging, and they shouldn't have to be.",
+   "Subhead: Our process is built on digging into your business, revealing and polishing the value that has always been there.",
+   "The headline is split into two lines and its size scales with the screen width so it never wraps to a third line. On phones this makes it smaller."
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "title": "Mobile Home dig: Partnership crystals half the size, right under where the hound digs (published)",
+  "tab": "Agency",
+  "version": "see latest",
+  "notes": [
+   "On phones the crystals are about half their old size and sit at the top right of the Partnership card, directly under the hound's digging spot, instead of at the very bottom.",
+   "Desktop and tablet are unchanged."
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "title": "Home: Who we are and Why us replaced with a short Note from the founders (published)",
+  "tab": "Agency",
+  "version": "see latest",
+  "notes": [
+   "The Home section now reads A note from the founders: the Joe and Aaron photo with a quote beside it and a Read more about us button to the About page.",
+   "The Why us three-column row is removed from Home.",
+   "Founders note text: We're thrilled you're here, with the mission to transform overlooked businesses into unforgettable brands."
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "title": "New game: Who Wants a Million Dollar Brand?; footer label now Dig for Gems (published)",
+  "tab": "Agency",
+  "version": "see latest",
+  "notes": [
+   "Added a second game under Play in the footer on every page: Who Wants a Million Dollar Brand?, a seven-question trivia game with lifelines and a research pop-up after each answer.",
+   "The footer link for the first game now reads Dig for Gems, and the Dig for Gems page heading matches."
+  ]
+ },
+ {
   "date": "2026-12-11",
   "title": "Contact page: business stages on one line (Established Business, Just Started, Pre-Launch Startup); \"No\" to referred opens a How did you hear about us box; details card removed (published)",
   "tab": "Agency",
@@ -395,7 +455,7 @@
  },
  {
   "date": "2026-12-08",
-  "title": "Dig for Gems side margins match Home (draft only, not published)",
+  "title": "Dig for Gems side margins match Home (published)",
   "tab": "Agency",
   "version": "see latest",
   "notes": [

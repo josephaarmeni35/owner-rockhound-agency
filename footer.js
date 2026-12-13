@@ -9,7 +9,7 @@
     '<div class="cols">',
     '<div><b>Follow along</b><a href="#">Instagram</a><a href="https://www.linkedin.com/company/rockhound-creative" target="_blank" rel="noopener">LinkedIn</a></div>',
     '<div><b>See more</b><a href="us.html">About</a><a href="our-story.html">Our story</a><a href="process.html">Process</a><a href="work.html">Portfolio</a><a href="services.html">Services</a><a href="receipts.html">Testimonials</a><a href="blog.html">Blog</a></div>',
-    '<div><b>Play</b><a href="dig-for-gems.html">Dig for gems</a></div>',
+    '<div><b>Play</b><a href="dig-for-gems.html">Dig for Gems</a><a href="million-dollar-brand.html">Who Wants a Million Dollar Brand?</a></div>',
     '</div>',
     '<div class="big" aria-hidden="true"><img class="dog" src="dog-blue.svg" alt=""><img src="logo-blue.svg" alt=""></div>',
     '<div class="legal"><span>&copy; 2026 Rockhound Creative</span><a href="mailto:hello@rockhoundcreative.com">hello@rockhoundcreative.com</a></div>',

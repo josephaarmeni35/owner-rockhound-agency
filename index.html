@@ -20,7 +20,7 @@ body.ready #intro{opacity:0;visibility:hidden}
 /* nav */
 .nav{position:relative;z-index:60;display:grid;grid-template-columns:auto 1fr auto;gap:8px;align-items:center;padding-top:12px;padding-bottom:12px;background:linear-gradient(#ffffff 70%,rgba(255,255,255,0))}
 .nav .l,.nav .r{display:flex;gap:6px;flex-wrap:wrap}.nav .pl{white-space:nowrap}.nav .l{flex-wrap:nowrap}@media(max-width:1180px){.news{display:none}}.news{justify-self:center;padding:0 12px;text-align:center}.nav .r{justify-content:flex-end}
-.pl{display:inline-block;background:var(--g);border-radius:999px;padding:9px 16px;font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;transition:background .2s,color .2s,transform .2s}
+.pl{display:inline-block;background:var(--g);border-radius:999px;padding:9px 16px;font-size:.78rem;font-weight:600;letter-spacing:.01em;transition:background .2s,color .2s,transform .2s}
 .pl:hover{background:var(--ink);color:#fff}
 .pl.y{background:var(--gr);color:#fff}.pl.y:hover{background:var(--ink);color:var(--gr)}
 .news{font-size:.85rem;text-align:center;color:#555;white-space:nowrap}.news b{color:var(--ink)}
@@ -157,6 +157,7 @@ main[data-bp="Us"] .pur{margin-top:clamp(14px,2vw,28px)} main[data-bp="Definitio
 .pur .who img{margin:0;aspect-ratio:4/3}
 .pur .lead{font-size:clamp(1.5rem,2.6vw,2.4rem);line-height:1.15;letter-spacing:-.015em;color:#fff;margin:0 0 20px}.pur .lead em{color:var(--gr)}
 .pur .who p:not(.lead){font-size:clamp(1.1rem,1.5vw,1.35rem);max-width:34em}
+.pur .who h2{font-size:clamp(2.4rem,5.2vw,4.8rem)}.pur .fq{margin:0 0 28px;padding:0}.pur .fq .lead{margin:0 0 16px;font-size:clamp(1.2rem,1.9vw,1.75rem);line-height:1.3}.pur .fq footer{font-size:.95rem;font-weight:600;letter-spacing:.04em;color:#cfcfcf}
 .pur .why{border-top:1px solid rgba(255,255,255,.18);margin-top:clamp(44px,6vw,90px);padding-top:clamp(40px,5vw,72px)}
 .pur .wy{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(28px,4vw,56px)}
 .pur .wy h3{text-wrap:balance;margin:0 0 14px;font-weight:400;font-size:clamp(1.7rem,3vw,2.7rem);line-height:1.05;letter-spacing:-.02em;color:#fff}
@@ -172,7 +173,7 @@ main[data-bp="Us"] .pur{margin-top:clamp(14px,2vw,28px)} main[data-bp="Definitio
 .dg{max-width:1100px;margin:clamp(50px,7vw,110px) auto;color:#1b2a4a}
 .dg-head{margin-bottom:clamp(20px,3vw,40px)}
 .dg-head small{display:block;font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#4682b4;margin-bottom:12px}
-.dg-head h2{margin:0 0 14px;font-weight:700;font-size:clamp(2.4rem,5.6vw,4.8rem);line-height:.98;letter-spacing:-.035em;max-width:14em;text-wrap:balance}
+.dg-head h2{margin:0 0 14px;font-weight:700;font-size:min(63px,calc((100vw - 34px)/17.4));line-height:1.02;letter-spacing:-.035em;max-width:none}.dg-head h2 span{display:block;white-space:nowrap}
 .dg-head p{margin:0;font-size:clamp(1.05rem,1.6vw,1.4rem);line-height:1.4;max-width:34em}
 .dg-stage{position:relative;padding-top:64px}
 .dg-ground{border-radius:22px;overflow:hidden;background:#1b2a4a;box-shadow:0 18px 40px -22px rgba(27,42,74,.5)}
@@ -192,7 +193,7 @@ main[data-bp="Us"] .pur{margin-top:clamp(14px,2vw,28px)} main[data-bp="Definitio
 .dg-w.l1 .dg-l{background:#cddcec;color:#1b2a4a;background-image:radial-gradient(#b3c9de 1.6px,transparent 1.8px),radial-gradient(#b3c9de 1px,transparent 1.2px);background-size:34px 30px,21px 19px;background-position:0 0,9px 11px}
 .dg-w.l2 .dg-l{background:#4682b4;color:#fff;background-image:radial-gradient(#3b72a0 2px,transparent 2.2px),radial-gradient(#5a95c4 1.2px,transparent 1.4px);background-size:38px 32px,23px 21px;background-position:4px 3px,12px 14px}
 .dg-w.l3 .dg-l{background:#1b2a4a;color:#fff;background-image:radial-gradient(#24365c 2.2px,transparent 2.4px),radial-gradient(#2c4272 1.2px,transparent 1.4px);background-size:40px 34px,25px 22px;background-position:6px 5px,14px 16px}
-.dg-btn{display:inline-flex;align-items:center;gap:10px;border:0;cursor:pointer;font:inherit;font-size:.82rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:13px 22px;border-radius:999px;background:#1b2a4a;color:#fff;text-decoration:none;transition:background .2s,color .2s,transform .2s}
+.dg-btn{display:inline-flex;align-items:center;gap:10px;border:0;cursor:pointer;font:inherit;font-size:.82rem;font-weight:600;letter-spacing:.01em;padding:13px 22px;border-radius:999px;background:#1b2a4a;color:#fff;text-decoration:none;transition:background .2s,color .2s,transform .2s}
 .dg-w.l2 .dg-btn{background:#fff;color:#1b2a4a}.dg-w.l3 .dg-btn{background:#4682b4;color:#fff}
 .dg-btn:hover{transform:translateY(-2px)}.dg-w.l1 .dg-btn:hover{background:#4682b4}.dg-w.l2 .dg-btn:hover{background:#1b2a4a;color:#fff}.dg-w.l3 .dg-btn:hover{background:#fff;color:#1b2a4a}
 .dg-btn:focus-visible,.dg-shovel:focus-visible,.dg-again:focus-visible{outline:3px solid #f5c518;outline-offset:3px}
@@ -215,7 +216,7 @@ main[data-bp="Us"] .pur{margin-top:clamp(14px,2vw,28px)} main[data-bp="Definitio
 .dg-bit{position:absolute;z-index:4;width:9px;height:9px;border-radius:2px;pointer-events:none;animation:dgbit .9s cubic-bezier(.2,.7,.4,1) forwards}
 @keyframes dgbit{0%{transform:translate(0,0) rotate(0);opacity:1}100%{transform:translate(var(--dx),var(--dy)) rotate(260deg);opacity:0}}
 .dg-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-@media(max-width:700px){.dg-w.l3 .dg-b>div{grid-template-columns:1fr}.dg-cw{margin:0 auto -34px;order:2}.dg-shovel{width:40px;height:112px;right:24px}.dg-stage{padding-top:48px}.dg-shovel.rest{opacity:0}}
+@media(max-width:700px){.dg-w.l3 .dg-b>div{grid-template-columns:1fr}.dg-cw{margin:0 auto -34px;order:2}.dg-w.l3 .dg-l{position:relative}.dg-w.l3 .dg-cw{position:absolute;top:0;right:32px;width:39px;height:49px;margin:0;z-index:1}.dg-shovel{width:40px;height:112px;right:24px}.dg-stage{padding-top:48px}.dg-shovel.rest{opacity:0}}
 @media(prefers-reduced-motion:reduce){.dg-w,.dg-b,.dg-l,.dg-crystal,.dg-shovel{transition-duration:.01s!important;transition-delay:0s!important}.dg-shovel.dg-go,.dg-btn i,.dg-w.l3.on .dg-crystal{animation:none!important}.dg-bit{display:none}}
 
 .dogv{padding-top:44px}
@@ -282,16 +283,12 @@ main[data-bp="Us"] .pur{margin-top:clamp(14px,2vw,28px)} main[data-bp="Definitio
 <article class="bx rv" data-k="quote"><div class="st4" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;Aaron doesn&rsquo;t just design &mdash; he partners with you to build something that lasts. I wholeheartedly recommend him to anyone seeking top-tier design and branding expertise.&rdquo;<br><span style="display:inline-block;margin-top:14px;font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase">Michael Triana</span></p><a class="go" href="receipts.html">See more kind words <span aria-hidden="true">&rarr;</span></a></article>
 </div></section></main>
 <main class="pad" data-bp="Us"><section class="pur" id="us">
-<div class="who"><div><h2 class="rv">Who we are</h2><p class="lead">Make your business look <em class="serif">as good as it is.</em></p><p>Built by business owners who are creatives, for business owners who aren&rsquo;t. Joe and Aaron, one team, no handoffs.</p><a class="pl y" href="#">Get your scorecard</a></div><img src="duo.jpg" alt="Joe and Aaron"></div>
-<div class="why"><h2 class="rv">Why us?</h2><div class="wy">
-<div class="rv"><h3>One team, no handoffs</h3><p>Brand, website, photo and video all live under one roof, so nothing gets lost between vendors.</p></div>
-<div class="rv"><h3>Owners, not order&#8209;takers</h3><p>We run businesses too. We build for your results, not just your logo.</p></div>
-<div class="rv"><h3>Servant Minded</h3><p>We care more about you winning, than winning your business.</p></div>
-</div></div></section></main>
+<div class="who"><div><h2 class="rv">A note from the founders</h2><blockquote class="fq"><p class="lead">&ldquo;We&rsquo;re thrilled you&rsquo;re here. Whether you heard about us from a friend, picked up a business card, or found us online, we hope you learn something useful. Our mission is very simple: to transform overlooked businesses into unforgettable brands.&rdquo;</p><footer>Joe &amp; Aaron, founders of Rockhound</footer></blockquote><a class="pl y" href="us.html">Read more about us</a></div><img src="duo.jpg" alt="Joe and Aaron"></div>
+</section></main>
 
 <main class="pad" data-bp="Process dig">
 <section class="dg" id="steps-dog" aria-label="Our process">
-<div class="dg-head"><h2>Every great brand starts with a little digging.</h2><p>Send in the hound. We dig into your business to find what most customers want to see but can&rsquo;t if it&rsquo;s buried.</p></div>
+<div class="dg-head"><h2><span>Your customers aren&rsquo;t great at digging,</span> <span>and they shouldn&rsquo;t have to be.</span></h2><p>Our process is built on digging into your business, revealing and polishing the value that has always been there.</p></div>
 <div class="dg-stage dogv" data-dir="-1" data-found="Partnership. The dog dug up the crystal." id="dig-dog" data-step="0">
 <button type="button" class="dg-shovel dg-dog" data-dig="next" aria-label="Dig deeper"><video muted playsinline preload="auto" poster="dog-dig-poster.webp" aria-hidden="true" tabindex="-1"><source src="dog-dig.mp4" type="video/mp4"></video></button>
 <div class="dg-ground">
@@ -305,7 +302,7 @@ main[data-bp="Us"] .pur{margin-top:clamp(14px,2vw,28px)} main[data-bp="Definitio
 </main>
 
 <footer class="ct pad" id="contact" style="margin-left:clamp(14px,2vw,28px);margin-right:clamp(14px,2vw,28px)"><div class="t"><h2>Ready to see how your business scores?</h2><a class="pl" href="#">Get your scorecard</a></div>
-<div class="cols"><div><b>Follow along</b><a href="#">@weare.rockhound</a></div><div><b>Work</b><a href="work.html">Recent work</a><a href="receipts.html">Receipts</a></div><div><b>Us</b><a href="us.html">Joe &amp; Aaron</a></div><div><b>Play</b><a href="dig-for-gems.html">Dig for gems</a></div></div>
+<div class="cols"><div><b>Follow along</b><a href="#">@weare.rockhound</a></div><div><b>Work</b><a href="work.html">Recent work</a><a href="receipts.html">Receipts</a></div><div><b>Us</b><a href="us.html">Joe &amp; Aaron</a></div><div><b>Play</b><a href="dig-for-gems.html">Dig for Gems</a><a href="million-dollar-brand.html">Who Wants a Million Dollar Brand?</a></div></div>
 <div class="big" aria-hidden="true"><img class="dog" src="dog-blue.svg" alt=""><img src="logo-blue.svg" alt=""></div></footer>
 
 <script>
