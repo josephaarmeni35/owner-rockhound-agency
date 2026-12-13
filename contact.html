@@ -409,13 +409,13 @@ f.addEventListener('submit',function(e){
  e.preventDefault();err.textContent='';
  var d=new FormData(f);
  if(d.get('company_url')){return done()}
- if(!String(d.get('first_name')||'').trim()){err.textContent='Please add your first name.';return}
- if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(String(d.get('email')||'').trim())){err.textContent='Please add a valid email.';return}
- if(!String(d.get('message')||'').trim()){err.textContent='Please tell us a little about your business.';return}
+ if(!String(d.get('first_name')||'').trim()){err.textContent='Please add your first name.';err.scrollIntoView({block:'nearest'});return}
+ if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(String(d.get('email')||'').trim())){err.textContent='Please add a valid email.';err.scrollIntoView({block:'nearest'});return}
+ if(!String(d.get('message')||'').trim()){err.textContent='Please tell us a little about your business.';err.scrollIntoView({block:'nearest'});return}
  if(!ENDPOINT){console.log('Contact request (preview only):',Object.fromEntries(d));return done()}
  d.delete('company_url');d.append('_subject','New contact form message');d.append('_template','table');
- var b=f.querySelector('button[type=submit]');b.disabled=true;
- fetch(ENDPOINT,{method:'POST',body:d,headers:{Accept:'application/json'}}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){if(String(j.success)!=='true')throw 0;done()}).catch(function(){err.textContent='Something went wrong. Please try again, or email hello@rockhoundcreative.com.'}).then(function(){b.disabled=false});
+ var b=f.querySelector('button[type=submit]');b.disabled=true;var label=b.textContent;b.textContent='Sending...';var ac=new AbortController(),timer=setTimeout(function(){ac.abort()},20000);
+ fetch(ENDPOINT,{method:'POST',body:d,headers:{Accept:'application/json'},signal:ac.signal}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){if(String(j.success)!=='true')throw 0;done()}).catch(function(){err.textContent='Something went wrong. Please try again, or email hello@rockhoundcreative.com.'}).then(function(){clearTimeout(timer);b.disabled=false;b.textContent=label;if(err.textContent)err.scrollIntoView({block:'nearest'})});
 });
 })();</script>
 <footer class="ct pad" id="contact" style="margin-left:clamp(14px,2vw,28px);margin-right:clamp(14px,2vw,28px)"><div class="t"><h2>Ready to see how your business scores?</h2><a class="pl" href="#">Get your scorecard</a></div>

@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-13",
+    "title": "Forms show Sending and keep errors in view (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "The submit button reads Sending... while it works, gives up after 20 seconds, and any error message scrolls into view."
+    ]
+  },
+  {
+    "date": "2026-12-13",
     "title": "Scorecard confirmation gives a 3 business day timeline (published)",
     "tab": "Agency",
     "version": "see latest",
