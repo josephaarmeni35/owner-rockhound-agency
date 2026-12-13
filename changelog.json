@@ -1,1066 +1,1194 @@
 [
- {
-  "date": "2026-12-12",
-  "title": "Home: third-column cards are equal height and swapped (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "The Michael Triana review is now on top and 50 New Contracts below, at equal heights. Card colors stay where they were."
-  ]
- },
- {
-  "date": "2026-12-12",
-  "title": "Home: Rob Fyfe photo and new wording on the #1 in America card (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "The first Home card uses a still of Rob Fyfe with a dark tint in place of solid blue. New file: card-rob.jpg.",
-   "\"in America\" sits under #1, clear of his face.",
-   "The text now reads: Our video campaign that gained national recognition and helped a local running company win Best Running Store in America.",
-   "The card darkens slightly on hover.",
-   "The link now reads See case study."
-  ]
- },
- {
-  "date": "2026-12-12",
-  "title": "Home: card spacing consistent at every window width (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "The Home cards now scale as one layout from phone to wide desktop, so the middle card's text no longer spills out on wide windows."
-  ]
- },
- {
-  "date": "2026-12-12",
-  "title": "New Palmetto Running Company case study page (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "New palmetto-running-co.html: hero, Situation, Solution, Transformation, and nine embedded videos.",
-   "Home card 1 See work now opens the case study. Added to the sitemap."
-  ]
- },
- {
-  "date": "2026-12-12",
-  "title": "Work: Palmetto Running Co listed first in video credits (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Video captions that pair Palmetto Running Co with another brand now name Palmetto Running Co first, for example Palmetto Running Co x On."
-  ]
- },
- {
-  "date": "2026-12-12",
-  "title": "Work: filters centered, Recent work label removed (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "The grey Recent work label above the tiles is gone and the filter buttons are centered."
-  ]
- },
- {
-  "date": "2026-12-12",
-  "title": "Work: web placeholder now says Coming Soon (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "The Web tile under Recent work is navy blue with a white still of the Rockhound dog digging and reads Coming Soon, titled Website projects. It is no longer clickable. New file: dig-white.png."
-  ]
- },
- {
-  "date": "2026-12-12",
-  "title": "Work: GSP Insurance team portraits gallery replaces the photo placeholder (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "The Team Portraits tile under Recent work now shows a GSP Insurance portrait as its cover.",
-   "Clicking it opens a slideshow of 47 highlight photos with arrows, swipe and a thumbnail strip. New files: gsp-cover.jpg and the gsp/ folder."
-  ]
- },
- {
-  "date": "2026-12-12",
-  "title": "Work: Bluffton Store Launch video replaces the brand film placeholder (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "The Brand Film tile under Recent work now shows the Bluffton Store Launch thumbnail (Nom Nom Poké Shop) with a play button, and plays the video in the pop-up player."
-  ]
- },
- {
-  "date": "2026-12-12",
-  "title": "Founders photo: Rockhound logos on both shirts (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "The ThirtyFive Productions logo on Joe's shirt is now the Rockhound logo (pointer dog above the wordmark). The AJ mark on Aaron's shirt is now the pointer dog. Only the two logo areas of the photo changed."
-  ]
- },
- {
-  "date": "2026-12-12",
-  "title": "Home: rotating word and bold headline in D, card wording in E, inverted colors in F (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "The word \"unforgettable\" in the Home D headline now cycles through unforgettable, trustworthy, relatable, beautiful and remarkable every 2.4 seconds (steel blue). The line width animates smoothly and the headline stays on two lines. Respects reduced-motion; the page source still reads \"unforgettable\" for search.",
-   "Home D headline is now bold (700), matching the Home G section title.",
-   "Home E Card 2 text now opens \"To create the best possible experience, we take a multi-disciplinary approach...\".",
-   "Home F (A note from the founders): colors inverted. The panel is now steel blue with a navy \"Read more about us\" button (white on hover).",
-   "Home D: the rotating word's box now has a little extra room on the right so the last letter is never clipped (the bold weight made it tight)."
-  ]
- },
- {
-  "date": "2026-12-12",
-  "title": "Home: new headline in D, endless-options line moved into the dig section (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Home D headline is now \"We're a creative agency that turns overlooked businesses into unforgettable brands.\" It always sits on two lines at every screen width.",
-   "\"Customers have endless options. We help make you the easy choice.\" is now the Home G section title, also two lines.",
-   "Home G Text 1 is now \"Your customers aren't great at digging, and they shouldn't have to be.\" The old \"Our process is built on digging into your business...\" line was removed.",
-   "The Home D headline is now an H2 heading instead of a paragraph, with the same look."
-  ]
- },
- {
-  "date": "2026-12-12",
-  "title": "Home: Mission, Vision and Values box now carries the how-we-work statement (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Replaced the Mission, Vision and Values card in the bento with just this statement, no heading: \"To create brands that stand out, we take a multi-disciplinary approach, bringing strategy, creative, and technology together and staying in close partnership with our clients.\"",
-   "The Who We Are page keeps its Mission, Vision and Values slider."
-  ]
- },
- {
-  "date": "2026-12-12",
-  "title": "Portfolio: Video filter now shows the video portfolio from Punk Loud (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Selecting Video on the Work page swaps the placeholder cards for the full video portfolio: 21 videos, industry filter pills, horizontal and vertical cards, and a Vimeo lightbox player.",
-   "Restyled to the Agency look (Instrument Sans, steel blue and navy, rounded cards). The Punk Loud hero heading was shortened and its call-to-action band was left out because the Agency footer already has one."
-  ]
- },
- {
-  "date": "2026-12-12",
-  "title": "Home founders photo: heads no longer cropped, image sharpened (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Photo now shows in a taller 4:5 frame anchored to the top so both heads and shoulders stay in view.",
-   "Replaced duo.jpg with the full-resolution original, resized for the web and lightly sharpened."
-  ]
- },
- {
-  "date": "2026-12-12",
-  "title": "Action buttons are one standard size across the site (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Score my brand, Read more about us, Dig deeper, Learn more about our process, Submit and the Process page buttons now match the footer button: about 50px tall with the same text size and padding.",
-   "The menu bar pills keep their compact size."
-  ]
- },
- {
-  "date": "2026-12-12",
-  "title": "Buttons are sentence case everywhere instead of ALL CAPS (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "The pill buttons across the site, including Dig deeper, Learn more about our process and Read more about us, now use sentence case to match the rest of the copy."
-  ]
- },
- {
-  "date": "2026-12-12",
-  "title": "Mobile Home dig: Partnership crystals another 30% smaller (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "On phones the crystals shrink by 30% more so they no longer crowd the card text. Same spot under the hound."
-  ]
- },
- {
-  "date": "2026-12-12",
-  "title": "Home dig section: new headline and subhead, headline always two lines (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Headline: Your customers aren't great at digging, and they shouldn't have to be.",
-   "Subhead: Our process is built on digging into your business, revealing and polishing the value that has always been there.",
-   "The headline is split into two lines and its size scales with the screen width so it never wraps to a third line. On phones this makes it smaller."
-  ]
- },
- {
-  "date": "2026-12-12",
-  "title": "Mobile Home dig: Partnership crystals half the size, right under where the hound digs (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "On phones the crystals are about half their old size and sit at the top right of the Partnership card, directly under the hound's digging spot, instead of at the very bottom.",
-   "Desktop and tablet are unchanged."
-  ]
- },
- {
-  "date": "2026-12-12",
-  "title": "Home: Who we are and Why us replaced with a short Note from the founders (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "The Home section now reads A note from the founders: the Joe and Aaron photo with a quote beside it and a Read more about us button to the About page.",
-   "The Why us three-column row is removed from Home.",
-   "Founders note text: We're thrilled you're here, with the mission to transform overlooked businesses into unforgettable brands."
-  ]
- },
- {
-  "date": "2026-12-12",
-  "title": "New game: Who Wants a Million Dollar Brand?; footer label now Dig for Gems (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Added a second game under Play in the footer on every page: Who Wants a Million Dollar Brand?, a seven-question trivia game with lifelines and a research pop-up after each answer.",
-   "The footer link for the first game now reads Dig for Gems, and the Dig for Gems page heading matches."
-  ]
- },
- {
-  "date": "2026-12-11",
-  "title": "Contact page: business stages on one line (Established Business, Just Started, Pre-Launch Startup); \"No\" to referred opens a How did you hear about us box; details card removed (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "The three business-stage buttons sit side by side, and the form column is exactly as wide as that row.",
-   "Choosing No on Were you referred by anyone? reveals a How did you hear about us? field. Choosing Yes still asks who referred you.",
-   "The details card (Contact and Follow along) is removed, so the form is centered on its own."
-  ]
- },
- {
-  "date": "2026-12-11",
-  "title": "Menu Contact link now opens the new Contact page (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "The Contact link in the menu bar (header.js, so every page) and the Home page menu now go to contact.html instead of the Home page footer.",
-   "Home dig section: the dig panel moves up on wide screens and the hound sits a little further right so he no longer crowds the paragraph."
-  ]
- },
- {
-  "date": "2026-12-11",
-  "title": "Home dig section: label line removed, new subhead (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "The small Our process label above the dig headline is removed.",
-   "The subhead now reads: Send in the hound. We dig into your business to find what most customers want to see but can't if it's buried."
-  ]
- },
- {
-  "date": "2026-12-11",
-  "title": "New Contact page (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "New contact.html, laid out like Red Antler's contact page in our own colors and type: a big centered headline, a short step-by-step form on the left, and a details card on the right.",
-   "The form asks if you were referred (Yes reveals a Who referred you? name), business stage, what you are looking for, and your first and last name, email, company and location. Submit shows a thank-you message. Like the scorecard, nothing is sent yet until a form endpoint is added.",
-   "The card shows the Lowcountry service area, hello@rockhoundcreative.com and LinkedIn. The menu Contact links still point to the Home page contact section."
-  ]
- },
- {
-  "date": "2026-12-11",
-  "title": "Our Process moved to the Process page; Home gets a dig-down teaser where the Rockhound hound digs, then barks (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "The Our Process section (intro and three staircase cards) now sits at the bottom of the Process page.",
-   "Home gets an interactive dig-down teaser: click the hound or Dig deeper to go from Scorecard to Strategy Session to Partnership. The final button, Learn more about our process, opens the Process page. Dig again resets it.",
-   "The hound digs for a couple of seconds on the first two steps. On Partnership the full clip plays: he digs, then barks at what he found while the crystal rises. It is a short compressed video (dog-dig.mp4) that blends into the page, with a still first frame (dog-dig-poster.webp).",
-   "The pickaxe version of the dig was removed."
-  ]
- },
- {
-  "date": "2026-12-11",
-  "title": "About: new FAQs, collapsed (published)",
-  "tab": "Agency",
-  "version": "",
-  "notes": [
-   "Replaced the 4 FAQs with 13 new ones. Each opens on click."
-  ]
- },
- {
-  "date": "2026-12-11",
-  "title": "Scoring categories are now Heart, Proof and Look (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Process page sections, step 01 text and the Home \"What are we scoring?\" popup updated from the Rockhound Scorecard graphic."
-  ]
- },
- {
-  "date": "2026-12-10",
-  "title": "New Process page (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "New process.html from Joe's mockup: how we score (Clarity, Credibility, Consistency) and the three steps. Linked in the footer, not the header.",
-   "Clarity and Consistency descriptions are drafts for approval."
-  ]
- },
- {
-  "date": "2026-12-10",
-  "title": "Bio pages for Joe, Aaron and Jaclyn (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Read bio on About opens a page for each person: bio, photo and quotes. Not in the header or footer.",
-   "Jaclyn's bio copy and heading are drafts for approval."
-  ]
- },
- {
-  "date": "2026-12-10",
-  "title": "Footer LinkedIn link added (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Footer LinkedIn now opens linkedin.com/company/rockhound-creative on every page."
-  ]
- },
- {
-  "date": "2026-12-10",
-  "title": "LinkedIn links on About team (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Joe's LinkedIn icon now opens his profile; Aaron's link updated."
-  ]
- },
- {
-  "date": "2026-12-10",
-  "title": "Mission, Vision, Values now rotate on their own (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Advances every 7 seconds; arrows removed, circle buttons kept. Clicking a circle restarts the 7 seconds."
-  ]
- },
- {
-  "date": "2026-12-10",
-  "title": "Mission wording updated on About (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Mission now reads: Transforming overlooked businesses into unforgettable brands."
-  ]
- },
- {
-  "date": "2026-12-10",
-  "title": "Testimonials removed from the top menu (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Testimonials no longer shows in the header menu on any page; the footer link stays."
-  ]
- },
- {
-  "date": "2026-12-10",
-  "title": "Jaclyn's reviews added to About (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "About: the two placeholder quotes are replaced by Courtney Young (first sentence) and Tyler Grizzle (shortened wording from Joe)."
-  ]
- },
- {
-  "date": "2026-12-10",
-  "title": "About: Joe and Aaron titles updated (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Joe now reads Co-founder, Creative Director and Aaron reads Co-founder, Director of Brand Strategy."
-  ]
- },
- {
-  "date": "2026-12-10",
-  "title": "Our Story: photo aligned with the headline, caption added (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "The photo now starts level with the headline, with the caption \"Believe it or not, this is a drone selfie.\" underneath."
-  ]
- },
- {
-  "date": "2026-12-10",
-  "title": "New Our Story page (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "New page our-story.html from Joe's mockup: the story, a photo of Joe and Aaron, a Select work grid of six tiles and an All projects button.",
-   "The Our story button on About now opens it. It is linked in the footer under See more, not in the top menu.",
-   "The six tiles open Portfolio until each project has its own video or page."
-  ]
- },
- {
-  "date": "2026-12-10",
-  "title": "About page: headline held to two lines (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "The headline stays on two lines at every screen width and scales to fit, aligned with the sections below. It was breaking into four lines in Safari."
-  ]
- },
- {
-  "date": "2026-12-10",
-  "title": "About page: old story and Meet the Team removed (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "The Story Behind Rockhound Creative and the old Meet the Team section are removed and saved to archive/us-story-team.html. Why Brands Choose and the FAQ stay.",
-   "The Our story button now jumps to Why Brands Choose."
-  ]
- },
- {
-  "date": "2026-12-10",
-  "title": "About page: intro paragraph under the headline removed (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "The paragraph starting \"Rockhound Creative unites AJ Brand and ThirtyFive Productions\" is removed and saved to archive/us-intro-text.html so it can be restored."
-  ]
- },
- {
-  "date": "2026-12-10",
-  "title": "About page: mission slider, team cards and client quotes added (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Added below the intro paragraph on About, matching Joe's mockup: a Rockhound paragraph with the sniffing dog, Our story and See FAQ links; a navy Mission, Vision and Values slider; Get to know us with three photo cards; and Kind words from cool clients with six quotes.",
-   "The older story, Meet the Team, Why Brands Choose and FAQ sections are still below. Jaclyn's bio and Joe and Jaclyn's LinkedIn links are still needed."
-  ]
- },
- {
-  "date": "2026-12-10",
-  "title": "Header wordmark animation made quick and crisp (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "The big wordmark no longer follows the scroll distance. Any scroll, even a tiny one, plays one quick move (about a quarter second) into the small logo, and returning to the top plays it back. The vertical stretch is removed. Phones are unchanged."
-  ]
- },
- {
-  "date": "2026-12-09",
-  "title": "Home Definition block archived (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "The rock·hound dictionary Definition block is removed from the Agency Home page and saved to archive/home-definition.html so it can be restored."
-  ]
- },
- {
-  "date": "2026-12-09",
-  "title": "Sticky menu bar taller, small wordmark bigger (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "The sticky menu bar is a little taller on web, and the small Rockhound wordmark in it went from 15px to 20px tall. The big wordmark shrinks into the new size. Phones are unchanged."
-  ]
- },
- {
-  "date": "2026-12-09",
-  "title": "Header announcement line removed (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Removed \"New: The Rockhound scorecard is live — get yours\" from the sticky menu bar on every page. The Get your scorecard button stays."
-  ]
- },
- {
-  "date": "2026-12-09",
-  "title": "Universal header: big wordmark fades into a sticky menu bar (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Every page, including Home, now opens with the big Rockhound wordmark (the old Home - B - Image) at the very top. It is part of the shared header, so it is no longer inside Home - B - Header.",
-   "As soon as you start to scroll, the menu bar appears right away (no fade) and the big wordmark shrinks and glides up into the small logo at the top left, stretching slightly on the way like a genie effect. The bar stays stuck to the top with the small logo, the scorecard note, and About, Portfolio, Services, Testimonials and Contact pushed to the right, next to Get your scorecard. The move finishes within about 110px of scrolling.",
-   "At the very top of the page only the wordmark shows. On phones the Menu button stays visible at the top the whole time and the wordmark fades out instead of travelling.",
-   "The text Home link is gone; the small logo in the sticky bar and the big wordmark both go home. The doghouse icon is no longer used in the header. The scorecard note hides on screens narrower than 1180px so the links have room. Header.js now runs the header on every page; header-home.js is no longer used.",
-   "Both the big wordmark and the small logo in the sticky bar are navy blue (new file logo-navy.svg)."
-  ]
- },
- {
-  "date": "2026-12-09",
-  "title": "Green removed everywhere; footer bottom line added (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Every green on the site is gone. The review tile in Home - D (bottom right) is now light blue, the stat tile hover is steel blue, and the Strategy blog tile is light blue. Any button, accent word or icon that was green is now steel blue.",
-   "Dig for Gems: the game's green labels, buttons and highlights are now steel blue and navy, and the light green panels are light blue.",
-   "Footer, on every page: \"© 2026 Rockhound Creative\" sits at the very bottom left and hello@rockhoundcreative.com (a mailto link) at the very bottom right. On phones they wrap onto two lines."
-  ]
- },
- {
-  "date": "2026-12-09",
-  "title": "Home - D cards 1 and 3 restyled; Home - C text updated (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Card 3 now shows a large \"50\" with \"New Contracts\" stacked beside it, the two lines matching the height of the 50, and the line \"Within 6 months of this contractor's rebrand and web re-design.\"",
-   "Card 1 uses the same layout: a large \"#1\" with \"in America\" stacked beside it, the same size as the 50 on card 3.",
-   "The See work link became Visit site and goes to rebuildersrestoration.com, opening in a new tab.",
-   "The number and stacked words scale down together on phones so they stay inside the small tile.",
-   "Home - C now reads \"Customers have endless options. We help make you the easy choice.\""
-  ]
- },
- {
-  "date": "2026-12-09",
-  "title": "Home proof tile 2 now shows Mission, Vision and Values (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Home - D - Card 2: the placeholder quote is replaced by Mission (Transforming overlooked businesses into unforgettable brands.), Vision (A world where every business shines without shouting.) and Values (Live generously, think differently, be remarkable, have some fun.).",
-   "The three titles are in sentence case, bold, and the same size as the large text in Home - E (Text 1), in steel blue. The See work link is removed from this tile."
-  ]
- },
- {
-  "date": "2026-12-09",
-  "title": "Footer button moved beside the title (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Home - H: on web, the Get your scorecard button now sits right next to the question mark in the footer title instead of under it, with its bottom edge flush with the bottom of the question mark. The footer is about 180px shorter than before the reorganization. Phone layout unchanged."
-  ]
- },
- {
-  "date": "2026-12-09",
-  "title": "Footer reorganized on every page (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Footer now has three columns: Follow along (Instagram, LinkedIn), See more (About, Portfolio, Services, Testimonials, Blog) and Play (Dig for gems). The Work and Us columns and the @rockhoundcreative line are gone.",
-   "On web, the link columns now sit to the right of the footer title and the Get your scorecard button sits under the title, so the footer is about 110px shorter. Phone layout is unchanged.",
-   "Dig for Gems now uses the same footer links as every other page.",
-   "Instagram and LinkedIn links are placeholders until the real addresses are added."
-  ]
- },
- {
-  "date": "2026-12-09",
-  "title": "Blog added (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "New Blog page (blog.html): featured post, category filters, card grid in the same 880px column and palette as the other pages",
-   "Each post is its own page (blog-your-post-title.html) with title, share image, description and Google article markup, plus a scorecard call-to-action and two 'Keep reading' cards",
-   "Four sample posts included as placeholders (Branding, Web, Strategy, Video); replace or delete them",
-   "Posts are plain text files in blog-src/posts. Run node blog-src/build.js to regenerate the pages, posts.json, sitemap.xml and rss.xml",
-   "Blog link added to the footer (not in the top menu)"
-  ]
- },
- {
-  "date": "2026-12-08",
-  "title": "Scorecard buttons in sentence case (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Every scorecard button, on all pages, now uses sentence case like the one in the top menu."
-  ]
- },
- {
-  "date": "2026-12-08",
-  "title": "Proof tiles keep the web layout on phones (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Home - D - Proof: on phones, the six tiles keep the same three-column arrangement as web, scaled down."
-  ]
- },
- {
-  "date": "2026-12-08",
-  "title": "Process cards swipe sideways on phones (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Home - G: on phones, the cards keep the staircase look and swipe sideways, one step at a time, with larger text.",
-   "The button under them fits on one line on phones. Web layout unchanged."
-  ]
- },
- {
-  "date": "2026-12-08",
-  "title": "Our Process narrowed; centered scorecard button (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Home - G: on web, the Our Process section is narrower and centered.",
-   "The button under the cards is centered and now reads \"Start with your complimentary scorecard\". It still opens the scorecard form."
-  ]
- },
- {
-  "date": "2026-12-08",
-  "title": "Home: definition, Proof and Our Process updates; bold footer title (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Home - D - Proof: the word \"Proof\" removed; the grey line stays.",
-   "Home - F - Definition: content centered, still three lines, with a thin grey divider underneath.",
-   "Home - G: Our Process title uses the Headline style; intro text corrected (\"above all else\", \"rather see you succeed\").",
-   "Home - G: on web, the title and paragraph sit above cards 1 and 2.",
-   "Home - G: cards renamed Scorecard, Strategy Session, Partnership; the small labels on cards 2 and 3 removed.",
-   "Home - G - Card 3: navy blue with new partnership text.",
-   "Footer title is bold on every page that uses the shared footer."
-  ]
- },
- {
-  "date": "2026-12-08",
-  "title": "Portfolio, Services and Testimonials narrowed to match About (published, 0b1003a)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Portfolio, Services and Testimonials now sit in the same centered column as About on web.",
-   "Testimonials: the large 100% and stars are slightly smaller so they fit the column.",
-   "Phone layout is unchanged."
-  ]
- },
- {
-  "date": "2026-12-08",
-  "title": "Dig for Gems side margins match Home (published)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Dig for Gems page and its footer now use the same side margins as Home.",
-   "About was widened to match, then put back to its centered column because it is easier to read."
-  ]
- },
- {
-  "date": "2026-12-08",
-  "title": "Definition block made shorter",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Home - F - Definition: smaller word, pronunciation and definition, much less space above and below.",
-   "The definition holds to three lines."
-  ]
- },
- {
-  "date": "2026-12-08",
-  "title": "Recent work archived from Home",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Home - G - Recent work removed from the Agency Home page and saved to archive/home-recent-work.html so it can be restored.",
-   "Home now reads: A Nav, B Header, C Stmt, D Proof, E Us, F Definition, G Steps, H Footer."
-  ]
- },
- {
-  "date": "2026-12-08",
-  "title": "About page rebuilt: new story and Meet the Team",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Headline now reads \"Rockhound: A Creative Agency / Built on a Decade of Trust\".",
-   "Saved two type styles: Headline and Subheading. Subheading is used on \"The Story Behind Rockhound Creative\" and \"Meet the Team\".",
-   "New story copy. The photo of Joe and Aaron and the closing \"Ready to align\" block with its Start a Project button were removed.",
-   "The Cofounders replaced by Meet the Team: Joe, Aaron and Jaclyn with placeholder photos. Joe and Aaron have Read bio panels, one open at a time.",
-   "Two FAQ answers rewritten. Aaron's Brand renamed AJ Brand, with company links."
-  ]
- },
- {
-  "date": "2026-12-08",
-  "title": "About page top tightened (published)",
-  "tab": "Agency",
-  "version": "commit 19f8081",
-  "notes": [
-   "Removed the \"Who we are\" label and top spacer, shortened the headline to \"A Creative Agency Built on a Decade of Trust\" and made the photo much smaller."
-  ]
- },
- {
-  "date": "2026-12-08",
-  "title": "Shared header and footer on the site (published)",
-  "tab": "Agency",
-  "version": "commit 362c248",
-  "notes": [
-   "Navigation is now About, Portfolio, Services, Testimonials, Contact in black sentence-case text, with Get your scorecard in steel blue. Inner pages also have a Home link.",
-   "One shared footer on the main pages; its social handle reads @rockhoundcreative.",
-   "Doghouse icon file changed from navy to black."
-  ]
- },
- {
-  "date": "2026-12-08",
-  "title": "Home proof tiles and loader updated (published)",
-  "tab": "Agency",
-  "version": "commit 362c248",
-  "notes": [
-   "First stat now reads \"#1 in America\" with the running company video campaign.",
-   "Two placeholder quotes replaced with five-star reviews for Joe and Aaron.",
-   "Logo tile replaced with an animated Logo Design card.",
-   "Scrolling strip (Story, Credibility, Unique claims, Visual presence) removed.",
-   "Loading animation file replaced."
-  ]
- },
- {
-  "date": "2026-12-08",
-  "title": "Services and Testimonials pages redesigned (published)",
-  "tab": "Agency",
-  "version": "commit 362c248",
-  "notes": [
-   "Services: new headline and intro, and an expandable list of ten services (Branding, Web Design, Photo, Video, Motion Graphics, 3D Animation, Advertising, Brand Strategy, Naming, Packaging).",
-   "Testimonials: new headline, staggered review columns and Read more on each review."
-  ]
- },
- {
-  "date": "2026-12-06",
-  "title": "Dog loading animation and Dig for Gems page (published)",
-  "tab": "Agency",
-  "version": "commit fe7d706",
-  "notes": [
-   "The pulsing wordmark on the loading screen replaced with the animated dog.",
-   "New Dig for Gems page with the Can You Dig It game.",
-   "Added a Play link to Dig for gems in the footer."
-  ]
- },
- {
-  "date": "2026-12-05",
-  "title": "Who We Are page copy replaced",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Who We Are page: the \"Make your business look as good as it is\" block removed. Page copy replaced with the new Who We Are copy: hero, Our Story, The Cofounders, Why Brands Choose Rockhound Creative, FAQ and a Start a Project button.",
-   "Page title and description updated to match the new copy."
-  ]
- },
- {
-  "date": "2026-12-05",
-  "title": "Inner pages use the home header",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Work, Services, Kind Words (Receipts), Who We Are and Video pages now use the same header as the home page: Who We Are, Work, Services, Kind Words, Contact on the left and Get your scorecard on the right.",
-   "Each inner page shows the doghouse icon as its home link; the home page does not.",
-   "The Menu button on phones and the scorecard button work the same as on the home page."
-  ]
- },
- {
-  "date": "2026-12-05",
-  "title": "Who We Are nav link opens its page",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Home - A - Nav: \"Who We Are\" now opens the Who We Are page (us.html) instead of jumping to the section on the Home page."
-  ]
- },
- {
-  "date": "2026-12-03",
-  "title": "Favicon added",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "All Agency pages now show the white dog on steel blue as the browser tab icon (and the home-screen icon on phones)."
-  ]
- },
- {
-  "date": "2026-12-02",
-  "title": "What are we scoring? explainer popup",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Home - C - \"What are we scoring?\" is underlined and opens a pop-up in the same style as the scorecard form, with the diamond-cut explainer and the four foundations: Clarity, Story, Credibility, Presentation. It closes with the ×, the Escape key or a click outside.",
-   "Under the statement, the button reads \"Score my brand\" (previously \"Get your scorecard\") and sits on the left, with \"What are we scoring?\" to its right. The button still opens the scorecard form.",
-   "The button and text sit on one row and wrap onto two rows on narrow screens."
-  ]
- },
- {
-  "date": "2026-12-02",
-  "title": "Statement text a touch bolder, \"you\" bold",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Home - C - Stmt text weight raised slightly (regular to medium), the word \"you\" is now bold, and a period was added after \"choice\"."
-  ]
- },
- {
-  "date": "2026-12-02",
-  "title": "Why us card 3 rewritten",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Home - E - Card 3: subhead changed from \"Proof before promises\" to \"Servant Minded\"; text changed to \"We care more about you winning, than winning your business.\""
-  ]
- },
- {
-  "date": "2026-12-02",
-  "title": "Statement text replaced and fades in with the hero",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Home - C - Stmt now reads: \"Every industry has countless options. We help make you the easy choice\".",
-   "Removed the scroll-to-reveal word effect; the text now fades in quickly with the hero on page load, so nothing has to be scrolled past to be read."
-  ]
- },
- {
-  "date": "2026-12-02",
-  "title": "Home nav reorganized",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Home - A - Nav: all links now on the left in this order: Who We Are, Work, Services, Kind Words, Contact. Get your scorecard stays on the right.",
-   "Who We Are jumps to the Us block on Home; Kind Words opens the Receipts page. The nav announcement strip hides on narrower screens to make room.",
-   "The Menu button only appears on phone-sized screens (about 820px wide and under); everywhere wider, including the web preview, the links stay on the left and Get your scorecard on the right."
-  ]
- },
- {
-  "date": "2026-12-02",
-  "title": "Definition block made skinnier",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Definition now sits to the right of \"rock·hound\" instead of beneath it, so the block is shorter.",
-   "\"rock·hound\" scaled down; the pronunciation and \"noun\" are larger and darker (navy). Stacks on mobile."
-  ]
- },
- {
-  "date": "2026-12-02",
-  "title": "Rockhound dictionary definition added",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "New block between Us and Recent work: dictionary-style entry for rock·hound with pronunciation, noun, and the definition about cutting open ordinary rocks to reveal crystals and gems.",
-   "Blueprint order: A Nav, B Header, C Stmt, D Proof, E Us, F Definition, G Recent work, H Steps, I Footer."
-  ]
- },
- {
-  "date": "2026-12-02",
-  "title": "Process steps stay side by side on mobile",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "On mobile the three steps keep the left-to-right staircase instead of stacking vertically; the block scales down (smaller text and padding) to fit."
-  ]
- },
- {
-  "date": "2026-12-02",
-  "title": "Process steps recolored",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Step 1 (The scorecard) is now steel blue with white text; steps 2 and 3 are grey.",
-   "Navy bar on top of the steps and the navy dividers between them removed. A thin white gap now separates the steps."
-  ]
- },
- {
-  "date": "2026-12-02",
-  "title": "Steps block now Our Process",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Home - G - Steps: \"How it works\" label removed; heading changed from \"Three steps. Start with the score.\" to \"Our Process\" in the same large heading font.",
-   "Added intro paragraph under the heading about generosity and serving clients: succeed without us rather than pay for something you don't need.",
-   "\"Our Process\" heading set to a medium-bold weight (between regular and bold)."
-  ]
- },
- {
-  "date": "2026-12-02",
-  "title": "Services and Receipts archived from Home",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Home - G - Services and Home - H - Receipts removed from the Agency Home page and saved to archive/home-services-receipts.html so they can be restored.",
-   "Blueprint now reads: A Nav, B Header, C Stmt, D Proof, E Us, F Recent work, G Steps, H Footer.",
-   "The Services and Receipts inner pages and their nav links are unchanged."
-  ]
- },
- {
-  "date": "2026-12-02",
-  "title": "Us block rebuilt: prominent Who we are + Why us?",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Home - E - Us restructured into two big sections in the navy band.",
-   "Who we are: large heading, tagline and paragraph beneath, Get your scorecard button, photo to the side (stacks on mobile).",
-   "Why us?: large heading beneath, with three big points: One team, no handoffs / Owners, not order-takers / Proof before promises (placeholder copy)."
-  ]
- },
- {
-  "date": "2026-12-02",
-  "title": "Us and Recent work swapped",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Us now sits directly under Proof (Home - E), and Recent work moves below it (Home - F)."
-  ]
- },
- {
-  "date": "2026-12-02",
-  "title": "White background instead of cream",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Page background and nav fade are now white on Home and all inner pages; cream cards and tiles (bento, receipts, placeholders) switched to a light neutral gray so they still stand out."
-  ]
- },
- {
-  "date": "2026-12-02",
-  "title": "Proof and Recent work split into two blocks",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Home - D is now Proof (bento) and Home - E is Recent work; Us, Services, Receipts, Steps and Footer shift down one letter."
-  ]
- },
- {
-  "date": "2026-12-02",
-  "title": "Us block moved up under Proof/Work",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Our purpose block (Us) now sits directly under the Proof and Work block, above Services; Blueprint now shows Home - D - Proof, Home - E - Us, Home - F - Services."
-  ]
- },
- {
-  "date": "2026-12-02",
-  "title": "Sleeping dog on the footer logo (Home - I)",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Small sleeping-dog graphic (vector, steel blue) rests on the top edge of the R in the big footer logo; scales with the logo."
-  ]
- },
- {
-  "date": "2026-12-02",
-  "title": "Home statement button now opens the scorecard",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Home - C button changed from \"Meet us\" to \"Get your scorecard\" and opens the scorecard form."
-  ]
- },
- {
-  "date": "2026-12-02",
-  "title": "Bento tiles change color on hover",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Tiles turn steel blue, navy or green on hover (white text on blue and navy, navy text on green); the logo tile goes steel blue to navy."
-  ]
- },
- {
-  "date": "2026-12-02",
-  "title": "Bento proof block above Recent work",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "New Proof section on Home between the statement and Recent work: 6 bento tiles (2 stats, 3 testimonials, 1 logo tile) with placeholder copy.",
-   "Recent work and everything below moves down one block; Blueprint letters shift automatically."
-  ]
- },
- {
-  "date": "2026-12-02",
-  "title": "Home link on inner pages",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Dog-house icon (navy, vector) at the left of the nav on Work, Services, Receipts, Us and Video; links back to Home.",
-   "Nav is no longer sticky; it scrolls away with the page on Home and all inner pages."
-  ]
- },
- {
-  "date": "2026-12-02",
-  "title": "SEO headline under the hero video",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "H1 is now BRANDING, WEBSITES, PHOTO, VIDEO, STRATEGY, spaced edge to edge to match the logo width, no dots.",
-   "Words slide up on load (all words stay in the page text so Google still reads them).",
-   "H1 sits directly under the hero video; hero and statement spacing tightened; Home page title updated."
-  ]
- },
- {
-  "date": "2026-12-02",
-  "title": "Rockhound look: palette, logo, font, buttons",
-  "tab": "Agency",
-  "version": "see latest",
-  "notes": [
-   "Steel blue and navy lead, green is accent only.",
-   "New sharper vector logo (nav, header, footer).",
-   "Instrument Sans everywhere.",
-   "All buttons steel blue, turning navy on hover.",
-   "Agency moved to tab 1 and the other tabs renumbered."
-  ]
- },
- {
-  "date": "2026-11-30",
-  "title": "B.O.B branding in top bar",
-  "tab": "Site tooling",
-  "version": "see latest",
-  "notes": [
-   "Tool renamed B.O.B the Builder; Rockhound logo and the B.O.B mascot added above the title.",
-   "All controls (Design, view, Web/Mobile) moved to the right to give the mascot room."
-  ]
- },
- {
-  "date": "2026-11-30",
-  "title": "Design picker is now a dropdown",
-  "tab": "Site tooling",
-  "version": "see latest",
-  "notes": [
-   "The row of design buttons is replaced by a DESIGN dropdown in the top bar."
-  ]
- },
- {
-  "date": "2026-11-30",
-  "title": "Tool renamed BOB the Builder; Blueprint margin black",
-  "tab": "Site tooling",
-  "version": "see latest",
-  "notes": [
-   "The builder/viewer is now BOB the Builder (BOB = Business Owner Builds).",
-   "Blueprint margin changed from grey to black to match the tool bar."
-  ]
- },
- {
-  "date": "2026-11-30",
-  "title": "Blueprint margin around the site",
-  "tab": "Site tooling",
-  "version": "1796017514-a42c+",
-  "notes": [
-   "Blueprint view frames the site and panel with a margin; the Hide/Show panel button now sits in the margin above the site, off the page."
-  ]
- },
- {
-  "date": "2026-11-30",
-  "title": "Blueprint panel can be hidden",
-  "tab": "Site tooling",
-  "version": "(see latest)",
-  "notes": [
-   "Hide panel / Show panel button in Blueprint view; clicking any block still copies its label and shows it in a toast."
-  ]
- },
- {
-  "date": "2026-11-30",
-  "title": "Blueprint view + changelog added",
-  "tab": "Site tooling",
-  "version": "1796017210-a8ca",
-  "notes": [
-   "Blueprint view labels every block as Page - Letter - Block (e.g. Home - D - CTA button); click copies the label.",
-   "Changelog is now separate per design."
-  ]
- },
- {
-  "date": "2026-11-28",
-  "title": "Scorecard popup themed",
-  "tab": "5 Agency",
-  "version": "1795920542-8830",
-  "notes": [
-   "White rounded editorial popup, serif heading, black pill button."
-  ]
- },
- {
-  "date": "2026-11-28",
-  "title": "Homepage headline updated",
-  "tab": "5 Agency",
-  "version": "1795920295-f6f2",
-  "notes": [
-   "Statement block uses: We care more about you winning, than winning your business."
-  ]
- },
- {
-  "date": "2026-11-27",
-  "title": "Subpages added",
-  "tab": "5 Agency",
-  "version": "1795912479-ca8d",
-  "notes": [
-   "Work / Services / Receipts / Us / Video pages."
-  ]
- }
+  {
+    "date": "2026-12-12",
+    "title": "Home: See our services link on the statement card (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - E - Card 2 has a See our services link at the bottom, going to the Services page. The statement text is a little smaller to make room."
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Home: statement card white with a soft border (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - E - Card 2 is white with a soft border and slightly bolder text. It still turns navy on hover."
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Home: ReBuilders logo moved down a little (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "The photo on the 50 New Contracts card sits slightly lower so the text stays clear of the logo."
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Home: ReBuilders photo on the 50 New Contracts card (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "A ReBuilders truck door photo sits behind the card with the same dark tint as the #1 in America card, and darkens on hover (card-rebuilders.jpg)."
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Home: logo card back to bottom middle, cards 3 and 6 swapped (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "The logo card is bottom middle again. 50 New Contracts is top right and the Michael Triana quote is bottom right."
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Home: swap cards 3 and 5 (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "The logo card is now top right and the Michael Triana quote is bottom middle. The statement text is a little smaller so the cards line up in even rows."
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Home: logo card border stays solid (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - E - Card 5: the border now sits above the fade, so it shows all the way around."
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Home: logo card link style (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - E - Card 5: the white button is replaced by a navy text link on a soft white fade."
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Home: lighter drifting logo card and new card colors (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - E - Card 5 now shows eight logos drifting on white, built with CSS and one small image. It holds still for visitors who reduce motion.",
+      "Card 3 is navy. Cards 4 and 6 are steel blue."
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Logo design work: services button (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Adds an Explore logo design services button under the logos, linking to the Services page."
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Logo design work: smaller icons in even rows (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Icons are smaller and fill even rows: 16 across on desktop, 12 on tablet, 8 on phone. Two marks (IndiOil and the red looped mark) are taken off, making 144."
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Logo design work: logos added as small icons in rainbow order (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "146 logos shown as small icons ordered red, orange, yellow, green, blue, violet, pink, multicolor, gray, then black. The grid fits any number. The See more work button is removed. New folder: logos/."
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Home: logo card button and new Logo design work page (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - E - Card 5: the Logo Design caption is replaced by a Logo design work link in the same style as the other cards.",
+      "New logo-design.html with a headline, a nine-tile grid waiting for logos and a See more work button. Added to the sitemap."
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Home: service line under the reel now scrolls (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - C headline now reads Branding, Websites, Photo, Video, Logo Design, Strategy, Positioning, Identity and scrolls continuously from right to left. It pauses on hover, and holds still for visitors who turn motion off. The words are real text in the H1, once each, for search and AI."
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Home: third-column cards are equal height and swapped (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "The Michael Triana review is now on top and 50 New Contracts below, at equal heights. Card colors stay where they were."
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Home: Rob Fyfe photo and new wording on the #1 in America card (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "The first Home card uses a still of Rob Fyfe with a dark tint in place of solid blue. New file: card-rob.jpg.",
+      "\"in America\" sits under #1, clear of his face.",
+      "The text now reads: Our video campaign that gained national recognition and helped a local running company win Best Running Store in America.",
+      "The card darkens slightly on hover.",
+      "The link now reads See case study."
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Home: card spacing consistent at every window width (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "The Home cards now scale as one layout from phone to wide desktop, so the middle card's text no longer spills out on wide windows."
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "New Palmetto Running Company case study page (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "New palmetto-running-co.html: hero, Situation, Solution, Transformation, and nine embedded videos.",
+      "Home card 1 See work now opens the case study. Added to the sitemap."
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Work: Palmetto Running Co listed first in video credits (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Video captions that pair Palmetto Running Co with another brand now name Palmetto Running Co first, for example Palmetto Running Co x On."
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Work: filters centered, Recent work label removed (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "The grey Recent work label above the tiles is gone and the filter buttons are centered."
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Work: web placeholder now says Coming Soon (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "The Web tile under Recent work is navy blue with a white still of the Rockhound dog digging and reads Coming Soon, titled Website projects. It is no longer clickable. New file: dig-white.png."
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Work: GSP Insurance team portraits gallery replaces the photo placeholder (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "The Team Portraits tile under Recent work now shows a GSP Insurance portrait as its cover.",
+      "Clicking it opens a slideshow of 47 highlight photos with arrows, swipe and a thumbnail strip. New files: gsp-cover.jpg and the gsp/ folder."
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Work: Bluffton Store Launch video replaces the brand film placeholder (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "The Brand Film tile under Recent work now shows the Bluffton Store Launch thumbnail (Nom Nom Poké Shop) with a play button, and plays the video in the pop-up player."
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Founders photo: Rockhound logos on both shirts (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "The ThirtyFive Productions logo on Joe's shirt is now the Rockhound logo (pointer dog above the wordmark). The AJ mark on Aaron's shirt is now the pointer dog. Only the two logo areas of the photo changed."
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Home: rotating word and bold headline in D, card wording in E, inverted colors in F (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "The word \"unforgettable\" in the Home D headline now cycles through unforgettable, trustworthy, relatable, beautiful and remarkable every 2.4 seconds (steel blue). The line width animates smoothly and the headline stays on two lines. Respects reduced-motion; the page source still reads \"unforgettable\" for search.",
+      "Home D headline is now bold (700), matching the Home G section title.",
+      "Home E Card 2 text now opens \"To create the best possible experience, we take a multi-disciplinary approach...\".",
+      "Home F (A note from the founders): colors inverted. The panel is now steel blue with a navy \"Read more about us\" button (white on hover).",
+      "Home D: the rotating word's box now has a little extra room on the right so the last letter is never clipped (the bold weight made it tight)."
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Home: new headline in D, endless-options line moved into the dig section (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home D headline is now \"We're a creative agency that turns overlooked businesses into unforgettable brands.\" It always sits on two lines at every screen width.",
+      "\"Customers have endless options. We help make you the easy choice.\" is now the Home G section title, also two lines.",
+      "Home G Text 1 is now \"Your customers aren't great at digging, and they shouldn't have to be.\" The old \"Our process is built on digging into your business...\" line was removed.",
+      "The Home D headline is now an H2 heading instead of a paragraph, with the same look."
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Home: Mission, Vision and Values box now carries the how-we-work statement (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Replaced the Mission, Vision and Values card in the bento with just this statement, no heading: \"To create brands that stand out, we take a multi-disciplinary approach, bringing strategy, creative, and technology together and staying in close partnership with our clients.\"",
+      "The Who We Are page keeps its Mission, Vision and Values slider."
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Portfolio: Video filter now shows the video portfolio from Punk Loud (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Selecting Video on the Work page swaps the placeholder cards for the full video portfolio: 21 videos, industry filter pills, horizontal and vertical cards, and a Vimeo lightbox player.",
+      "Restyled to the Agency look (Instrument Sans, steel blue and navy, rounded cards). The Punk Loud hero heading was shortened and its call-to-action band was left out because the Agency footer already has one."
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Home founders photo: heads no longer cropped, image sharpened (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Photo now shows in a taller 4:5 frame anchored to the top so both heads and shoulders stay in view.",
+      "Replaced duo.jpg with the full-resolution original, resized for the web and lightly sharpened."
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Action buttons are one standard size across the site (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Score my brand, Read more about us, Dig deeper, Learn more about our process, Submit and the Process page buttons now match the footer button: about 50px tall with the same text size and padding.",
+      "The menu bar pills keep their compact size."
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Buttons are sentence case everywhere instead of ALL CAPS (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "The pill buttons across the site, including Dig deeper, Learn more about our process and Read more about us, now use sentence case to match the rest of the copy."
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Mobile Home dig: Partnership crystals another 30% smaller (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "On phones the crystals shrink by 30% more so they no longer crowd the card text. Same spot under the hound."
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Home dig section: new headline and subhead, headline always two lines (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Headline: Your customers aren't great at digging, and they shouldn't have to be.",
+      "Subhead: Our process is built on digging into your business, revealing and polishing the value that has always been there.",
+      "The headline is split into two lines and its size scales with the screen width so it never wraps to a third line. On phones this makes it smaller."
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Mobile Home dig: Partnership crystals half the size, right under where the hound digs (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "On phones the crystals are about half their old size and sit at the top right of the Partnership card, directly under the hound's digging spot, instead of at the very bottom.",
+      "Desktop and tablet are unchanged."
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Home: Who we are and Why us replaced with a short Note from the founders (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "The Home section now reads A note from the founders: the Joe and Aaron photo with a quote beside it and a Read more about us button to the About page.",
+      "The Why us three-column row is removed from Home.",
+      "Founders note text: We're thrilled you're here, with the mission to transform overlooked businesses into unforgettable brands."
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "New game: Who Wants a Million Dollar Brand?; footer label now Dig for Gems (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Added a second game under Play in the footer on every page: Who Wants a Million Dollar Brand?, a seven-question trivia game with lifelines and a research pop-up after each answer.",
+      "The footer link for the first game now reads Dig for Gems, and the Dig for Gems page heading matches."
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Contact page: business stages on one line (Established Business, Just Started, Pre-Launch Startup); \"No\" to referred opens a How did you hear about us box; details card removed (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "The three business-stage buttons sit side by side, and the form column is exactly as wide as that row.",
+      "Choosing No on Were you referred by anyone? reveals a How did you hear about us? field. Choosing Yes still asks who referred you.",
+      "The details card (Contact and Follow along) is removed, so the form is centered on its own."
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Menu Contact link now opens the new Contact page (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "The Contact link in the menu bar (header.js, so every page) and the Home page menu now go to contact.html instead of the Home page footer.",
+      "Home dig section: the dig panel moves up on wide screens and the hound sits a little further right so he no longer crowds the paragraph."
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Home dig section: label line removed, new subhead (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "The small Our process label above the dig headline is removed.",
+      "The subhead now reads: Send in the hound. We dig into your business to find what most customers want to see but can't if it's buried."
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "title": "New Contact page (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "New contact.html, laid out like Red Antler's contact page in our own colors and type: a big centered headline, a short step-by-step form on the left, and a details card on the right.",
+      "The form asks if you were referred (Yes reveals a Who referred you? name), business stage, what you are looking for, and your first and last name, email, company and location. Submit shows a thank-you message. Like the scorecard, nothing is sent yet until a form endpoint is added.",
+      "The card shows the Lowcountry service area, hello@rockhoundcreative.com and LinkedIn. The menu Contact links still point to the Home page contact section."
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Our Process moved to the Process page; Home gets a dig-down teaser where the Rockhound hound digs, then barks (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "The Our Process section (intro and three staircase cards) now sits at the bottom of the Process page.",
+      "Home gets an interactive dig-down teaser: click the hound or Dig deeper to go from Scorecard to Strategy Session to Partnership. The final button, Learn more about our process, opens the Process page. Dig again resets it.",
+      "The hound digs for a couple of seconds on the first two steps. On Partnership the full clip plays: he digs, then barks at what he found while the crystal rises. It is a short compressed video (dog-dig.mp4) that blends into the page, with a still first frame (dog-dig-poster.webp).",
+      "The pickaxe version of the dig was removed."
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "title": "About: new FAQs, collapsed (published)",
+    "tab": "Agency",
+    "version": "",
+    "notes": [
+      "Replaced the 4 FAQs with 13 new ones. Each opens on click."
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Scoring categories are now Heart, Proof and Look (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Process page sections, step 01 text and the Home \"What are we scoring?\" popup updated from the Rockhound Scorecard graphic."
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "title": "New Process page (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "New process.html from Joe's mockup: how we score (Clarity, Credibility, Consistency) and the three steps. Linked in the footer, not the header.",
+      "Clarity and Consistency descriptions are drafts for approval."
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Bio pages for Joe, Aaron and Jaclyn (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Read bio on About opens a page for each person: bio, photo and quotes. Not in the header or footer.",
+      "Jaclyn's bio copy and heading are drafts for approval."
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Footer LinkedIn link added (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Footer LinkedIn now opens linkedin.com/company/rockhound-creative on every page."
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "title": "LinkedIn links on About team (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Joe's LinkedIn icon now opens his profile; Aaron's link updated."
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Mission, Vision, Values now rotate on their own (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Advances every 7 seconds; arrows removed, circle buttons kept. Clicking a circle restarts the 7 seconds."
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Mission wording updated on About (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Mission now reads: Transforming overlooked businesses into unforgettable brands."
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Testimonials removed from the top menu (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Testimonials no longer shows in the header menu on any page; the footer link stays."
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Jaclyn's reviews added to About (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "About: the two placeholder quotes are replaced by Courtney Young (first sentence) and Tyler Grizzle (shortened wording from Joe)."
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "title": "About: Joe and Aaron titles updated (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Joe now reads Co-founder, Creative Director and Aaron reads Co-founder, Director of Brand Strategy."
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Our Story: photo aligned with the headline, caption added (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "The photo now starts level with the headline, with the caption \"Believe it or not, this is a drone selfie.\" underneath."
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "title": "New Our Story page (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "New page our-story.html from Joe's mockup: the story, a photo of Joe and Aaron, a Select work grid of six tiles and an All projects button.",
+      "The Our story button on About now opens it. It is linked in the footer under See more, not in the top menu.",
+      "The six tiles open Portfolio until each project has its own video or page."
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "title": "About page: headline held to two lines (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "The headline stays on two lines at every screen width and scales to fit, aligned with the sections below. It was breaking into four lines in Safari."
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "title": "About page: old story and Meet the Team removed (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "The Story Behind Rockhound Creative and the old Meet the Team section are removed and saved to archive/us-story-team.html. Why Brands Choose and the FAQ stay.",
+      "The Our story button now jumps to Why Brands Choose."
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "title": "About page: intro paragraph under the headline removed (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "The paragraph starting \"Rockhound Creative unites AJ Brand and ThirtyFive Productions\" is removed and saved to archive/us-intro-text.html so it can be restored."
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "title": "About page: mission slider, team cards and client quotes added (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Added below the intro paragraph on About, matching Joe's mockup: a Rockhound paragraph with the sniffing dog, Our story and See FAQ links; a navy Mission, Vision and Values slider; Get to know us with three photo cards; and Kind words from cool clients with six quotes.",
+      "The older story, Meet the Team, Why Brands Choose and FAQ sections are still below. Jaclyn's bio and Joe and Jaclyn's LinkedIn links are still needed."
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Header wordmark animation made quick and crisp (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "The big wordmark no longer follows the scroll distance. Any scroll, even a tiny one, plays one quick move (about a quarter second) into the small logo, and returning to the top plays it back. The vertical stretch is removed. Phones are unchanged."
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Home Definition block archived (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "The rock·hound dictionary Definition block is removed from the Agency Home page and saved to archive/home-definition.html so it can be restored."
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Sticky menu bar taller, small wordmark bigger (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "The sticky menu bar is a little taller on web, and the small Rockhound wordmark in it went from 15px to 20px tall. The big wordmark shrinks into the new size. Phones are unchanged."
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Header announcement line removed (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Removed \"New: The Rockhound scorecard is live — get yours\" from the sticky menu bar on every page. The Get your scorecard button stays."
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Universal header: big wordmark fades into a sticky menu bar (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Every page, including Home, now opens with the big Rockhound wordmark (the old Home - B - Image) at the very top. It is part of the shared header, so it is no longer inside Home - B - Header.",
+      "As soon as you start to scroll, the menu bar appears right away (no fade) and the big wordmark shrinks and glides up into the small logo at the top left, stretching slightly on the way like a genie effect. The bar stays stuck to the top with the small logo, the scorecard note, and About, Portfolio, Services, Testimonials and Contact pushed to the right, next to Get your scorecard. The move finishes within about 110px of scrolling.",
+      "At the very top of the page only the wordmark shows. On phones the Menu button stays visible at the top the whole time and the wordmark fades out instead of travelling.",
+      "The text Home link is gone; the small logo in the sticky bar and the big wordmark both go home. The doghouse icon is no longer used in the header. The scorecard note hides on screens narrower than 1180px so the links have room. Header.js now runs the header on every page; header-home.js is no longer used.",
+      "Both the big wordmark and the small logo in the sticky bar are navy blue (new file logo-navy.svg)."
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Green removed everywhere; footer bottom line added (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Every green on the site is gone. The review tile in Home - D (bottom right) is now light blue, the stat tile hover is steel blue, and the Strategy blog tile is light blue. Any button, accent word or icon that was green is now steel blue.",
+      "Dig for Gems: the game's green labels, buttons and highlights are now steel blue and navy, and the light green panels are light blue.",
+      "Footer, on every page: \"© 2026 Rockhound Creative\" sits at the very bottom left and hello@rockhoundcreative.com (a mailto link) at the very bottom right. On phones they wrap onto two lines."
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Home - D cards 1 and 3 restyled; Home - C text updated (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Card 3 now shows a large \"50\" with \"New Contracts\" stacked beside it, the two lines matching the height of the 50, and the line \"Within 6 months of this contractor's rebrand and web re-design.\"",
+      "Card 1 uses the same layout: a large \"#1\" with \"in America\" stacked beside it, the same size as the 50 on card 3.",
+      "The See work link became Visit site and goes to rebuildersrestoration.com, opening in a new tab.",
+      "The number and stacked words scale down together on phones so they stay inside the small tile.",
+      "Home - C now reads \"Customers have endless options. We help make you the easy choice.\""
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Home proof tile 2 now shows Mission, Vision and Values (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - D - Card 2: the placeholder quote is replaced by Mission (Transforming overlooked businesses into unforgettable brands.), Vision (A world where every business shines without shouting.) and Values (Live generously, think differently, be remarkable, have some fun.).",
+      "The three titles are in sentence case, bold, and the same size as the large text in Home - E (Text 1), in steel blue. The See work link is removed from this tile."
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Footer button moved beside the title (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - H: on web, the Get your scorecard button now sits right next to the question mark in the footer title instead of under it, with its bottom edge flush with the bottom of the question mark. The footer is about 180px shorter than before the reorganization. Phone layout unchanged."
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Footer reorganized on every page (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Footer now has three columns: Follow along (Instagram, LinkedIn), See more (About, Portfolio, Services, Testimonials, Blog) and Play (Dig for gems). The Work and Us columns and the @rockhoundcreative line are gone.",
+      "On web, the link columns now sit to the right of the footer title and the Get your scorecard button sits under the title, so the footer is about 110px shorter. Phone layout is unchanged.",
+      "Dig for Gems now uses the same footer links as every other page.",
+      "Instagram and LinkedIn links are placeholders until the real addresses are added."
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Blog added (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "New Blog page (blog.html): featured post, category filters, card grid in the same 880px column and palette as the other pages",
+      "Each post is its own page (blog-your-post-title.html) with title, share image, description and Google article markup, plus a scorecard call-to-action and two 'Keep reading' cards",
+      "Four sample posts included as placeholders (Branding, Web, Strategy, Video); replace or delete them",
+      "Posts are plain text files in blog-src/posts. Run node blog-src/build.js to regenerate the pages, posts.json, sitemap.xml and rss.xml",
+      "Blog link added to the footer (not in the top menu)"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Scorecard buttons in sentence case (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Every scorecard button, on all pages, now uses sentence case like the one in the top menu."
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Proof tiles keep the web layout on phones (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - D - Proof: on phones, the six tiles keep the same three-column arrangement as web, scaled down."
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Process cards swipe sideways on phones (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - G: on phones, the cards keep the staircase look and swipe sideways, one step at a time, with larger text.",
+      "The button under them fits on one line on phones. Web layout unchanged."
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Our Process narrowed; centered scorecard button (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - G: on web, the Our Process section is narrower and centered.",
+      "The button under the cards is centered and now reads \"Start with your complimentary scorecard\". It still opens the scorecard form."
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Home: definition, Proof and Our Process updates; bold footer title (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - D - Proof: the word \"Proof\" removed; the grey line stays.",
+      "Home - F - Definition: content centered, still three lines, with a thin grey divider underneath.",
+      "Home - G: Our Process title uses the Headline style; intro text corrected (\"above all else\", \"rather see you succeed\").",
+      "Home - G: on web, the title and paragraph sit above cards 1 and 2.",
+      "Home - G: cards renamed Scorecard, Strategy Session, Partnership; the small labels on cards 2 and 3 removed.",
+      "Home - G - Card 3: navy blue with new partnership text.",
+      "Footer title is bold on every page that uses the shared footer."
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Portfolio, Services and Testimonials narrowed to match About (published, 0b1003a)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Portfolio, Services and Testimonials now sit in the same centered column as About on web.",
+      "Testimonials: the large 100% and stars are slightly smaller so they fit the column.",
+      "Phone layout is unchanged."
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Dig for Gems side margins match Home (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Dig for Gems page and its footer now use the same side margins as Home.",
+      "About was widened to match, then put back to its centered column because it is easier to read."
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Definition block made shorter",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - F - Definition: smaller word, pronunciation and definition, much less space above and below.",
+      "The definition holds to three lines."
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Recent work archived from Home",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - G - Recent work removed from the Agency Home page and saved to archive/home-recent-work.html so it can be restored.",
+      "Home now reads: A Nav, B Header, C Stmt, D Proof, E Us, F Definition, G Steps, H Footer."
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "title": "About page rebuilt: new story and Meet the Team",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Headline now reads \"Rockhound: A Creative Agency / Built on a Decade of Trust\".",
+      "Saved two type styles: Headline and Subheading. Subheading is used on \"The Story Behind Rockhound Creative\" and \"Meet the Team\".",
+      "New story copy. The photo of Joe and Aaron and the closing \"Ready to align\" block with its Start a Project button were removed.",
+      "The Cofounders replaced by Meet the Team: Joe, Aaron and Jaclyn with placeholder photos. Joe and Aaron have Read bio panels, one open at a time.",
+      "Two FAQ answers rewritten. Aaron's Brand renamed AJ Brand, with company links."
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "title": "About page top tightened (published)",
+    "tab": "Agency",
+    "version": "commit 19f8081",
+    "notes": [
+      "Removed the \"Who we are\" label and top spacer, shortened the headline to \"A Creative Agency Built on a Decade of Trust\" and made the photo much smaller."
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Shared header and footer on the site (published)",
+    "tab": "Agency",
+    "version": "commit 362c248",
+    "notes": [
+      "Navigation is now About, Portfolio, Services, Testimonials, Contact in black sentence-case text, with Get your scorecard in steel blue. Inner pages also have a Home link.",
+      "One shared footer on the main pages; its social handle reads @rockhoundcreative.",
+      "Doghouse icon file changed from navy to black."
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Home proof tiles and loader updated (published)",
+    "tab": "Agency",
+    "version": "commit 362c248",
+    "notes": [
+      "First stat now reads \"#1 in America\" with the running company video campaign.",
+      "Two placeholder quotes replaced with five-star reviews for Joe and Aaron.",
+      "Logo tile replaced with an animated Logo Design card.",
+      "Scrolling strip (Story, Credibility, Unique claims, Visual presence) removed.",
+      "Loading animation file replaced."
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Services and Testimonials pages redesigned (published)",
+    "tab": "Agency",
+    "version": "commit 362c248",
+    "notes": [
+      "Services: new headline and intro, and an expandable list of ten services (Branding, Web Design, Photo, Video, Motion Graphics, 3D Animation, Advertising, Brand Strategy, Naming, Packaging).",
+      "Testimonials: new headline, staggered review columns and Read more on each review."
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "title": "Dog loading animation and Dig for Gems page (published)",
+    "tab": "Agency",
+    "version": "commit fe7d706",
+    "notes": [
+      "The pulsing wordmark on the loading screen replaced with the animated dog.",
+      "New Dig for Gems page with the Can You Dig It game.",
+      "Added a Play link to Dig for gems in the footer."
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "title": "Who We Are page copy replaced",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Who We Are page: the \"Make your business look as good as it is\" block removed. Page copy replaced with the new Who We Are copy: hero, Our Story, The Cofounders, Why Brands Choose Rockhound Creative, FAQ and a Start a Project button.",
+      "Page title and description updated to match the new copy."
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "title": "Inner pages use the home header",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Work, Services, Kind Words (Receipts), Who We Are and Video pages now use the same header as the home page: Who We Are, Work, Services, Kind Words, Contact on the left and Get your scorecard on the right.",
+      "Each inner page shows the doghouse icon as its home link; the home page does not.",
+      "The Menu button on phones and the scorecard button work the same as on the home page."
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "title": "Who We Are nav link opens its page",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - A - Nav: \"Who We Are\" now opens the Who We Are page (us.html) instead of jumping to the section on the Home page."
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Favicon added",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "All Agency pages now show the white dog on steel blue as the browser tab icon (and the home-screen icon on phones)."
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "What are we scoring? explainer popup",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - C - \"What are we scoring?\" is underlined and opens a pop-up in the same style as the scorecard form, with the diamond-cut explainer and the four foundations: Clarity, Story, Credibility, Presentation. It closes with the ×, the Escape key or a click outside.",
+      "Under the statement, the button reads \"Score my brand\" (previously \"Get your scorecard\") and sits on the left, with \"What are we scoring?\" to its right. The button still opens the scorecard form.",
+      "The button and text sit on one row and wrap onto two rows on narrow screens."
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Statement text a touch bolder, \"you\" bold",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - C - Stmt text weight raised slightly (regular to medium), the word \"you\" is now bold, and a period was added after \"choice\"."
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Why us card 3 rewritten",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - E - Card 3: subhead changed from \"Proof before promises\" to \"Servant Minded\"; text changed to \"We care more about you winning, than winning your business.\""
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Statement text replaced and fades in with the hero",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - C - Stmt now reads: \"Every industry has countless options. We help make you the easy choice\".",
+      "Removed the scroll-to-reveal word effect; the text now fades in quickly with the hero on page load, so nothing has to be scrolled past to be read."
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Home nav reorganized",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - A - Nav: all links now on the left in this order: Who We Are, Work, Services, Kind Words, Contact. Get your scorecard stays on the right.",
+      "Who We Are jumps to the Us block on Home; Kind Words opens the Receipts page. The nav announcement strip hides on narrower screens to make room.",
+      "The Menu button only appears on phone-sized screens (about 820px wide and under); everywhere wider, including the web preview, the links stay on the left and Get your scorecard on the right."
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Definition block made skinnier",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Definition now sits to the right of \"rock·hound\" instead of beneath it, so the block is shorter.",
+      "\"rock·hound\" scaled down; the pronunciation and \"noun\" are larger and darker (navy). Stacks on mobile."
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Rockhound dictionary definition added",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "New block between Us and Recent work: dictionary-style entry for rock·hound with pronunciation, noun, and the definition about cutting open ordinary rocks to reveal crystals and gems.",
+      "Blueprint order: A Nav, B Header, C Stmt, D Proof, E Us, F Definition, G Recent work, H Steps, I Footer."
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Process steps stay side by side on mobile",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "On mobile the three steps keep the left-to-right staircase instead of stacking vertically; the block scales down (smaller text and padding) to fit."
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Process steps recolored",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Step 1 (The scorecard) is now steel blue with white text; steps 2 and 3 are grey.",
+      "Navy bar on top of the steps and the navy dividers between them removed. A thin white gap now separates the steps."
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Steps block now Our Process",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - G - Steps: \"How it works\" label removed; heading changed from \"Three steps. Start with the score.\" to \"Our Process\" in the same large heading font.",
+      "Added intro paragraph under the heading about generosity and serving clients: succeed without us rather than pay for something you don't need.",
+      "\"Our Process\" heading set to a medium-bold weight (between regular and bold)."
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Services and Receipts archived from Home",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - G - Services and Home - H - Receipts removed from the Agency Home page and saved to archive/home-services-receipts.html so they can be restored.",
+      "Blueprint now reads: A Nav, B Header, C Stmt, D Proof, E Us, F Recent work, G Steps, H Footer.",
+      "The Services and Receipts inner pages and their nav links are unchanged."
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Us block rebuilt: prominent Who we are + Why us?",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - E - Us restructured into two big sections in the navy band.",
+      "Who we are: large heading, tagline and paragraph beneath, Get your scorecard button, photo to the side (stacks on mobile).",
+      "Why us?: large heading beneath, with three big points: One team, no handoffs / Owners, not order-takers / Proof before promises (placeholder copy)."
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Us and Recent work swapped",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Us now sits directly under Proof (Home - E), and Recent work moves below it (Home - F)."
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "White background instead of cream",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Page background and nav fade are now white on Home and all inner pages; cream cards and tiles (bento, receipts, placeholders) switched to a light neutral gray so they still stand out."
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Proof and Recent work split into two blocks",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - D is now Proof (bento) and Home - E is Recent work; Us, Services, Receipts, Steps and Footer shift down one letter."
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Us block moved up under Proof/Work",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Our purpose block (Us) now sits directly under the Proof and Work block, above Services; Blueprint now shows Home - D - Proof, Home - E - Us, Home - F - Services."
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Sleeping dog on the footer logo (Home - I)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Small sleeping-dog graphic (vector, steel blue) rests on the top edge of the R in the big footer logo; scales with the logo."
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Home statement button now opens the scorecard",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - C button changed from \"Meet us\" to \"Get your scorecard\" and opens the scorecard form."
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Bento tiles change color on hover",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Tiles turn steel blue, navy or green on hover (white text on blue and navy, navy text on green); the logo tile goes steel blue to navy."
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Bento proof block above Recent work",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "New Proof section on Home between the statement and Recent work: 6 bento tiles (2 stats, 3 testimonials, 1 logo tile) with placeholder copy.",
+      "Recent work and everything below moves down one block; Blueprint letters shift automatically."
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Home link on inner pages",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Dog-house icon (navy, vector) at the left of the nav on Work, Services, Receipts, Us and Video; links back to Home.",
+      "Nav is no longer sticky; it scrolls away with the page on Home and all inner pages."
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "SEO headline under the hero video",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "H1 is now BRANDING, WEBSITES, PHOTO, VIDEO, STRATEGY, spaced edge to edge to match the logo width, no dots.",
+      "Words slide up on load (all words stay in the page text so Google still reads them).",
+      "H1 sits directly under the hero video; hero and statement spacing tightened; Home page title updated."
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Rockhound look: palette, logo, font, buttons",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Steel blue and navy lead, green is accent only.",
+      "New sharper vector logo (nav, header, footer).",
+      "Instrument Sans everywhere.",
+      "All buttons steel blue, turning navy on hover.",
+      "Agency moved to tab 1 and the other tabs renumbered."
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "title": "B.O.B branding in top bar",
+    "tab": "Site tooling",
+    "version": "see latest",
+    "notes": [
+      "Tool renamed B.O.B the Builder; Rockhound logo and the B.O.B mascot added above the title.",
+      "All controls (Design, view, Web/Mobile) moved to the right to give the mascot room."
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Design picker is now a dropdown",
+    "tab": "Site tooling",
+    "version": "see latest",
+    "notes": [
+      "The row of design buttons is replaced by a DESIGN dropdown in the top bar."
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Tool renamed BOB the Builder; Blueprint margin black",
+    "tab": "Site tooling",
+    "version": "see latest",
+    "notes": [
+      "The builder/viewer is now BOB the Builder (BOB = Business Owner Builds).",
+      "Blueprint margin changed from grey to black to match the tool bar."
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Blueprint margin around the site",
+    "tab": "Site tooling",
+    "version": "1796017514-a42c+",
+    "notes": [
+      "Blueprint view frames the site and panel with a margin; the Hide/Show panel button now sits in the margin above the site, off the page."
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Blueprint panel can be hidden",
+    "tab": "Site tooling",
+    "version": "(see latest)",
+    "notes": [
+      "Hide panel / Show panel button in Blueprint view; clicking any block still copies its label and shows it in a toast."
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Blueprint view + changelog added",
+    "tab": "Site tooling",
+    "version": "1796017210-a8ca",
+    "notes": [
+      "Blueprint view labels every block as Page - Letter - Block (e.g. Home - D - CTA button); click copies the label.",
+      "Changelog is now separate per design."
+    ]
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Scorecard popup themed",
+    "tab": "5 Agency",
+    "version": "1795920542-8830",
+    "notes": [
+      "White rounded editorial popup, serif heading, black pill button."
+    ]
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Homepage headline updated",
+    "tab": "5 Agency",
+    "version": "1795920295-f6f2",
+    "notes": [
+      "Statement block uses: We care more about you winning, than winning your business."
+    ]
+  },
+  {
+    "date": "2026-11-27",
+    "title": "Subpages added",
+    "tab": "5 Agency",
+    "version": "1795912479-ca8d",
+    "notes": [
+      "Work / Services / Receipts / Us / Video pages."
+    ]
+  }
 ]
