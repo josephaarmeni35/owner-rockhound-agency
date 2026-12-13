@@ -1,6 +1,71 @@
 [
  {
   "date": "2026-12-12",
+  "title": "Home: rotating word and bold headline in D, card wording in E, inverted colors in F (published)",
+  "tab": "Agency",
+  "version": "see latest",
+  "notes": [
+   "The word \"unforgettable\" in the Home D headline now cycles through unforgettable, trustworthy, relatable, beautiful and remarkable every 2.4 seconds (steel blue). The line width animates smoothly and the headline stays on two lines. Respects reduced-motion; the page source still reads \"unforgettable\" for search.",
+   "Home D headline is now bold (700), matching the Home G section title.",
+   "Home E Card 2 text now opens \"To create the best possible experience, we take a multi-disciplinary approach...\".",
+   "Home F (A note from the founders): colors inverted. The panel is now steel blue with a navy \"Read more about us\" button (white on hover).",
+   "Home D: the rotating word's box now has a little extra room on the right so the last letter is never clipped (the bold weight made it tight)."
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "title": "Home: new headline in D, endless-options line moved into the dig section (published)",
+  "tab": "Agency",
+  "version": "see latest",
+  "notes": [
+   "Home D headline is now \"We're a creative agency that turns overlooked businesses into unforgettable brands.\" It always sits on two lines at every screen width.",
+   "\"Customers have endless options. We help make you the easy choice.\" is now the Home G section title, also two lines.",
+   "Home G Text 1 is now \"Your customers aren't great at digging, and they shouldn't have to be.\" The old \"Our process is built on digging into your business...\" line was removed.",
+   "The Home D headline is now an H2 heading instead of a paragraph, with the same look."
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "title": "Home: Mission, Vision and Values box now carries the how-we-work statement (published)",
+  "tab": "Agency",
+  "version": "see latest",
+  "notes": [
+   "Replaced the Mission, Vision and Values card in the bento with just this statement, no heading: \"To create brands that stand out, we take a multi-disciplinary approach, bringing strategy, creative, and technology together and staying in close partnership with our clients.\"",
+   "The Who We Are page keeps its Mission, Vision and Values slider."
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "title": "Portfolio: Video filter now shows the video portfolio from Punk Loud (published)",
+  "tab": "Agency",
+  "version": "see latest",
+  "notes": [
+   "Selecting Video on the Work page swaps the placeholder cards for the full video portfolio: 21 videos, industry filter pills, horizontal and vertical cards, and a Vimeo lightbox player.",
+   "Restyled to the Agency look (Instrument Sans, steel blue and navy, rounded cards). The Punk Loud hero heading was shortened and its call-to-action band was left out because the Agency footer already has one."
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "title": "Home founders photo: heads no longer cropped, image sharpened (published)",
+  "tab": "Agency",
+  "version": "see latest",
+  "notes": [
+   "Photo now shows in a taller 4:5 frame anchored to the top so both heads and shoulders stay in view.",
+   "Replaced duo.jpg with the full-resolution original, resized for the web and lightly sharpened."
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "title": "Action buttons are one standard size across the site (published)",
+  "tab": "Agency",
+  "version": "see latest",
+  "notes": [
+   "Score my brand, Read more about us, Dig deeper, Learn more about our process, Submit and the Process page buttons now match the footer button: about 50px tall with the same text size and padding.",
+   "The menu bar pills keep their compact size."
+  ]
+ },
+ {
+  "date": "2026-12-12",
   "title": "Buttons are sentence case everywhere instead of ALL CAPS (published)",
   "tab": "Agency",
   "version": "see latest",
@@ -287,7 +352,7 @@
   "tab": "Agency",
   "version": "see latest",
   "notes": [
-   "The rock\u00b7hound dictionary Definition block is removed from the Agency Home page and saved to archive/home-definition.html so it can be restored."
+   "The rock·hound dictionary Definition block is removed from the Agency Home page and saved to archive/home-definition.html so it can be restored."
   ]
  },
  {
@@ -305,7 +370,7 @@
   "tab": "Agency",
   "version": "see latest",
   "notes": [
-   "Removed \"New: The Rockhound scorecard is live \u2014 get yours\" from the sticky menu bar on every page. The Get your scorecard button stays."
+   "Removed \"New: The Rockhound scorecard is live — get yours\" from the sticky menu bar on every page. The Get your scorecard button stays."
   ]
  },
  {
@@ -329,7 +394,7 @@
   "notes": [
    "Every green on the site is gone. The review tile in Home - D (bottom right) is now light blue, the stat tile hover is steel blue, and the Strategy blog tile is light blue. Any button, accent word or icon that was green is now steel blue.",
    "Dig for Gems: the game's green labels, buttons and highlights are now steel blue and navy, and the light green panels are light blue.",
-   "Footer, on every page: \"\u00a9 2026 Rockhound Creative\" sits at the very bottom left and hello@rockhoundcreative.com (a mailto link) at the very bottom right. On phones they wrap onto two lines."
+   "Footer, on every page: \"© 2026 Rockhound Creative\" sits at the very bottom left and hello@rockhoundcreative.com (a mailto link) at the very bottom right. On phones they wrap onto two lines."
   ]
  },
  {
@@ -595,7 +660,7 @@
   "tab": "Agency",
   "version": "see latest",
   "notes": [
-   "Home - C - \"What are we scoring?\" is underlined and opens a pop-up in the same style as the scorecard form, with the diamond-cut explainer and the four foundations: Clarity, Story, Credibility, Presentation. It closes with the \u00d7, the Escape key or a click outside.",
+   "Home - C - \"What are we scoring?\" is underlined and opens a pop-up in the same style as the scorecard form, with the diamond-cut explainer and the four foundations: Clarity, Story, Credibility, Presentation. It closes with the ×, the Escape key or a click outside.",
    "Under the statement, the button reads \"Score my brand\" (previously \"Get your scorecard\") and sits on the left, with \"What are we scoring?\" to its right. The button still opens the scorecard form.",
    "The button and text sit on one row and wrap onto two rows on narrow screens."
   ]
@@ -645,8 +710,8 @@
   "tab": "Agency",
   "version": "see latest",
   "notes": [
-   "Definition now sits to the right of \"rock\u00b7hound\" instead of beneath it, so the block is shorter.",
-   "\"rock\u00b7hound\" scaled down; the pronunciation and \"noun\" are larger and darker (navy). Stacks on mobile."
+   "Definition now sits to the right of \"rock·hound\" instead of beneath it, so the block is shorter.",
+   "\"rock·hound\" scaled down; the pronunciation and \"noun\" are larger and darker (navy). Stacks on mobile."
   ]
  },
  {
@@ -655,7 +720,7 @@
   "tab": "Agency",
   "version": "see latest",
   "notes": [
-   "New block between Us and Recent work: dictionary-style entry for rock\u00b7hound with pronunciation, noun, and the definition about cutting open ordinary rocks to reveal crystals and gems.",
+   "New block between Us and Recent work: dictionary-style entry for rock·hound with pronunciation, noun, and the definition about cutting open ordinary rocks to reveal crystals and gems.",
    "Blueprint order: A Nav, B Header, C Stmt, D Proof, E Us, F Definition, G Recent work, H Steps, I Footer."
   ]
  },
