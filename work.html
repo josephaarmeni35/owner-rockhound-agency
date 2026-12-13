@@ -58,6 +58,11 @@ body.ready .hero img{transform:none}
 .wc .m em{position:absolute;left:16px;top:14px;font-style:normal;font-size:.7rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;opacity:.7}
 .wc h3{margin:12px 0 2px;font-size:1.05rem;font-weight:600}.wc small{font-size:.68rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#777}
 .wc.hide{display:none}
+.wc.wv .m img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.wc.wv .m em{z-index:1;color:#fff;opacity:1;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+.wv-play{position:absolute;left:16px;bottom:16px;width:56px;height:56px;border-radius:50%;background:#4682b4;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.3);transition:background .2s}
+.wv-play::after{content:"";margin-left:4px;border-style:solid;border-width:9px 0 9px 15px;border-color:transparent transparent transparent #fff}
+.wc.wv:hover .wv-play{background:#1b2a4a}
 .c1{background:var(--y);color:#fff}.c2{background:#1b2a4a;color:#fbf8f0}.c3{background:#cddcec}.c4{background:#e4ecf5}
 .more{text-align:center;padding:36px 0 10px}
 @media(max-width:700px){.wg{grid-template-columns:1fr}}
@@ -145,19 +150,36 @@ main .pl,.stmt .pl,.dg-btn,.cf-btn,.pr-btn,.um-pr .pr-btn{padding:16px 26px!impo
 #vp .vp-card h3{margin:0 0 2px;font-size:1.05rem;font-weight:600;letter-spacing:-.01em;line-height:1.2}
 #vp .vp-client{margin:0;font-size:.9rem;color:#555}
 #vp .vp-empty{display:none;text-align:center;padding:30px 0;font-weight:600}
-#vp .vp-lb{position:fixed;inset:0;z-index:99999;background:rgba(10,16,32,.94);display:none;align-items:center;justify-content:center;padding:28px}
-#vp .vp-lb.open{display:flex}
-#vp .vp-lbi{width:min(1100px,100%)}
-#vp .vp-lbi.v{width:min(calc((100vh - 130px) * 9 / 16),100%)}
-#vp .vp-lbi.v .vp-fr{aspect-ratio:9/16}
-#vp .vp-fr{position:relative;width:100%;aspect-ratio:16/9;background:#1b2a4a;border-radius:14px;overflow:hidden}
-#vp .vp-fr iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-#vp .vp-ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:20px;font-weight:700;font-size:clamp(18px,2.4vw,28px)}
-#vp .vp-cap{margin:14px 0 0;color:#fff;font-size:1.1rem;font-weight:600}
-#vp .vp-cap span{color:#b8c4d8;font-weight:500;margin-left:10px;font-size:.95rem}
-#vp .vp-x{position:absolute;top:16px;right:20px;appearance:none;border:0;background:none;color:#fff;font-size:42px;line-height:1;cursor:pointer}
+#vl.vp-lb{position:fixed;inset:0;z-index:99999;background:rgba(10,16,32,.94);display:none;align-items:center;justify-content:center;padding:28px}
+#vl.vp-lb.open{display:flex}
+#vl .vp-lbi{width:min(1100px,100%)}
+#vl .vp-lbi.v{width:min(calc((100vh - 130px) * 9 / 16),100%)}
+#vl .vp-lbi.v .vp-fr{aspect-ratio:9/16}
+#vl .vp-fr{position:relative;width:100%;aspect-ratio:16/9;background:#1b2a4a;border-radius:14px;overflow:hidden}
+#vl .vp-fr iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+#vl .vp-ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:20px;font-weight:700;font-size:clamp(18px,2.4vw,28px)}
+#vl .vp-cap{margin:14px 0 0;color:#fff;font-size:1.1rem;font-weight:600}
+#vl .vp-cap span{color:#b8c4d8;font-weight:500;margin-left:10px;font-size:.95rem}
+#vl .vp-x{position:absolute;top:16px;right:20px;appearance:none;border:0;background:none;color:#fff;font-size:42px;line-height:1;cursor:pointer}
 @media(max-width:760px){#vp .vp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){#vp .vp-grid{grid-template-columns:1fr}#vp .vp-card.v{grid-row:auto;max-width:320px;width:100%;margin:0 auto}#vp .vp-card.v .vp-thumb{aspect-ratio:9/16;flex:none}}
+</style>
+<style>
+#pg{position:fixed;inset:0;z-index:99999;background:rgba(10,16,32,.96);display:none;flex-direction:column;padding:64px 16px 16px;box-sizing:border-box}
+#pg.open{display:flex}
+#pg .pg-stage{flex:1;min-height:0;position:relative;touch-action:pan-y}
+#pg .pg-stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+#pg button{appearance:none;border:0;cursor:pointer;padding:0;color:#fff;background-color:transparent}
+#pg .pg-x{position:absolute;top:12px;right:20px;font-size:42px;line-height:1}
+#pg .pg-nav{position:absolute;top:50%;transform:translateY(-50%);width:50px;height:50px;border-radius:50%;background:#4682b4;font-size:26px;line-height:50px}
+#pg .pg-nav:hover{background:#1b2a4a}
+#pg .pg-p{left:4px}#pg .pg-n{right:4px}
+#pg .pg-cap{margin:12px 0 10px;text-align:center;color:#fff;font-weight:600}
+#pg .pg-cap span{color:#b8c4d8;font-weight:500;margin-left:10px;font-size:.95rem}
+#pg .pg-strip{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px}
+#pg .pg-strip button{flex:0 0 58px;height:58px;border-radius:8px;overflow:hidden;opacity:.45;background-repeat:no-repeat;background-size:auto 58px}
+#pg .pg-strip button.on{opacity:1;outline:2px solid #fff;outline-offset:-2px}
+
 </style>
 </head><body class="sub">
 <div id="intro"><img src="intro-loader.webp" alt="Rockhound"></div>
@@ -167,13 +189,13 @@ main .pl,.stmt .pl,.dg-btn,.cf-btn,.pr-btn,.um-pr .pr-btn{padding:16px 26px!impo
 <div class="pad" style="padding-top:clamp(20px,4vw,50px)"></div><main class="pad"><section id="work"><div class="sh"><span class="lab">Recent work</span><div class="fl" id="fl"><button class="on" data-f="all">All</button><button data-f="brand">Brand</button><button data-f="video">Video</button><button data-f="photo">Photo</button><button data-f="web">Web</button></div></div>
 <div class="wg">
 <a class="wc rv" data-c="brand" href="#"><div class="m c1"><em>Brand</em><span>Client<br>Name</span></div><h3>Rebrand placeholder</h3><small># Brand</small></a>
-<a class="wc rv" data-c="video" href="#"><div class="m c2"><em>Video</em><span>Brand<br>Film</span></div><h3>Brand film placeholder</h3><small># Video</small></a>
-<a class="wc rv" data-c="photo" href="#"><div class="m c3"><em>Photo</em><span>Team<br>Portraits</span></div><h3>Photo placeholder</h3><small># Photo</small></a>
+<a class="wc wv rv" data-c="video" href="https://vimeo.com/1232515488" data-vimeo="1232515488" aria-label="Play Bluffton Store Launch"><div class="m c2"><img src="bluffton-store-launch.jpg" alt="Bluffton Store Launch video thumbnail" width="900" height="900" loading="lazy"><em>Video</em><i class="wv-play" aria-hidden="true"></i></div><h3>Bluffton Store Launch</h3><small>Nom Nom Poké Shop</small></a>
+<a class="wc wv rv" data-c="photo" href="gsp/01.jpg" data-gallery="gsp" aria-label="View GSP Insurance team portraits"><div class="m c3"><img src="gsp-cover.jpg" alt="GSP Insurance team portrait" width="900" height="900" loading="lazy"><em>Photo</em></div><h3>GSP Insurance</h3><small>Team Portraits</small></a>
 <a class="wc rv" data-c="web" href="#"><div class="m c4"><em>Web</em><span>New<br>Site</span></div><h3>Website placeholder</h3><small># Web</small></a>
 </div><div class="more"><a class="pl" href="#">See more work</a></div><div id="vp" hidden data-bp="Video portfolio"><div class="vp-h"><span class="lab">Video production portfolio</span><h2>Our video work</h2><p>Commercials, brand films, and social campaigns for businesses across the Lowcountry and beyond. Filter by industry to see work like yours.</p></div>
 <div class="fl vp-f" id="vf" role="group" aria-label="Filter videos by industry"></div>
 <ul class="vp-grid" id="vg"></ul><p class="vp-empty" id="ve">No videos in this category yet. Check back soon.</p>
-<div class="vp-lb" id="vl" role="dialog" aria-modal="true" aria-label="Video player"><button class="vp-x" type="button" aria-label="Close video">&times;</button><div class="vp-lbi"><div class="vp-fr"></div><p class="vp-cap"></p></div></div></div>
+</div><div class="vp-lb" id="vl" role="dialog" aria-modal="true" aria-label="Video player"><button class="vp-x" type="button" aria-label="Close video">&times;</button><div class="vp-lbi"><div class="vp-fr"></div><p class="vp-cap"></p></div></div>
 </section></main>
 <footer class="ct pad" id="contact" style="margin-left:clamp(14px,2vw,28px);margin-right:clamp(14px,2vw,28px)"><div class="t"><h2>Ready to see how your business scores?</h2><a class="pl" href="#">Get your scorecard</a></div>
 <div class="cols"><div><b>Follow along</b><a href="#">@weare.rockhound</a></div><div><b>Work</b><a href="work.html">Recent work</a><a href="receipts.html">Receipts</a></div><div><b>Us</b><a href="us.html">Joe &amp; Aaron</a></div><div><b>Play</b><a href="dig-for-gems.html">Dig for Gems</a><a href="million-dollar-brand.html">Who Wants a Million Dollar Brand?</a></div></div>
@@ -238,6 +260,10 @@ function close(){lb.classList.remove('open');frame.innerHTML='';document.documen
 grid.addEventListener('click',function(e){var t=e.target.closest('.vp-thumb');if(t)open(+t.getAttribute('data-i'))});
 lb.addEventListener('click',function(e){if(e.target===lb||e.target.closest('.vp-x'))close()});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&lb.classList.contains('open'))close()});
+/* Recent work tile that plays one of the videos above */
+[].forEach.call(document.querySelectorAll('.wc[data-vimeo]'),function(a){var id=a.dataset.vimeo,n=-1;VIDEOS.forEach(function(v,i){var p=vparse(v.vimeo);if(p&&p.id===id)n=i});if(n<0)return;
+a.addEventListener('click',function(e){e.preventDefault();open(n)});
+});
 /* equal rows: horizontal card = 1 row, vertical card = 2 rows */
 function rows(){grid.style.gridAutoRows='auto';if(root.hidden||window.innerWidth<=520)return;var hs=[].filter.call(grid.querySelectorAll('.vp-card:not(.v):not([hidden])'),function(c){return c.offsetParent!==null});if(!hs.length)return;var t=hs[0].querySelector('.vp-thumb').offsetHeight,m=0;hs.forEach(function(c){m=Math.max(m,c.offsetHeight-c.querySelector('.vp-thumb').offsetHeight)});grid.style.gridAutoRows=(t+m)+'px'}
 window.addEventListener('resize',rows);window.addEventListener('load',rows);
@@ -246,5 +272,19 @@ var wg=document.querySelector('.wg'),more=document.querySelector('.more');
 document.querySelectorAll('#fl button').forEach(function(bt){bt.addEventListener('click',function(){var vid=bt.dataset.f==='video';root.hidden=!vid;wg.style.display=vid?'none':'';if(more)more.style.display=vid?'none':'';if(vid){rows();setTimeout(rows,300);setTimeout(rows,1200)}})});
 })();
 </script>
+<div id="pg" role="dialog" aria-modal="true" aria-label="Photo gallery"><button class="pg-x" type="button" aria-label="Close gallery">&times;</button><div class="pg-stage"><img alt=""><button class="pg-nav pg-p" type="button" aria-label="Previous photo">&#8249;</button><button class="pg-nav pg-n" type="button" aria-label="Next photo">&#8250;</button></div><p class="pg-cap"></p><div class="pg-strip"></div></div>
+<script>(function(){
+var G={gsp:{title:'GSP Insurance',sub:'Team Portraits',count:47}};
+var box=document.getElementById('pg'),img=box.querySelector('.pg-stage img'),cap=box.querySelector('.pg-cap'),strip=box.querySelector('.pg-strip'),stage=box.querySelector('.pg-stage'),g,dir,i,last,x0=null;
+function src(k){return dir+'/'+('0'+(k+1)).slice(-2)+'.jpg'}
+function show(k){i=(k+g.count)%g.count;img.src=src(i);img.alt=g.title+' photo '+(i+1);cap.innerHTML=g.title+'<span>'+(i+1)+' of '+g.count+'</span>';[].forEach.call(strip.children,function(b,n){b.classList.toggle('on',n===i)});var b=strip.children[i];strip.scrollLeft=b.offsetLeft-strip.offsetLeft-strip.clientWidth/2+29;(new Image).src=src((i+1)%g.count)}
+function open(d){dir=d;g=G[d];last=document.activeElement;strip.innerHTML='';for(var k=0;k<g.count;k++){var b=document.createElement('button');b.type='button';b.setAttribute('data-k',k);b.setAttribute('aria-label','Photo '+(k+1));b.style.backgroundImage='url('+dir+'/thumbs.jpg)';b.style.backgroundPosition=(-58*k)+'px 0';strip.appendChild(b)}box.classList.add('open');document.documentElement.style.overflow='hidden';show(0);box.querySelector('.pg-x').focus()}
+function close(){box.classList.remove('open');document.documentElement.style.overflow='';if(last)last.focus()}
+[].forEach.call(document.querySelectorAll('.wc[data-gallery]'),function(a){a.addEventListener('click',function(e){e.preventDefault();open(a.dataset.gallery)})});
+box.addEventListener('click',function(e){var t=e.target.closest('button');if(!t)return;if(t.classList.contains('pg-x'))close();else if(t.classList.contains('pg-p'))show(i-1);else if(t.classList.contains('pg-n'))show(i+1);else show(+t.getAttribute('data-k'))});
+document.addEventListener('keydown',function(e){if(!box.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(i-1);if(e.key==='ArrowRight')show(i+1)});
+stage.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
+stage.addEventListener('touchend',function(e){if(x0===null)return;var d=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(d)>40)show(i+(d<0?1:-1))});
+})();</script>
 <link rel="stylesheet" href="scorecard.css"><script src="scorecard.js" defer></script>
 <script>(function(){var n=document.getElementById('nav'),b=document.getElementById('mbtn');if(!n||!b)return;b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'Close':'Menu'});[].forEach.call(n.querySelectorAll('.l a'),function(a){a.addEventListener('click',function(){n.classList.remove('open');b.setAttribute('aria-expanded','false');b.textContent='Menu'})})})();</script><script src="header.js"></script><script src="footer.js"></script></body></html>
