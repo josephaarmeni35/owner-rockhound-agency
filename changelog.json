@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-13",
+    "title": "Scorecard and contact forms send to hello@rockhoundcreative.com (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Both forms now email submissions to hello@ through FormSubmit. The inbox has to click a one-time activation email first."
+    ]
+  },
+  {
+    "date": "2026-12-13",
     "title": "Mobile Portfolio: work tiles in two columns (published)",
     "tab": "Agency",
     "version": "see latest",

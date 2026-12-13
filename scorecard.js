@@ -1,7 +1,7 @@
 (function(){
-/* Where submissions go. Leave empty for the concept preview (nothing is sent).
-   For the live site, paste a form-service endpoint here (e.g. a Formspree URL) that emails the team inbox. */
-var ENDPOINT="";
+/* Where submissions go. FormSubmit emails each request to the team inbox.
+   The inbox must click the activation email once before anything is delivered. */
+var ENDPOINT="https://formsubmit.co/ajax/hello@rockhoundcreative.com";
 var o,m,form,err,lastFocus;
 function build(){
  if(o)return;
@@ -30,8 +30,9 @@ function build(){
   if(!String(d.get('name')||'').trim()){err.textContent='Please add your name.';return}
   if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(String(d.get('email')||'').trim())){err.textContent='Please add a valid email.';return}
   if(!ENDPOINT){console.log('Scorecard request (preview only):',Object.fromEntries(d));return done()}
+  d.delete('company_url');d.append('_subject','New scorecard request');d.append('_template','table');
   var btn=form.querySelector('button[type=submit]');btn.disabled=true;
-  fetch(ENDPOINT,{method:'POST',body:d,headers:{Accept:'application/json'}}).then(function(r){if(!r.ok)throw 0;done()}).catch(function(){err.textContent='Something went wrong. Please try again.'}).then(function(){btn.disabled=false});
+  fetch(ENDPOINT,{method:'POST',body:d,headers:{Accept:'application/json'}}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){if(String(j.success)!=='true')throw 0;done()}).catch(function(){err.textContent='Something went wrong. Please try again, or email hello@rockhoundcreative.com.'}).then(function(){btn.disabled=false});
  });
 }
 function fixBtn(){var b=form.querySelector('button[type=submit]');var c=getComputedStyle(b).backgroundColor.match(/\d+/g)||[0,0,0,0];var a=c.length>3?+c[3]:1;var l=(+c[0]+ +c[1]+ +c[2])/3;if(a===0||l>235){b.style.background='#111';b.style.color='#fff';b.style.border='2px solid #111'}}
