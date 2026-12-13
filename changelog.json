@@ -1,6 +1,28 @@
 [
  {
   "date": "2026-12-12",
+  "title": "Home: third-column cards are equal height and swapped (published)",
+  "tab": "Agency",
+  "version": "see latest",
+  "notes": [
+   "The Michael Triana review is now on top and 50 New Contracts below, at equal heights. Card colors stay where they were."
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "title": "Home: Rob Fyfe photo and new wording on the #1 in America card (published)",
+  "tab": "Agency",
+  "version": "see latest",
+  "notes": [
+   "The first Home card uses a still of Rob Fyfe with a dark tint in place of solid blue. New file: card-rob.jpg.",
+   "\"in America\" sits under #1, clear of his face.",
+   "The text now reads: Our video campaign that gained national recognition and helped a local running company win Best Running Store in America.",
+   "The card darkens slightly on hover.",
+   "The link now reads See case study."
+  ]
+ },
+ {
+  "date": "2026-12-12",
   "title": "Home: card spacing consistent at every window width (published)",
   "tab": "Agency",
   "version": "see latest",
