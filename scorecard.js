@@ -38,6 +38,11 @@ function fixBtn(){var b=form.querySelector('button[type=submit]');var c=getCompu
 function done(){m.classList.add('done')}
 function open(){build();m.classList.remove('done');form.reset();err.textContent='';lastFocus=document.activeElement;o.classList.add('on');document.documentElement.style.overflow='hidden';fixBtn();setTimeout(function(){var f=form.querySelector('input');f&&f.focus()},30)}
 function close(){o.classList.remove('on');document.documentElement.style.overflow='';lastFocus&&lastFocus.focus&&lastFocus.focus()}
+/* the games run in a frame and ask this page to open the form */
+window.addEventListener('message',function(e){
+ if(e.data!=='rh-scorecard')return;
+ if([].some.call(document.querySelectorAll('iframe'),function(f){return f.contentWindow===e.source}))open();
+});
 document.addEventListener('click',function(e){
  var a=e.target.closest&&e.target.closest('a');
  if(!a||a.closest('.sc-o'))return;

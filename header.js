@@ -7,7 +7,7 @@ var css='.nav .hm{margin-right:0;display:inline-flex;align-items:center;flex:non
 +'.nav .l .pl{position:relative;overflow:hidden}.nav .l .pl::after{content:"";position:absolute;left:9px;right:9px;bottom:4px;height:2px;background:#161818;transform:scaleX(0);transform-origin:left center;transition:transform .45s cubic-bezier(.2,.8,.2,1)}.nav .l .pl:hover::after,.nav .l .pl:focus-visible::after{transform:scaleX(1)}'
 +'.nav .r .pl.y{background:#4682b4!important;color:#fff!important;text-transform:none;letter-spacing:0;font-size:.9rem}'
 +'.nav .r .pl.y:hover{background:#1b2a4a!important;color:#fff!important}'
-+'.nav .mbtn{display:none;background:none!important;color:#161818!important;border:1px solid #161818!important;padding:8px 16px}'
++'.nav .mbtn{display:none;background:#4682b4!important;color:#fff!important;border:1px solid #4682b4!important;padding:8px 16px}'
 +'.nav .news{font-size:.85rem;text-align:center;color:#555}.nav .news b{color:#161818}'
 /* sticky bar: hidden at the top of the page, fades in as you scroll */
 +'.nav{position:fixed!important;top:0;left:0;right:0;z-index:60;background:#fff!important;border-bottom:1px solid rgba(227,227,227,var(--hp,0));opacity:var(--hp,0);visibility:hidden;transition:visibility 0s .2s}'
@@ -17,7 +17,7 @@ var css='.nav .hm{margin-right:0;display:inline-flex;align-items:center;flex:non
 +'.hgl{position:fixed;left:0;top:0;z-index:70;display:none;line-height:0;will-change:left,top,width}.hgl img{width:100%;height:auto;display:block}.hgl.on{display:block}.hwm.g a{visibility:hidden}'
 +'.hwm{padding-top:clamp(22px,3vw,44px);will-change:opacity}.hwm a{display:block;line-height:0}.hwm img{width:100%;height:auto;display:block}'
 +'.wm{padding-top:clamp(10px,1.6vw,22px)!important}'
-+'@media(max-width:820px){.nav{display:flex!important;flex-direction:column;align-items:center;gap:8px;opacity:1;visibility:visible;border-bottom-color:#e3e3e3}.nav .news{display:none}.nav .r{display:none}.nav.open .r{display:flex;flex-direction:column;align-items:center;width:100%;gap:8px}.nav.open .l{flex-direction:column;align-items:center;width:100%}.nav .mbtn{display:inline-block}.nav .hm{display:none}.hwm{padding-top:64px}html{scroll-padding-top:60px}}';
++'@media(max-width:820px){.nav{display:flex!important;flex-direction:column;align-items:center;gap:8px;opacity:1;visibility:visible;border-bottom:0}.nav .news{display:none}.nav .r{display:none}.nav.open .r{display:flex;flex-direction:column;align-items:center;width:100%;gap:8px}.nav.open .l{flex-direction:column;align-items:center;width:100%}.nav.open .l .pl{width:auto}.nav .mbtn{display:inline-block}.nav .hm{display:none}.hwm{padding-top:64px}html{scroll-padding-top:60px}}';
 var tpl='<nav class="nav pad" id="nav">'
 +'<a class="hm" href="index.html" aria-label="Rockhound home"><img src="logo-navy.svg" alt="Rockhound"></a>'
 +'<div class="r"><div class="l">'

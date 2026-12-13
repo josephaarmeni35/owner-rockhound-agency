@@ -1,5 +1,186 @@
 [
   {
+    "date": "2026-12-13",
+    "title": "Mobile Home: bigger Joe & Aaron signature (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "On phones the names in Home - F are larger than the line under them."
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "title": "Home: founders signature on two lines (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - F signature now breaks after Joe & Aaron, on web and phones."
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "title": "Mobile Home: compact founders note with a small photo (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "On phones Home - F now has the title and quote on top, then a small photo beside the signature and button."
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "title": "Mobile Home: smaller note from the founders (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "On phones Home - F has a smaller title, quote, button and photo, with less padding, so it matches the sections around it."
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "title": "Mobile Home: dig section title on three lines (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "On phones the Home - G title is three lines, at a size between the last two versions."
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "title": "Mobile Home: dig section title back to two lines (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "On phones the Home - G title is two lines, filling the width, and the text under it is a little smaller."
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "title": "Mobile Home: larger title in the dig section (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "On phones the Home - G title is much larger, over four lines, so it stands out from the text under it as it does on desktop."
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "title": "Home: Brooke Davis title under her name (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "On desktop as well as phones, Brooke Davis's title is on its own line under her name, without the comma."
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "title": "Mobile Home: shorter testimonials (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "On phones the See more kind words link sits across from the reviewer's name, and Brooke Davis's title is on its own line under her name. Desktop is unchanged."
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "title": "Mobile Home: new card layout with wide testimonials (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "On phones Home - E is now: #1 in America and the statement at equal height, Michael Triana's quote full width, the logo card and 50 New Contracts side by side, then Brooke Davis's quote full width. Desktop is unchanged."
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "title": "Mobile Home: text cards bigger (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "On phones the three text cards in Home - E (statement, Michael Triana, Brooke Davis) are the bigger boxes with larger type. #1 in America, the logo card and 50 New Contracts are smaller."
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "title": "Mobile Home: uneven bento cards (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "On phones the Home - E cards are now different widths and heights. The order is the same: #1 in America (wide) and the statement, the logo card (wide) and Michael Triana, then Brooke Davis and 50 New Contracts (wide)."
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "title": "Mobile Home: cards in two columns and three rows (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "On phones Home - E is two across: #1 in America and the statement, then the logo card and Michael Triana, then Brooke Davis and 50 New Contracts. Type is larger and the ReBuilders logo is resized to fit. Desktop is unchanged."
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "title": "Mobile Home: headline is larger, on three lines (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "On phones Home - D reads We're a creative agency that / turns overlooked businesses / into (changing word) brands, at a larger size. Desktop stays on two lines."
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "title": "Mobile Home: reel has the desktop shape (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "On phones the hero reel is now the same wide shape as on desktop, with a smaller play button and labels to fit."
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "title": "Mobile menu: underline only as wide as the word (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "In the open phone menu, the underline animation now runs under the word only, not across the whole row."
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "title": "Mobile header: steel blue Menu button, grey line removed (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "On phones the Menu button is steel blue with white text, and the grey line under the header is gone. The header is shared, so this applies to every page that uses it."
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "title": "Home: bold title on the note from the founders (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Home - F - A note from the founders is now bold, matching the other Home headlines."
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "title": "Game pages: scorecard buttons open the form (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "The Get your scorecard button at the end of Who Wants a Million Dollar Brand? opens the scorecard form on the same page, in place of opening the Home page in a new window.",
+      "The menu's Get your scorecard button now opens the form on the million dollar brand and Dig for Gems pages."
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "title": "Contact: hero is a steel blue block with white text and buttons (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "Contact - C - Hero is now a rounded steel blue block. The headline, questions and field lines are white, and the buttons are white with steel blue text. A chosen answer turns navy."
+    ]
+  },
+  {
     "date": "2026-12-12",
     "title": "Home: See our services link on the statement card (published)",
     "tab": "Agency",

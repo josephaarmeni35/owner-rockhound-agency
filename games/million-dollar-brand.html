@@ -411,7 +411,7 @@
       <p id="summary-desc" class="modal-desc">Thanks for playing!</p>
       <div class="modal-actions">
         <button id="btn-play-again" class="primary-btn">Play Again</button>
-        <a class="secondary-btn" href="https://rockhoundcreative.com" target="_blank" rel="noopener">Get your scorecard</a>
+        <a id="btn-scorecard" class="secondary-btn" href="#" data-sc>Get your scorecard</a>
       </div>
     </div>
   </div>
@@ -1040,6 +1040,16 @@
 
     window.addEventListener("DOMContentLoaded", () => {
       new MillionaireGame();
+    });
+  </script>
+  <link rel="stylesheet" href="../scorecard.css">
+  <script src="../scorecard.js"></script>
+  <script>
+    /* Inside the site page, ask that page to open its scorecard form; on its own, the form opens here. */
+    document.getElementById("btn-scorecard").addEventListener("click", function (e) {
+      if (window.parent === window) return;
+      e.preventDefault(); e.stopPropagation();
+      window.parent.postMessage("rh-scorecard", "*");
     });
   </script>
 </body>
