@@ -58,6 +58,8 @@ body.ready .hero img{transform:none}
 .wc .m em{position:absolute;left:16px;top:14px;font-style:normal;font-size:.7rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;opacity:.7}
 .wc h3{margin:12px 0 2px;font-size:1.05rem;font-weight:600}.wc small{font-size:.68rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#777}
 .wc.hide{display:none}
+#work .sh.shc{justify-content:center}#work .sh.shc .fl{justify-content:center}
+.wc.wsoon .m{background:#1b2a4a;color:#fff;flex-direction:column;gap:clamp(18px,3vw,30px)}.wc.wsoon .m img{width:40%;height:auto}.wc.wsoon .m em{color:#fff}.wc.wsoon .m span{font-size:clamp(1.8rem,4.2vw,3.4rem)}
 .wc.wv .m img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .wc.wv .m em{z-index:1;color:#fff;opacity:1;text-shadow:0 1px 6px rgba(0,0,0,.6)}
 .wv-play{position:absolute;left:16px;bottom:16px;width:56px;height:56px;border-radius:50%;background:#4682b4;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.3);transition:background .2s}
@@ -186,12 +188,12 @@ main .pl,.stmt .pl,.dg-btn,.cf-btn,.pr-btn,.um-pr .pr-btn{padding:16px 26px!impo
 
 <nav class="nav pad" id="nav"><button type="button" class="pl mbtn" id="mbtn" aria-expanded="false" aria-controls="nav">Menu</button><div class="l"><a class="hm" href="index.html" aria-label="Rockhound home"><img src="home-navy.svg" alt="Home"></a><a class="pl" href="us.html">Who We Are</a><a class="pl" href="work.html">Work</a><a class="pl" href="services.html">Services</a><a class="pl" href="receipts.html">Kind Words</a><a class="pl" href="index.html#contact">Contact</a></div><div class="r"><a class="pl y" href="#">Get your scorecard</a></div></nav>
 
-<div class="pad" style="padding-top:clamp(20px,4vw,50px)"></div><main class="pad"><section id="work"><div class="sh"><span class="lab">Recent work</span><div class="fl" id="fl"><button class="on" data-f="all">All</button><button data-f="brand">Brand</button><button data-f="video">Video</button><button data-f="photo">Photo</button><button data-f="web">Web</button></div></div>
+<div class="pad" style="padding-top:clamp(20px,4vw,50px)"></div><main class="pad"><section id="work"><div class="sh shc"><div class="fl" id="fl"><button class="on" data-f="all">All</button><button data-f="brand">Brand</button><button data-f="video">Video</button><button data-f="photo">Photo</button><button data-f="web">Web</button></div></div>
 <div class="wg">
 <a class="wc rv" data-c="brand" href="#"><div class="m c1"><em>Brand</em><span>Client<br>Name</span></div><h3>Rebrand placeholder</h3><small># Brand</small></a>
 <a class="wc wv rv" data-c="video" href="https://vimeo.com/1232515488" data-vimeo="1232515488" aria-label="Play Bluffton Store Launch"><div class="m c2"><img src="bluffton-store-launch.jpg" alt="Bluffton Store Launch video thumbnail" width="900" height="900" loading="lazy"><em>Video</em><i class="wv-play" aria-hidden="true"></i></div><h3>Bluffton Store Launch</h3><small>Nom Nom Poké Shop</small></a>
 <a class="wc wv rv" data-c="photo" href="gsp/01.jpg" data-gallery="gsp" aria-label="View GSP Insurance team portraits"><div class="m c3"><img src="gsp-cover.jpg" alt="GSP Insurance team portrait" width="900" height="900" loading="lazy"><em>Photo</em></div><h3>GSP Insurance</h3><small>Team Portraits</small></a>
-<a class="wc rv" data-c="web" href="#"><div class="m c4"><em>Web</em><span>New<br>Site</span></div><h3>Website placeholder</h3><small># Web</small></a>
+<div class="wc wsoon rv" data-c="web"><div class="m"><em>Web</em><img src="dig-white.png" alt="Rockhound dog digging" width="900" height="378" loading="lazy"><span>Coming<br>Soon</span></div><h3>Website projects</h3></div>
 </div><div class="more"><a class="pl" href="#">See more work</a></div><div id="vp" hidden data-bp="Video portfolio"><div class="vp-h"><span class="lab">Video production portfolio</span><h2>Our video work</h2><p>Commercials, brand films, and social campaigns for businesses across the Lowcountry and beyond. Filter by industry to see work like yours.</p></div>
 <div class="fl vp-f" id="vf" role="group" aria-label="Filter videos by industry"></div>
 <ul class="vp-grid" id="vg"></ul><p class="vp-empty" id="ve">No videos in this category yet. Check back soon.</p>
@@ -222,25 +224,25 @@ document.querySelectorAll('#fl button').forEach(function(bt){bt.addEventListener
 /* One line per video. format:'v' = vertical 9:16. vimeo: full Vimeo link, '' for placeholder. thumb: optional image URL, '' uses the Vimeo thumbnail. industries: filter tags are built from these. */
 var VIDEOS=[
 {title:'Bluffton Store Launch',client:'Nom Nom Poké Shop',vimeo:'https://vimeo.com/1232515488',thumb:'',industries:['Hospitality']},
-{title:'Welcome to the Lowcountry',client:'Adidas & Palmetto Running Co',vimeo:'https://vimeo.com/1088617895',thumb:'',industries:['Health & Fitness']},
-{title:'Boston 13',client:'Adidas x Palmetto Running Co',format:'v',vimeo:'https://vimeo.com/1231847431',thumb:'',industries:['Health & Fitness']},
+{title:'Welcome to the Lowcountry',client:'Palmetto Running Co x Adidas',vimeo:'https://vimeo.com/1088617895',thumb:'',industries:['Health & Fitness']},
+{title:'Boston 13',client:'Palmetto Running Co x Adidas',format:'v',vimeo:'https://vimeo.com/1231847431',thumb:'',industries:['Health & Fitness']},
 {title:'Whitaker',client:'Ciele Athletics',format:'v',vimeo:'https://vimeo.com/1231874549',thumb:'',industries:['Health & Fitness']},
 {title:'Nite Rite',client:'Ciele Athletics',format:'v',vimeo:'https://vimeo.com/1231874553',thumb:'',industries:['Health & Fitness']},
-{title:"Katie's Marathon Training",client:'On x Palmetto Running Co',format:'v',vimeo:'https://vimeo.com/1231847432',thumb:'',industries:['Health & Fitness']},
-{title:'Launch Campaign',client:'lululemon x Palmetto Running Co',vimeo:'https://vimeo.com/1197831506',thumb:'',industries:['Health & Fitness']},
-{title:'Jackson - Adios Pro',client:'Adidas x Palmetto Running Co',format:'v',vimeo:'https://vimeo.com/1232520066',thumb:'',industries:['Health & Fitness']},
+{title:"Katie's Marathon Training",client:'Palmetto Running Co x On',format:'v',vimeo:'https://vimeo.com/1231847432',thumb:'',industries:['Health & Fitness']},
+{title:'Launch Campaign',client:'Palmetto Running Co x lululemon',vimeo:'https://vimeo.com/1197831506',thumb:'',industries:['Health & Fitness']},
+{title:'Jackson - Adios Pro',client:'Palmetto Running Co x Adidas',format:'v',vimeo:'https://vimeo.com/1232520066',thumb:'',industries:['Health & Fitness']},
 {title:'Euphoria',client:'Human Essentials',format:'v',vimeo:'https://vimeo.com/1232520067',thumb:'',industries:['Health & Fitness']},
 {title:'PCC Rebrand Campaign',client:'Philadelphia Country Club',vimeo:'https://vimeo.com/1231847433',thumb:'',industries:['Hospitality']},
 {title:'Austin',client:'Ciele Athletics',format:'v',vimeo:'https://vimeo.com/1231874547',thumb:'',industries:['Health & Fitness']},
 {title:'Who We Are',client:'Global Access Meetings',vimeo:'https://vimeo.com/1231850148',thumb:'',industries:['Corporate']},
-{title:"Katie's Story",client:'Clove x Palmetto Running Co',format:'v',vimeo:'https://vimeo.com/1232520946',thumb:'',industries:['Health & Fitness']},
-{title:'Annie - Cloudsurfer Campaign',client:'On x Palmetto Running Co',vimeo:'https://vimeo.com/832874338',thumb:'',industries:['Health & Fitness']},
+{title:"Katie's Story",client:'Palmetto Running Co x Clove',format:'v',vimeo:'https://vimeo.com/1232520946',thumb:'',industries:['Health & Fitness']},
+{title:'Annie - Cloudsurfer Campaign',client:'Palmetto Running Co x On',vimeo:'https://vimeo.com/832874338',thumb:'',industries:['Health & Fitness']},
 {title:'Olive Branch Opening',client:'NFI',vimeo:'https://vimeo.com/947388363',thumb:'',industries:['Corporate']},
 {title:'Inner Circle 2025',client:'Cartessa Aesthetics',vimeo:'https://vimeo.com/1136157419',thumb:'',industries:['Health & Fitness']},
 {title:'Ashley',client:'Ciele Athletics',format:'v',vimeo:'https://vimeo.com/1231874548',thumb:'',industries:['Health & Fitness']},
 {title:"Tim's Story",client:'Compassion Christian Church',vimeo:'https://vimeo.com/1232515856',thumb:'',industries:['Non-Profit']},
-{title:'Soft Wins: Rob Fyfe',client:'On x Palmetto Running Co',vimeo:'https://vimeo.com/1231850150',thumb:'',industries:['Health & Fitness']},
-{title:"Desiree's Story",client:'Hoka x Palmetto Running Co',vimeo:'https://vimeo.com/1204037567',thumb:'',industries:['Health & Fitness']},
+{title:'Soft Wins: Rob Fyfe',client:'Palmetto Running Co x On',vimeo:'https://vimeo.com/1231850150',thumb:'',industries:['Health & Fitness']},
+{title:"Desiree's Story",client:'Palmetto Running Co x Hoka',vimeo:'https://vimeo.com/1204037567',thumb:'',industries:['Health & Fitness']},
 {title:'Town Hall',client:'Palmetto Bluff',vimeo:'https://vimeo.com/1232518694',thumb:'',industries:['Hospitality']}
 ];
 var root=document.getElementById('vp'),fE=document.getElementById('vf'),grid=document.getElementById('vg'),empty=document.getElementById('ve'),lb=document.getElementById('vl'),frame=lb.querySelector('.vp-fr'),cap=lb.querySelector('.vp-cap'),inner=lb.querySelector('.vp-lbi'),last=null;

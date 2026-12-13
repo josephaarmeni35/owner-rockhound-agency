@@ -1,6 +1,52 @@
 [
  {
   "date": "2026-12-12",
+  "title": "Home: card spacing consistent at every window width (published)",
+  "tab": "Agency",
+  "version": "see latest",
+  "notes": [
+   "The Home cards now scale as one layout from phone to wide desktop, so the middle card's text no longer spills out on wide windows."
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "title": "New Palmetto Running Company case study page (published)",
+  "tab": "Agency",
+  "version": "see latest",
+  "notes": [
+   "New palmetto-running-co.html: hero, Situation, Solution, Transformation, and nine embedded videos.",
+   "Home card 1 See work now opens the case study. Added to the sitemap."
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "title": "Work: Palmetto Running Co listed first in video credits (published)",
+  "tab": "Agency",
+  "version": "see latest",
+  "notes": [
+   "Video captions that pair Palmetto Running Co with another brand now name Palmetto Running Co first, for example Palmetto Running Co x On."
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "title": "Work: filters centered, Recent work label removed (published)",
+  "tab": "Agency",
+  "version": "see latest",
+  "notes": [
+   "The grey Recent work label above the tiles is gone and the filter buttons are centered."
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "title": "Work: web placeholder now says Coming Soon (published)",
+  "tab": "Agency",
+  "version": "see latest",
+  "notes": [
+   "The Web tile under Recent work is navy blue with a white still of the Rockhound dog digging and reads Coming Soon, titled Website projects. It is no longer clickable. New file: dig-white.png."
+  ]
+ },
+ {
+  "date": "2026-12-12",
   "title": "Work: GSP Insurance team portraits gallery replaces the photo placeholder (published)",
   "tab": "Agency",
   "version": "see latest",
