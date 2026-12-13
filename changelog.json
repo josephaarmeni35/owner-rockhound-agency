@@ -1,9 +1,36 @@
 [
   {
     "date": "2026-12-13",
+    "title": "Founders note shorter again (published)",
+    "tab": "Agency",
+    "version": "v4",
+    "notes": [
+      "Wider than 700px: smaller, nearly square photo and less padding. Photo stays beside the text on narrow windows too. Phone layout unchanged."
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "title": "One type scale on the desktop homepage (published)",
+    "tab": "Agency",
+    "version": "v3",
+    "notes": [
+      "Desktop only: headlines 52px, subheads 32px, lead 22px, body 17px, small 15px, scaling down on narrower windows. Closing headline is smaller with its button underneath. Mobile is unchanged."
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "title": "Shorter founders note on desktop (published)",
+    "tab": "Agency",
+    "version": "v2",
+    "notes": [
+      "Desktop only: smaller photo crop, tighter padding and a smaller headline on the Home founders note. Mobile is unchanged."
+    ]
+  },
+  {
+    "date": "2026-12-13",
     "title": "Forms send through the site's own Vercel function and Resend (published)",
     "tab": "Agency",
-    "version": "see latest",
+    "version": "v1 · 791f7ae",
     "notes": [
       "New api/send.js emails both forms to hello@. FormSubmit is removed. Needs RESEND_API_KEY in the Vercel project and a verified domain."
     ]
@@ -12,7 +39,7 @@
     "date": "2026-12-13",
     "title": "Forms show Sending and keep errors in view (published)",
     "tab": "Agency",
-    "version": "see latest",
+    "version": "6b4dedf",
     "notes": [
       "The submit button reads Sending... while it works, gives up after 20 seconds, and any error message scrolls into view."
     ]
@@ -21,7 +48,7 @@
     "date": "2026-12-13",
     "title": "Scorecard confirmation gives a 3 business day timeline (published)",
     "tab": "Agency",
-    "version": "see latest",
+    "version": "fb73ce5",
     "notes": [
       "After submitting, visitors read that their personalized scorecard arrives within 3 business days."
     ]
@@ -30,7 +57,7 @@
     "date": "2026-12-13",
     "title": "Scorecard and contact forms send to hello@rockhoundcreative.com (published)",
     "tab": "Agency",
-    "version": "see latest",
+    "version": "d59d96f",
     "notes": [
       "Both forms now email submissions to hello@ through FormSubmit. The inbox has to click a one-time activation email first."
     ]
@@ -39,7 +66,7 @@
     "date": "2026-12-13",
     "title": "Mobile Portfolio: work tiles in two columns (published)",
     "tab": "Agency",
-    "version": "see latest",
+    "version": "f5552f4",
     "notes": [
       "On phones the four work tiles sit 2x2, as they do on web, with smaller labels to fit."
     ]
@@ -48,7 +75,7 @@
     "date": "2026-12-13",
     "title": "Mobile footer links run horizontally (published)",
     "tab": "Agency",
-    "version": "see latest",
+    "version": "f5552f4",
     "notes": [
       "On phones the footer's Follow along, See more and Play links sit in rows. Web is unchanged."
     ]
