@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-13",
+    "title": "Scorecard confirmation gives a 3 business day timeline (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "After submitting, visitors read that their personalized scorecard arrives within 3 business days."
+    ]
+  },
+  {
+    "date": "2026-12-13",
     "title": "Scorecard and contact forms send to hello@rockhoundcreative.com (published)",
     "tab": "Agency",
     "version": "see latest",

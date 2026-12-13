@@ -17,7 +17,7 @@ function build(){
  '<fieldset class="sc-f"><legend>Why did you fill this out?</legend><label class="sc-r"><input type="radio" name="reason" value="I know my business needs some help"><span>I know my business needs some help</span></label><label class="sc-r"><input type="radio" name="reason" value="This intrigued me and it is free"><span>This intrigued me and it&rsquo;s free</span></label></fieldset>'+
  '<div class="sc-hp" aria-hidden="true"><label>Leave blank<input name="company_url" tabindex="-1" autocomplete="off"></label></div>'+
  '<button type="submit" class="btn">Get your scorecard</button><p class="sc-err" role="alert"></p></form>'+
- '<div class="sc-ok"><h2>Your scorecard is on the way.</h2><p class="sc-s">Thank you. We will be in touch shortly.</p></div></div>';
+ '<div class="sc-ok"><h2>Your scorecard is on the way.</h2><p class="sc-s">Thank you. You will receive your personalized scorecard within 3 business days.</p></div></div>';
  document.body.appendChild(o);
  m=o.querySelector('.sc-m');form=o.querySelector('form');err=o.querySelector('.sc-err');
  var b=document.querySelector('a.btn,.btn');if(b){var r=getComputedStyle(b).borderRadius;if(r&&r!=='0px'){o.style.setProperty('--scr',parseInt(r)>20?'14px':r)}else o.style.setProperty('--scr','0px')}
