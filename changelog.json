@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-13",
+    "title": "Forms send through the site's own Vercel function and Resend (published)",
+    "tab": "Agency",
+    "version": "see latest",
+    "notes": [
+      "New api/send.js emails both forms to hello@. FormSubmit is removed. Needs RESEND_API_KEY in the Vercel project and a verified domain."
+    ]
+  },
+  {
+    "date": "2026-12-13",
     "title": "Forms show Sending and keep errors in view (published)",
     "tab": "Agency",
     "version": "see latest",

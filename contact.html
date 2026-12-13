@@ -399,9 +399,8 @@ main .cf{max-width:none;background:var(--gr);color:#fff;border-radius:var(--r);m
 
 </div></div></main>
 <script>(function(){
-/* Where submissions go. Leave empty for the concept preview (nothing is sent).
-   For the live site, paste a form-service endpoint here (e.g. a Formspree URL) that emails the team inbox. */
-var ENDPOINT="https://formsubmit.co/ajax/hello@rockhoundcreative.com";
+/* Where submissions go. api/send.js on Vercel emails each submission to the team inbox through Resend. */
+var ENDPOINT="/api/send";
 var f=document.getElementById('cf'),box=document.getElementById('cf-form'),ref=document.getElementById('cf-ref'),hear=document.getElementById('cf-hear'),err=f.querySelector('.cf-err');
 [].forEach.call(f.querySelectorAll('input[name=referred]'),function(r){r.addEventListener('change',function(){ref.hidden=f.referred.value!=='Yes';hear.hidden=f.referred.value!=='No'})});
 function done(){box.classList.add('done');box.scrollIntoView({block:'center',behavior:'smooth'})}
@@ -413,9 +412,9 @@ f.addEventListener('submit',function(e){
  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(String(d.get('email')||'').trim())){err.textContent='Please add a valid email.';err.scrollIntoView({block:'nearest'});return}
  if(!String(d.get('message')||'').trim()){err.textContent='Please tell us a little about your business.';err.scrollIntoView({block:'nearest'});return}
  if(!ENDPOINT){console.log('Contact request (preview only):',Object.fromEntries(d));return done()}
- d.delete('company_url');d.append('_subject','New contact form message');d.append('_template','table');
+ var payload=Object.fromEntries(d);payload.form='contact';
  var b=f.querySelector('button[type=submit]');b.disabled=true;var label=b.textContent;b.textContent='Sending...';var ac=new AbortController(),timer=setTimeout(function(){ac.abort()},20000);
- fetch(ENDPOINT,{method:'POST',body:d,headers:{Accept:'application/json'},signal:ac.signal}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){if(String(j.success)!=='true')throw 0;done()}).catch(function(){err.textContent='Something went wrong. Please try again, or email hello@rockhoundcreative.com.'}).then(function(){clearTimeout(timer);b.disabled=false;b.textContent=label;if(err.textContent)err.scrollIntoView({block:'nearest'})});
+ fetch(ENDPOINT,{method:'POST',body:JSON.stringify(payload),headers:{Accept:'application/json','Content-Type':'application/json'},signal:ac.signal}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){if(String(j.success)!=='true')throw 0;done()}).catch(function(){err.textContent='Something went wrong. Please try again, or email hello@rockhoundcreative.com.'}).then(function(){clearTimeout(timer);b.disabled=false;b.textContent=label;if(err.textContent)err.scrollIntoView({block:'nearest'})});
 });
 })();</script>
 <footer class="ct pad" id="contact" style="margin-left:clamp(14px,2vw,28px);margin-right:clamp(14px,2vw,28px)"><div class="t"><h2>Ready to see how your business scores?</h2><a class="pl" href="#">Get your scorecard</a></div>
