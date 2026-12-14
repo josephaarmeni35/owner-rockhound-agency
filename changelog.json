@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-13",
+    "title": "Looping logo banner on the homepage (published)",
+    "tab": "Agency",
+    "version": "v5",
+    "notes": [
+      "The video placeholder is now the Rockhound blueprint animation: autoplays muted and loops. Compressed from 5.6 MB to 476 KB with a still image that shows first."
+    ]
+  },
+  {
+    "date": "2026-12-13",
     "title": "Founders note shorter again (published)",
     "tab": "Agency",
     "version": "v4",
@@ -30,7 +39,7 @@
     "date": "2026-12-13",
     "title": "Forms send through the site's own Vercel function and Resend (published)",
     "tab": "Agency",
-    "version": "v1 · 791f7ae",
+    "version": "v1 \u00b7 791f7ae",
     "notes": [
       "New api/send.js emails both forms to hello@. FormSubmit is removed. Needs RESEND_API_KEY in the Vercel project and a verified domain."
     ]
@@ -473,7 +482,7 @@
     "tab": "Agency",
     "version": "see latest",
     "notes": [
-      "The Brand Film tile under Recent work now shows the Bluffton Store Launch thumbnail (Nom Nom Poké Shop) with a play button, and plays the video in the pop-up player."
+      "The Brand Film tile under Recent work now shows the Bluffton Store Launch thumbnail (Nom Nom Pok\u00e9 Shop) with a play button, and plays the video in the pop-up player."
     ]
   },
   {
@@ -838,7 +847,7 @@
     "tab": "Agency",
     "version": "see latest",
     "notes": [
-      "The rock·hound dictionary Definition block is removed from the Agency Home page and saved to archive/home-definition.html so it can be restored."
+      "The rock\u00b7hound dictionary Definition block is removed from the Agency Home page and saved to archive/home-definition.html so it can be restored."
     ]
   },
   {
@@ -856,7 +865,7 @@
     "tab": "Agency",
     "version": "see latest",
     "notes": [
-      "Removed \"New: The Rockhound scorecard is live — get yours\" from the sticky menu bar on every page. The Get your scorecard button stays."
+      "Removed \"New: The Rockhound scorecard is live \u2014 get yours\" from the sticky menu bar on every page. The Get your scorecard button stays."
     ]
   },
   {
@@ -880,7 +889,7 @@
     "notes": [
       "Every green on the site is gone. The review tile in Home - D (bottom right) is now light blue, the stat tile hover is steel blue, and the Strategy blog tile is light blue. Any button, accent word or icon that was green is now steel blue.",
       "Dig for Gems: the game's green labels, buttons and highlights are now steel blue and navy, and the light green panels are light blue.",
-      "Footer, on every page: \"© 2026 Rockhound Creative\" sits at the very bottom left and hello@rockhoundcreative.com (a mailto link) at the very bottom right. On phones they wrap onto two lines."
+      "Footer, on every page: \"\u00a9 2026 Rockhound Creative\" sits at the very bottom left and hello@rockhoundcreative.com (a mailto link) at the very bottom right. On phones they wrap onto two lines."
     ]
   },
   {
@@ -1146,7 +1155,7 @@
     "tab": "Agency",
     "version": "see latest",
     "notes": [
-      "Home - C - \"What are we scoring?\" is underlined and opens a pop-up in the same style as the scorecard form, with the diamond-cut explainer and the four foundations: Clarity, Story, Credibility, Presentation. It closes with the ×, the Escape key or a click outside.",
+      "Home - C - \"What are we scoring?\" is underlined and opens a pop-up in the same style as the scorecard form, with the diamond-cut explainer and the four foundations: Clarity, Story, Credibility, Presentation. It closes with the \u00d7, the Escape key or a click outside.",
       "Under the statement, the button reads \"Score my brand\" (previously \"Get your scorecard\") and sits on the left, with \"What are we scoring?\" to its right. The button still opens the scorecard form.",
       "The button and text sit on one row and wrap onto two rows on narrow screens."
     ]
@@ -1196,8 +1205,8 @@
     "tab": "Agency",
     "version": "see latest",
     "notes": [
-      "Definition now sits to the right of \"rock·hound\" instead of beneath it, so the block is shorter.",
-      "\"rock·hound\" scaled down; the pronunciation and \"noun\" are larger and darker (navy). Stacks on mobile."
+      "Definition now sits to the right of \"rock\u00b7hound\" instead of beneath it, so the block is shorter.",
+      "\"rock\u00b7hound\" scaled down; the pronunciation and \"noun\" are larger and darker (navy). Stacks on mobile."
     ]
   },
   {
@@ -1206,7 +1215,7 @@
     "tab": "Agency",
     "version": "see latest",
     "notes": [
-      "New block between Us and Recent work: dictionary-style entry for rock·hound with pronunciation, noun, and the definition about cutting open ordinary rocks to reveal crystals and gems.",
+      "New block between Us and Recent work: dictionary-style entry for rock\u00b7hound with pronunciation, noun, and the definition about cutting open ordinary rocks to reveal crystals and gems.",
       "Blueprint order: A Nav, B Header, C Stmt, D Proof, E Us, F Definition, G Recent work, H Steps, I Footer."
     ]
   },
