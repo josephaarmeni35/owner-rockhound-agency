@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-13",
+    "title": "Banner loops without the blink (published)",
+    "tab": "Agency",
+    "version": "v6",
+    "notes": [
+      "Removed a single black frame at the end of the video."
+    ]
+  },
+  {
+    "date": "2026-12-13",
     "title": "Looping logo banner on the homepage (published)",
     "tab": "Agency",
     "version": "v5",
