@@ -190,7 +190,7 @@ main .pl,.stmt .pl,.dg-btn,.cf-btn,.pr-btn,.um-pr .pr-btn{padding:16px 26px!impo
 
 <div class="pad" style="padding-top:clamp(20px,4vw,50px)"></div><main class="pad"><section id="work"><div class="sh shc"><div class="fl" id="fl"><button class="on" data-f="all">All</button><button data-f="brand">Brand</button><button data-f="video">Video</button><button data-f="photo">Photo</button><button data-f="web">Web</button></div></div>
 <div class="wg">
-<a class="wc rv" data-c="brand" href="#"><div class="m c1"><em>Brand</em><span>Client<br>Name</span></div><h3>Rebrand placeholder</h3><small># Brand</small></a>
+<a class="wc wv rv" data-c="brand" href="clementine/01.jpg" data-gallery="clementine" aria-label="View Clementine &amp; Co. brand identity"><div class="m c1"><img src="clementine-cover.jpg" alt="Clementine &amp; Co. logo on a chef shirt" width="900" height="900" loading="lazy"><em>Brand</em></div><h3>Clementine &amp; Co.</h3><small>Brand Identity</small></a>
 <a class="wc wv rv" data-c="video" href="https://vimeo.com/1232515488" data-vimeo="1232515488" aria-label="Play Bluffton Store Launch"><div class="m c2"><img src="bluffton-store-launch.jpg" alt="Bluffton Store Launch video thumbnail" width="900" height="900" loading="lazy"><em>Video</em><i class="wv-play" aria-hidden="true"></i></div><h3>Bluffton Store Launch</h3><small>Nom Nom Poké Shop</small></a>
 <a class="wc wv rv" data-c="photo" href="gsp/01.jpg" data-gallery="gsp" aria-label="View GSP Insurance team portraits"><div class="m c3"><img src="gsp-cover.jpg" alt="GSP Insurance team portrait" width="900" height="900" loading="lazy"><em>Photo</em></div><h3>GSP Insurance</h3><small>Team Portraits</small></a>
 <div class="wc wsoon rv" data-c="web"><div class="m"><em>Web</em><img src="dig-white.png" alt="Rockhound dog digging" width="900" height="378" loading="lazy"><span>Coming<br>Soon</span></div><h3>Website projects</h3></div>
@@ -276,7 +276,7 @@ document.querySelectorAll('#fl button').forEach(function(bt){bt.addEventListener
 </script>
 <div id="pg" role="dialog" aria-modal="true" aria-label="Photo gallery"><button class="pg-x" type="button" aria-label="Close gallery">&times;</button><div class="pg-stage"><img alt=""><button class="pg-nav pg-p" type="button" aria-label="Previous photo">&#8249;</button><button class="pg-nav pg-n" type="button" aria-label="Next photo">&#8250;</button></div><p class="pg-cap"></p><div class="pg-strip"></div></div>
 <script>(function(){
-var G={gsp:{title:'GSP Insurance',sub:'Team Portraits',count:47}};
+var G={gsp:{title:'GSP Insurance',sub:'Team Portraits',count:47},clementine:{title:'Clementine & Co.',sub:'Brand Identity',count:30}};
 var box=document.getElementById('pg'),img=box.querySelector('.pg-stage img'),cap=box.querySelector('.pg-cap'),strip=box.querySelector('.pg-strip'),stage=box.querySelector('.pg-stage'),g,dir,i,last,x0=null;
 function src(k){return dir+'/'+('0'+(k+1)).slice(-2)+'.jpg'}
 function show(k){i=(k+g.count)%g.count;img.src=src(i);img.alt=g.title+' photo '+(i+1);cap.innerHTML=g.title+'<span>'+(i+1)+' of '+g.count+'</span>';[].forEach.call(strip.children,function(b,n){b.classList.toggle('on',n===i)});var b=strip.children[i];strip.scrollLeft=b.offsetLeft-strip.offsetLeft-strip.clientWidth/2+29;(new Image).src=src((i+1)%g.count)}
